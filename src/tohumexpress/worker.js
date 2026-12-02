@@ -177,6 +177,10 @@ function basliklar(r, req) {
   return y;
 }
 
+// Meta başlık: site adı yalnız sığarsa (≤60 karakter) eklenir; uzun başlıkta anahtar kelimeler kesilmesin diye atlanır
+const SITE_EK = ' | Tohum Express';
+function baslikEk(b) { b = String(b || '').replace(/\s*\|\s*(Tohum Express|tohumexpress\.com)\s*$/i, '').trim(); return (b + SITE_EK).length <= 60 ? b + SITE_EK : b; }
+
 export default {
   async fetch(req, env, ctx) {
     let r;
@@ -370,6 +374,9 @@ async function isle(req, env, ctx) {
     if (p === '/tohumexpress-ana-sayfa.html') { const dg = await dogrulamaEtiketleri(env); if (dg) govde = govde.replace('</head>', dg + '\n</head>'); }
     if (env.SIPARIS && /\.html$/.test(p) && !/panel|eposta-/.test(p)) { const onz = TS ? TS.onizle : false; govde = await temaUygula(env, p, govde, { onizle: onz, BASE, url, ns: TS && TS.ns }); if (onz) h['Cache-Control'] = 'no-store'; if (TS && TS.ns) govde = markaDoldur(govde, url, await magazaAyar(env)); } // Ayarlar › Tema (ana, kategori, ürün, site geneli)
     if (/\.html$/.test(p) && !/panel/.test(p)) govde = govde.replace('</head>', '<script src="/sozlesme.js" defer></script>\n</head>'); // sözleşmeler açılır pencerede
+    // Site adı: Google arama sonucunda başlığın sonuna kendi tahminini eklemesin diye açık site adı
+    if (/\.html$/.test(p) && !/panel|eposta-/.test(p) && !/og:site_name/.test(govde)) govde = govde.replace('</head>', '<meta property="og:site_name" content="Tohum Express">\n</head>');
+    if (p === '/tohumexpress-ana-sayfa.html' && !/"WebSite"/.test(govde)) govde = govde.replace('</head>', '<script type="application/ld+json">' + JSON.stringify({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Tohum Express', alternateName: ['TohumExpress', 'tohumexpress.com'], url: 'https://tohumexpress.com/' }) + '</script>\n</head>');
     if (env.SIPARIS) { const ua = await urunAyarKatman(env, p); if (ua) govde = govde.replace('</head>', ua + '\n</head>'); } // Ayarlar › Ürün ve stok
     if (env.SIPARIS && /\.html$/.test(p)) { const ek = await scriptKatman(env, p); if (ek.head) govde = govde.replace('</head>', ek.head + '\n</head>'); if (ek.body) govde = govde.replace('</body>', ek.body + '\n</body>'); } // Ayarlar › Eklentiler › Scriptler
     // Kurumsal sayfalar: panelden düzenlenen içerik (KV "sayfa:<ad>") varsa o gösterilir
@@ -389,13 +396,13 @@ async function isle(req, env, ctx) {
       }
       if (!am && kk && typeof KAT_SEO !== 'undefined' && KAT_SEO[kk]) { // ana kategori: kendi başlığı ve açıklaması
         const e1 = (x) => String(x).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-        govde = govde.replace(/<title>[^<]*<\/title>/, '<title>' + e1(KAT_SEO[kk][0]) + ' | Tohum Express</title>');
+        govde = govde.replace(/<title>[^<]*<\/title>/, '<title>' + e1(baslikEk(KAT_SEO[kk][0])) + '</title>');
         if (KAT_SEO[kk][1]) govde = govde.replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + e1(KAT_SEO[kk][1]) + '">');
       }
       if (am) { // alt kategori sayfası: başlık, açıklama, H1 ve giriş sunucuda
         const e0 = (x) => String(x).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-        govde = govde.replace(/<title>[^<]*<\/title>/, '<title>' + e0(am.metab) + ' | Tohum Express</title>').replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + e0(am.meta) + '">').replace(/<h1 id="kH">[^<]*<\/h1>/, '<h1 id="kH">' + e0(am.h1) + '</h1>');
-        govde = govde.replace('</body>', '<script>window.ALT_SAYFA=' + JSON.stringify({ h1: am.h1, giris: am.giris, baslik: am.metab + ' | Tohum Express', meta: am.meta }).replace(/</g, '\\u003c') + ';(function(){var A=window.ALT_SAYFA,u=function(){var h=document.getElementById("kH"),p=document.getElementById("kP");if(h)h.textContent=A.h1;if(p)p.textContent=A.giris;document.title=A.baslik;var m=document.querySelector("meta[name=description]");if(m)m.setAttribute("content",A.meta);};if(document.readyState!=="loading")setTimeout(u,0);else addEventListener("DOMContentLoaded",function(){setTimeout(u,0);});})();</script>\n</body>');
+        govde = govde.replace(/<title>[^<]*<\/title>/, '<title>' + e0(baslikEk(am.metab)) + '</title>').replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + e0(am.meta) + '">').replace(/<h1 id="kH">[^<]*<\/h1>/, '<h1 id="kH">' + e0(am.h1) + '</h1>');
+        govde = govde.replace('</body>', '<script>window.ALT_SAYFA=' + JSON.stringify({ h1: am.h1, giris: am.giris, baslik: baslikEk(am.metab), meta: am.meta }).replace(/</g, '\\u003c') + ';(function(){var A=window.ALT_SAYFA,u=function(){var h=document.getElementById("kH"),p=document.getElementById("kP");if(h)h.textContent=A.h1;if(p)p.textContent=A.giris;document.title=A.baslik;var m=document.querySelector("meta[name=description]");if(m)m.setAttribute("content",A.meta);};if(document.readyState!=="loading")setTimeout(u,0);else addEventListener("DOMContentLoaded",function(){setTimeout(u,0);});})();</script>\n</body>');
       }
       if (km) {
         const e = (x) => String(x).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
@@ -426,7 +433,7 @@ async function isle(req, env, ctx) {
       const kc = (x) => String(x).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
       const ad = (K && K[s] && K[s].ad) || (BASE.urun[s] && BASE.urun[s][0]);
       if (ad) {
-        govde = govde.replace(/<title>[^<]*<\/title>/, '<title>' + kc(String((K && K[s] && K[s].metab) || URUN_PARCA.METAB[s] || ad).replace(/\s*\|\s*Tohum Express\s*$/i, '') + ' | Tohum Express') + '</title>');
+        govde = govde.replace(/<title>[^<]*<\/title>/, '<title>' + kc(baslikEk((K && K[s] && K[s].metab) || URUN_PARCA.METAB[s] || ad)) + '</title>');
         { const md = (K && K[s] && K[s].meta) || URUN_PARCA.META[s]; if (md) govde = govde.replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + kc(md) + '">'); }
         const ks = K && K[s] ? K[s] : {}; // Ürün › SEO: özel canonical adres ve "arama motorlarının taramasını engelle"
         if (ks.kanon) govde = govde.replace(/<link rel="canonical"[^>]*>\n?/, '');
