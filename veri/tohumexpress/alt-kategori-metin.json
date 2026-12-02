@@ -1,0 +1,978 @@
+{
+ "toprak|Sebze ve Meyve Yetiştirme Toprakları": {
+  "metab": "Sebze ve Meyve Yetiştirme Toprakları",
+  "meta": "Tohum çimlendirme, fide şaşırtma, saksıda sebze, çilek, aromatik bitki ve fidan dikimi için hangi toprağın seçileceğini aşama aşama öğrenin.",
+  "h1": "Sebze ve Meyve Yetiştirme Toprakları",
+  "giris": "Tohumun çimlendiği günden fidanın dikildiği güne kadar sebze ve meyve yetiştiriciliğinin her aşaması için hazırlanmış topraklar. Aşamaya uygun karışım, kökün yeni ortamına çabuk tutunmasına yardım eder.",
+  "baslik": "Sebze ve meyve toprağını yetiştirme aşamasına göre seçmek",
+  "html": "<p>Sebze ve meyve yetiştirme toprakları, bitkinin bulunduğu aşamaya göre farklı yapıda hazırlanır. <strong>Tohum ve fide</strong> döneminde ince ve hafif bir ortam, <strong>saksıda ve yatakta sebze</strong> döneminde besleyici ve nemi koruyan bir karışım, <strong>fidan dikiminde</strong> ise süzek ve yapılı bir harç gerekir.</p><h3>Hangi aşamada hangi toprak?</h3><table><tr><th>Aşama</th><th>Toprağın görevi</th><th>Öne çıkan bileşenler</th></tr><tr><td>Tohum çimlendirme</td><td>Viyol gözüne kolay dolmak, sulanınca çamurlaşmamak</td><td>İnce elenmiş yapı, vermikülit, solucan gübresi</td></tr><tr><td>Fide şaşırtma</td><td>Viyolden büyük kaba geçen kökün çabuk tutunması</td><td>Torf, cocopeat, perlit, vermikülit</td></tr><tr><td>Saksıda ve yatakta sebze</td><td>Dikimden hasada kadar besin ve düzenli nem</td><td>Solucan gübresi, leonardit, torf, cocopeat</td></tr><tr><td>Çilek</td><td>Yüzeye yayılan köklerde su biriktirmeden nemi tutmak</td><td>Sphagnum torf, cocopeat, havalandırıcı katkılar</td></tr><tr><td>Aromatik bitkiler</td><td>Sürekli yaprak veren bitkiye yumuşak ve havadar ortam</td><td>Torf, cocopeat, perlit, solucan gübresi</td></tr><tr><td>Meyve fidanı</td><td>Dikim şokunu hafifletmek, kökü havasız bırakmamak</td><td>Orman toprağı, pomza, perlit, leonardit</td></tr></table><h3>Fide toprağı ile sebze toprağı arasındaki fark</h3><p>Fide toprağı, tohumun ilk haftaları için ince ve hafif tutulur; küçük gözlerde tohumun üstünü eşit örter. Sebze toprağı ise aylarca aynı kapta kalacak bitkiyi besleyecek kadar organik madde taşır. Sıcak günlerde nemi daha uzun tuttuğu için sulama aralığını da açar.</p><p>Domates ve biber gibi uzun süre yetişen sebzeler için dikimden sonra sebze toprağına geçmek, bitkinin sonraki haftalardaki besin ihtiyacını karşılamayı kolaylaştırır.</p><h3>Saksıda ve yatakta sebze toprağı nasıl kullanılır?</h3><ol><li>Saksının tabanında su deliği olduğundan emin olun; dibe birkaç santim çakıl ya da kil bilyesi koyabilirsiniz.</li><li>Kabı toprakla doldurup fideyi kök topuyla birlikte dikin.</li><li>İlk sulamayı bol yapın; sonra toprağın üstü kurudukça sulayın.</li><li>Boylanan domates, biber ve hıyarı sırık ya da askıyla destekleyin.</li><li>Büyüme döneminde gerekirse sıvı solucan gübresiyle besleyin.</li></ol><h3>Çilek ve fidan dikiminde dikkat edilecekler</h3><p>Çilek fidesi, kök boğazı toprak yüzeyinde kalacak biçimde dikilir. Meyveye toprak değmemesi için bitkinin altına saman serilebilir. Fidan dikiminde çukurun tabanına bir kat fidan toprağı serilir. Fidan, kök boğazı eski hizasında kalacak şekilde yerleştirilir, çevresi doldurulup ezmeden bastırılır ve bol can suyu verilir.</p><h3>Sık yapılan hatalar</h3><ul><li><strong>Şaşırtmada kök topunu dağıtmak:</strong> Fidenin yeni toprağa tutunması gecikir.</li><li><strong>Aromatik bitkiyi sıkışan toprağa dikmek:</strong> Kök havasız kalır, yaprak verimi yavaşlar.</li><li><strong>Çileği derin dikmek:</strong> Toprağa gömülen kök boğazı çürüyebilir.</li></ul>",
+  "sss": [
+   {
+    "soru": "Fide toprağı ile sebze toprağı aynı şey mi?",
+    "cevap": "Hayır. Fide toprağı tohumun çimlenmesi ve genç fidenin ilk haftaları için ince ve hafif hazırlanır. Sebze toprağı ise dikimden hasada kadar aynı kapta kalacak bitkiyi besleyecek kadar organik madde içerir ve nemi daha uzun tutar."
+   },
+   {
+    "soru": "Domates fidesini hangi toprağa dikmeliyim?",
+    "cevap": "Saksıya ya da yatağa alınacak domates fidesi için organik maddesi yüksek, nemi tutan ama fazla suyu süzen bir sebze toprağı seçilir. Fide henüz küçükse önce şaşırtma toprağıyla bir ara kaba alınabilir."
+   },
+   {
+    "soru": "Çilek için ayrı toprak gerekir mi?",
+    "cevap": "Çilek kökleri yüzeye yayılır; fazla suda çürür, kuruyan toprakta da çabuk strese girer. Bu yüzden iyi süzülen ama nemi tutan bir karışım işi kolaylaştırır. Genel sebze toprağı kullanılacaksa saksının drenajı mutlaka iyi olmalıdır."
+   },
+   {
+    "soru": "Fidan dikerken bahçe toprağı yeterli mi?",
+    "cevap": "Ağır ve sıkışmış bahçe toprağında fidanın kökü havasız kalabilir. Dikim çukurunun tabanına ve kök çevresine süzek bir fidan toprağı koymak, kökün ilk aylarda yeni yerine tutunmasını kolaylaştırır."
+   }
+  ]
+ },
+ "toprak|Özel Bitki Toprakları": {
+  "metab": "Özel Bitki Toprakları: Bitkiye Göre Karışım",
+  "meta": "Yaban mersini, narenciye, monstera, orkide, bonsai ve lotus gibi bitkilere özel topraklar: pH, drenaj ve besin ayarı nasıl yapılır, belirtiler neyi gösterir?",
+  "h1": "Özel Bitki Toprakları",
+  "giris": "Belirli bir bitkinin kök yapısına, pH isteğine ve su alışkanlığına göre oranları ayarlanmış topraklar. Asit seven çalılardan salon bitkilerine, orkideden su bitkilerine kadar türe göre seçilir.",
+  "baslik": "Bitkiye özel toprak nasıl çalışır ve ne zaman gerekir?",
+  "html": "<p>Özel bitki toprağı, tek bir bitkinin ya da yakın bir bitki grubunun ihtiyacına göre bileşenleri ve oranları belirlenmiş bir karışımdır. Genel saksı toprağından farkı üç ayardadır: <strong>pH</strong>, <strong>su ve hava dengesi</strong> ve <strong>besin payı</strong>.</p><h3>Bir toprağı bitkiye özel yapan üç ayar</h3><ul><li><strong>pH:</strong> Yaban mersini, ortanca ve aronya karışımlarının gövdesi asidik torftur. Narenciye karışımları ise hafif asidik tutulur.</li><li><strong>Su ve hava dengesi:</strong> Paşa kılıcı, yuka, zeytin ve bonsai karışımlarında pomza ve perlit payı yüksektir. Barış çiçeği, areka ve fil kulağı karışımlarında nemi tutan torf ve cocopeat payı artar.</li><li><strong>Besin payı:</strong> Bonsai ve Çin para çiçeği (Pilea) karışımlarında besin düşük tutulur. Bonsaide fazla besin, formu bozan hızlı sürgüne yol açar.</li></ul><h3>Belirtiden toprağa: ne değişmeli?</h3><table><tr><th>Görülen belirti</th><th>Toprakla ilgili olası neden</th><th>Ne yapılır</th></tr><tr><td>Arekada yaprak uçları kahverengileşiyor</td><td>Toprak sulamalar arasında tamamen kuruyor</td><td>Torf ve cocopeat payı yüksek, nemi uzun tutan karışıma geçilir</td></tr><tr><td>Dua çiçeği yapraklarını kıvırıyor</td><td>Toprak fazla kuruyor</td><td>Alt katmanda nemi koruyan, torfu yüksek karışım kullanılır</td></tr><tr><td>Ejder ağacında uç kuruması ve kök çürümesi</td><td>Tabakta bekleyen su, sertleşmiş toprak</td><td>Süzek karışıma geçilir, tabaktaki su boşaltılır</td></tr><tr><td>Begonvil yaprak döküyor, az çiçek açıyor</td><td>Suyu tutan ve sıkışan toprak</td><td>Pomzalı, iri dokulu karışım seçilir</td></tr><tr><td>Pilea yaprakları sararıp dökülüyor</td><td>Toprak sürekli sulu kalıyor</td><td>Perlitli, besin payı düşük hafif karışım kullanılır</td></tr></table><p>Bu belirtilerin ışık, sıcaklık ya da zararlı gibi başka nedenleri de olabilir. Toprak, kontrol edilecek ilk noktalardan biridir.</p><h3>Alışılmışın dışındaki üç karışım</h3><ul><li><strong>Lotus ve nilüfer:</strong> Su altında kalacak kaplar için bentonitle ağırlaştırılmıştır. Kuru toprak suya dökülürse dağılır; önce ayrı bir kapta hamur kıvamına getirilir, sonra suya indirilir.</li><li><strong>Safran:</strong> Soğan ağır toprakta çürüdüğü için karışımın yarıdan fazlası pomza ve perlittir. Besini soğan kendisi depoladığından toprağın besin payı orta düzeydedir.</li><li><strong>Orkide:</strong> Kökler toprakta değil havadar bir harçta yaşar. Orkide harcındaki iri hindistan cevizi kabuğu parçaları kökler arasında boşluk bırakır.</li></ul><h3>Özel toprakla saksı değişimi</h3><ol><li>Bitkiyi saksısından çıkarıp eski toprağı köklerden nazikçe silkeleyin.</li><li>Yumuşamış, kararmış kökleri temiz bir makasla ayıklayın.</li><li>Yeni saksının dibine bir kat toprak koyup bitkiyi eski derinliğinde yerleştirin.</li><li>Boşlukları doldurup hafifçe bastırın; pomzalı süzek karışımları sıkıştırmayın.</li></ol><p>Asit seven bitkilerde kök bölgesinin pH değeri, sulama suyu ve gübreyle zamanla değişebilir. Bu bitkilerde pH ara ara kontrol edilmelidir.</p>",
+  "sss": [
+   {
+    "soru": "Her bitkiye ayrı toprak almak gerekir mi?",
+    "cevap": "Gerekmez. Farklı salon bitkilerini bir arada yetiştirenler için çok amaçlı bir karışım çoğu zaman yeterlidir. pH, drenaj ya da besin isteği belirgin biçimde ayrılan bitkilerde (asit seven çalılar, orkide, bonsai, safran, su bitkileri) özel karışım kök sorunlarını azaltır."
+   },
+   {
+    "soru": "Lotus toprağı neden suya doğrudan dökülmez?",
+    "cevap": "Kuru haldeki toprak suya dökülünce dağılır ve rizomu yerinde tutamaz. Karışım önce ayrı bir kapta suyla hamur kıvamına getirilir, rizom yerleştirildikten sonra kap yavaşça suya indirilir."
+   },
+   {
+    "soru": "Bonsai toprağında besin neden az tutulur?",
+    "cevap": "Bonsai saksısı sığ ve küçüktür; fazla besin hızlı ve uzun sürgüne yol açarak verilen formu bozar. Bu nedenle bonsai karışımlarında mineral payı yüksek, besin payı düşüktür. Besleme ihtiyaca göre ayrıca ve ölçülü yapılır."
+   },
+   {
+    "soru": "Asidik toprağın pH değeri zamanla değişir mi?",
+    "cevap": "Değişebilir. Kök bölgesindeki pH, kullanılan sulama suyuna ve gübreye göre zamanla kayar. Yaban mersini, ortanca ve açelya gibi bitkilerde pH ara ara ölçülmeli, gerekirse toprak asidik torfla tazelenmelidir."
+   }
+  ]
+ },
+ "toprak|Genel Kullanım ve Saksı Toprakları": {
+  "metab": "Genel Kullanım ve Saksı Toprakları",
+  "meta": "Evdeki farklı bitkiler için çok amaçlı saksı toprağı, organik toprak ve orman toprağı: içerik farkları, saksı tazeleme yöntemi ve dikim sonrası bakım.",
+  "h1": "Genel Kullanım ve Saksı Toprakları",
+  "giris": "Salon bitkisinden balkon çiçeğine ve saksıda sebzeye kadar farklı türleri tek torbayla dikmek için hazırlanmış çok amaçlı topraklar. Yorulmuş saksı toprağını tazelemek için de kullanılırlar.",
+  "baslik": "Çok amaçlı saksı toprağı seçimi ve kullanımı",
+  "html": "<p>Genel kullanım toprağı, tek bir bitkiye göre değil, evde ve balkonda yetişen bitkilerin çoğuna uyacak biçimde dengelenmiş bir karışımdır. Bu topraklar birbirinden en çok içerikleriyle ayrılır: bazısı nem ve drenaj yapısını, bazısı da besin ve organik madde katmayı öne çıkarır.</p><h3>Genel toprakların içerik farkı</h3><table><tr><th>Toprak tipi</th><th>İçerik</th><th>Ne zaman tercih edilir</th></tr><tr><td>Solucan gübreli genel saksı toprağı</td><td>Solucan gübresi, leonardit, orman toprağı, cocopeat, perlit</td><td>Farklı türleri aynı torbayla dikmek</td></tr><tr><td>Organik toprak</td><td>Solucan gübresi, leonardit, orman toprağı; torf ve perlit yok</td><td>Besin ve organik madde katmak, eski toprağı yenilemek</td></tr><tr><td>Humuslu orman toprağı</td><td>Yaprak çürümesiyle oluşmuş doğal toprak; küçük dal parçaları içerebilir</td><td>Saksı değişimi, yatak toprağına organik madde katmak</td></tr><tr><td>Orman toprağı ve torf karışımı</td><td>Orman toprağı, solucan gübresi, leonardit, torf, perlit</td><td>Uzun süre aynı saksıda kalacak bitkiler</td></tr><tr><td>Torf ve funda toprağı harcı</td><td>İthal torf, funda toprağı, perlit</td><td>Doğrudan dikim ya da mevcut toprağa karıştırma</td></tr></table><h3>Saksı toprağını tamamen değiştirmeden tazelemek</h3><p>Her yıl bütün toprağı değiştirmek gerekmez. Bitkinin kökleri sağlıklıysa ve saksı henüz küçük gelmiyorsa toprak yerinde tazelenebilir:</p><ol><li>Üst katmandaki sertleşmiş ve tuz bağlamış toprağı kökleri zedelemeden kazıyarak alın.</li><li>Yerine organik içerikli taze toprak serin; dikili saksılarda 3–4 cm kalınlık çoğu zaman yeterlidir.</li><li>Yeni katmanı alttaki toprağa hafifçe karıştırın.</li><li>Suyu saksının dibinden süzülene kadar verin; besinler sulamayla köke iner.</li></ol><h3>Saksı değişiminde genel toprak kullanımı</h3><p>Bitki saksısından çıkarılır, eski toprak köklerden nazikçe silkelenir. Saksı bu toprakla doldurulur, bitki yerleştirilir ve can suyu verilir. Sonraki sulama, üst toprak kuruyunca yapılır. Yeni topraktaki besin ilk dönem için yeterli olduğundan dikimden hemen sonra ek gübre vermek gerekmez; bitkinin gelişimi izlenir.</p><h3>Genel toprak ne zaman yetmez?</h3><p>Kökleri asidik ortam isteyen çalılar, sürekli kuru kalmak isteyen sukulentler, kabuk harcında yaşayan orkideler ve su altında yetişen bitkiler genel karışımda zorlanır. Bu bitkilerde özel bitki toprakları tercih edilir.</p><h3>Sık yapılan hatalar</h3><ul><li><strong>Taze toprağı bastırarak sıkıştırmak:</strong> Hava boşlukları kapanır, su geç süzülür.</li><li><strong>Dikimden hemen sonra gübre eklemek:</strong> Hazır topraktaki besinle birleşince genç kökler zorlanabilir.</li><li><strong>Can suyunu az vermek:</strong> Kök ile yeni toprak arasında hava cepleri kalır.</li></ul>",
+  "sss": [
+   {
+    "soru": "Genel saksı toprağı sebze için kullanılır mı?",
+    "cevap": "Kullanılır. Solucan gübreli çok amaçlı karışımlar salon bitkisi ve balkon çiçeğinin yanında sebze fidesini dikmek için de uygundur. Domates gibi uzun süre ürün veren sebzelerde büyüme döneminde ek besleme gerekebilir."
+   },
+   {
+    "soru": "Orman toprağında neden dal parçaları var?",
+    "cevap": "Doğal orman toprağı fabrikada karıştırılmaz; dökülen yaprakların çürümesiyle oluşur. Bu yüzden içinde küçük kuru dal ve bitki kalıntıları bulunabilir. Bunlar zamanla ayrışır; istenirse dikimden önce elle ayıklanabilir."
+   },
+   {
+    "soru": "Saksı toprağını değiştirmeden nasıl tazelerim?",
+    "cevap": "Üstteki sertleşmiş katmanı kazıyıp yerine 3–4 cm organik içerikli taze toprak serin ve alttaki toprağa hafifçe karıştırın. Ardından suyu saksı dibinden süzülene kadar verin. Kökler saksıyı sarmışsa bunun yerine bir boy büyük saksıya geçin."
+   },
+   {
+    "soru": "Yeni toprağa dikilen bitkiye ne zaman gübre verilir?",
+    "cevap": "Hazır saksı topraklarının çoğu başlangıç besini içerir. Dikimden sonraki ilk dönemde ek gübre vermeden bitkinin gelişimi izlenir. Yeni yaprak çıkışı yavaşladığında ve büyüme dönemi sürüyorsa ölçülü beslemeye başlanır."
+   }
+  ]
+ },
+ "toprak|Toprak Düzenleyiciler ve Katkı Maddeleri": {
+  "metab": "Toprak Düzenleyiciler: Torf, Perlit, Cocopeat",
+  "meta": "Perlit tane boyu, cocopeat blok ve tablet, torf çeşitleri ve kil bilyesi: toprak düzenleyicide doğru formu seçme, bloğu açma ve karışım oranını hesaplama.",
+  "h1": "Toprak Düzenleyiciler ve Katkı Maddeleri",
+  "giris": "Kendi toprak karışımını hazırlayanlar ve hazır toprağı bitkiye göre ayarlamak isteyenler için torf, perlit, vermikülit, cocopeat, kil bilyesi ve benzeri katkılar. Aynı malzemenin farklı tane boyu ve formu farklı işlere yarar.",
+  "baslik": "Toprak düzenleyicide form, tane boyu ve miktar seçimi",
+  "html": "<p>Toprak düzenleyiciler tek başına besin vermekten çok karışımın yapısını değiştirir: suyu tutar, fazlasını süzer ya da kök bölgesine hava taşır. Hangi malzemenin seçileceği kadar <strong>tane boyu</strong> ve <strong>ambalaj formu</strong> da sonucu etkiler.</p><h3>Perlit tane boyu nasıl seçilir?</h3><table><tr><th>Tane boyu</th><th>Kullanım yeri</th></tr><tr><td>İnce, 0,5–2 mm</td><td>Viyol ve küçük saksı harcı, fide ve çelik köklendirme</td></tr><tr><td>Kalın, 1–3 mm</td><td>Saksı ve bahçe karışımları; karışımın zamanla çökmesini önler</td></tr><tr><td>İri, 2–8 mm</td><td>Sıkışmış bahçe toprağını gevşetmek, büyük saksıları yenilemek</td></tr></table><p>Saksı ve fide karışımlarında perlit genellikle hacmin %20–30 kadarıdır. Dökerken toz kalkmaması için perliti hafifçe nemlendirin.</p><h3>Cocopeat: blok, tablet ya da hazır torba</h3><ul><li><strong>Sıkıştırılmış blok:</strong> 4–5 kg’lık blok suyla açıldığında yaklaşık 65 litre ortam verir. Çok fide yetiştirenler ve kendi karışımını hazırlayanlar için uygundur.</li><li><strong>Tablet:</strong> Suyla şişip küçük bir çimlendirme ortamına dönüşür. Her tablete 1–2 tohum ekilir, fide tabletiyle birlikte saksıya alınır.</li><li><strong>Kullanıma hazır torba:</strong> Suda açma gerektirmez; doğrudan karışıma katılır.</li><li><strong>Zenginleştirilmiş blok:</strong> Solucan gübresi ya da hümik asit emdirilmiş bloklar, cocopeate organik destek ekler.</li><li><strong>Coco husk chips:</strong> İri kabuk parçalarıdır; çamurlaşmaz ve kökler arasında kalıcı hava boşluğu bırakır. Orkide ve epifit bitkilerde kullanılır.</li></ul><h3>Cocopeat bloğu nasıl açılır?</h3><ol><li>Bloğu geniş ve derin bir kaba koyun.</li><li>Üzerine yavaşça 25–30 litre su ekleyin.</li><li>10–15 dakika bekleyin; şişen lifleri elinizle ufalayın.</li><li>Perlit, solucan gübresi ya da toprakla karıştırarak kullanın.</li></ol><h3>Torf çeşitleri arasındaki fark</h3><table><tr><th>Torf</th><th>pH</th><th>Kullanım</th></tr><tr><td>Ham torf</td><td>Katkısız</td><td>Ağır toprağı hafifletmek; toprağa %20–40 oranında karıştırılır</td></tr><tr><td>Beyaz sphagnum ham torf</td><td>5,5–6,5</td><td>Kendi yetiştirme karışımını hazırlamak için temel malzeme</td></tr><tr><td>Asidik torf</td><td>3,5–4,5</td><td>Asit seven bitkilerin dikim çukuruna %40–50 oranında karıştırılır</td></tr><tr><td>Hazır torf karışımı</td><td>Ürüne göre</td><td>Perlit, cocopeat ya da vermikülit eklenmiş, doğrudan kullanılan ortam</td></tr></table><h3>Kil bilyesi ve dekoratif taş</h3><p>Kil bilyesi pişirilmiş gözenekli kildir. Saksı ve yatak tabanında drenaj katmanı, hidroponik sistemlerde ana ortam olarak kullanılır; dağılmaz, temizlenip yeniden kullanılır. Podima gibi yuvarlatılmış beyaz taşlar ise toprak düzenleyici değildir; saksı üstü, ağaç dibi ve bahçe yolu kaplamasında kullanılır.</p><h3>Ne kadar katkı gerekir?</h3><p>Hesap hacim üzerinden yapılır. Örneğin 20 litrelik bir saksı karışımına %25 perlit katılacaksa 5 litre perlit, 15 litre toprak ya da torf gerekir.</p>",
+  "sss": [
+   {
+    "soru": "İnce perlit mi kalın perlit mi almalıyım?",
+    "cevap": "Viyol, küçük saksı ve çelik köklendirme için 0,5–2 mm ince perlit karışıma kolay dağılır. Büyük saksı ve bahçe karışımlarında 1–3 mm kalın perlit kalıcı hava boşluğu bırakır ve karışımın çökmesini geciktirir."
+   },
+   {
+    "soru": "Bir cocopeat bloğu kaç litre ortam verir?",
+    "cevap": "4–5 kg’lık sıkıştırılmış blok, 25–30 litre suyla açıldığında yaklaşık 65 litre yetiştirme ortamı verir. Dört bloktan oluşan paket yaklaşık 260 litreye açılır."
+   },
+   {
+    "soru": "Kil bilyesi yeniden kullanılır mı?",
+    "cevap": "Evet. Pişirilmiş kil zamanla dağılmaz. Kullanılmış bilyeler eski kök ve toprak artıklarından ayıklanıp yıkanır, kurutulduktan sonra yeniden drenaj katmanı ya da hidroponik ortam olarak kullanılabilir."
+   },
+   {
+    "soru": "Asidik torf her bitkiye karıştırılır mı?",
+    "cevap": "Hayır. pH değeri 3,5–4,5 olan asidik torf, yaban mersini, ortanca ve açelya gibi asit seven bitkiler içindir. Nötr ya da hafif asidik toprak isteyen bitkilerde ham torf veya sphagnum torf tercih edilir."
+   }
+  ]
+ },
+ "toprak|Özel Amaçlı Ürünler ve Setler": {
+  "metab": "Özel Amaçlı Topraklar ve Bakım Setleri",
+  "meta": "Çim kapama toprağı, mezar toprağı, kaktüs, orkide, limon ve yaban mersini bakım setleri: içerikleri, kullanım anları ve uygulama adımları tek sayfada.",
+  "h1": "Özel Amaçlı Ürünler ve Setler",
+  "giris": "Çim ekimi, mezar ve çiçeklik bakımı gibi belirli işler için hazırlanmış topraklar ile toprak, besin ve aleti bir araya getiren setler. Her biri tek bir işi baştan sona tamamlamak için düşünülmüştür.",
+  "baslik": "Özel amaçlı topraklar ve setler hangi işte kullanılır?",
+  "html": "<p>Bu gruptaki ürünler bir bitkiye değil, bir <strong>işe</strong> göre hazırlanır: çim tohumunun üstünü örtmek, mezar ya da çiçeklik yüzeyini yenilemek, saksı değişimini ve sonraki beslemeyi tek pakette çözmek ya da yorulmuş bahçe toprağını canlandırmak.</p><h3>Hangi set hangi iş için?</h3><table><tr><th>Ürün</th><th>İçerik</th><th>Kullanım anı</th></tr><tr><td>Kaktüs ve sukulent setleri</td><td>Pomzalı kaktüs toprağı ve sıvı besin; 3’lü sette dikim aletleri de var</td><td>Saksı değişimi ve büyüme dönemi</td></tr><tr><td>Limon ağacı bakım seti</td><td>Limon toprağı ve sıvı solucan gübresi</td><td>Narenciye fidanının dikimi ve sonraki beslemeler</td></tr><tr><td>Yaban mersini bakım seti</td><td>pH 4,8–5,2 asidik toprak ve sıvı solucan gübresi</td><td>Asit seven bitkilerin dikimi</td></tr><tr><td>Orkide bakım seti</td><td>Orkide harcı, orkide besini, sıvı solucan gübresi</td><td>Saksı değişimi ve çiçeklenme dönemi</td></tr><tr><td>Çiçek toprağı bakım seti</td><td>Çiçek toprağı, sıvı solucan gübresi, çiçekli bitki besini</td><td>Saksı değişimi ve gelişim dönemi</td></tr><tr><td>4’lü bitki yetiştirme seti</td><td>Torf, perlit, leonardit, solucan gübresi ayrı ambalajlarda</td><td>Kendi karışımını hazırlamak</td></tr><tr><td>Bahçe toprağı canlandırma seti</td><td>Solucan gübresi, toz leonardit, iri perlit</td><td>Dikim öncesi ya da dikili alanda toprak yenileme</td></tr></table><h3>Çim kapama toprağı nasıl serilir?</h3><ol><li>Çim tohumunu ektikten sonra toprağı yüzeye yaklaşık 0,5 cm kalınlıkta serin.</li><li>Yüzeyi hafifçe merdaneleyin ya da bastırın.</li><li>Çimlenene kadar yüzeyi her gün ince ince nemlendirin.</li></ol><p>İnce örtü tohumun kurumasını ve kuşlar tarafından toplanmasını azaltır.</p><h3>Mezar ve çiçeklik yüzeyini yenilemek</h3><p>Önce kuru otlar ve sertleşmiş üst kabuk temizlenir. Mezar toprağı en az 5–10 cm kalınlıkta serilir, istenirse alttaki toprakla karıştırılır. Çiçekler dikildikten sonra ilk can suyu bol verilir. Elenmiş orman toprağındaki perlit sulama aralığını uzatır.</p><h3>4’lü setle kendi karışımını hazırlamak</h3><ol><li>Torfu geniş bir kapta hafifçe nemlendirip topaklarını açın.</li><li>Perliti ekleyin: suyu az seven bitkilerde perlit payını, nem sevenlerde torf payını artırın.</li><li>Leonardit ve solucan gübresini az miktarda katıp karışım homojen olana kadar karıştırın.</li></ol><h3>Setlerde sık yapılan hatalar</h3><ul><li><strong>Orkideyi saksı değişiminden hemen sonra bol sulamak:</strong> İlk günlerde yeni harç ölçülü nemlendirilir.</li><li><strong>Besin paketini setteki oranın üstünde kullanmak:</strong> Bir şase genellikle 1 litre suya katılır; doz artırılmaz.</li></ul>",
+  "sss": [
+   {
+    "soru": "Bakım setindeki sıvı besin ne zaman verilir?",
+    "cevap": "Saksı değişiminden sonra bitki yeni toprağa alışınca, büyüme döneminde verilir. Sıvı solucan gübresi topraktan 10 litre suya 50–100 ml oranında, 15–21 günde bir uygulanır. Diğer besinlerde ambalajdaki sıklık esas alınır."
+   },
+   {
+    "soru": "Çim kapama toprağı ne kalınlıkta serilir?",
+    "cevap": "Ekilen çim tohumunun üzerine yaklaşık 0,5 cm kalınlıkta serilir. Kalın örtü tohumun ışığa ve yüzeye çıkmasını geciktirebilir. Serdikten sonra yüzey hafifçe bastırılır ve çimlenene kadar her gün ince ince nemlendirilir."
+   },
+   {
+    "soru": "Bahçe toprağı canlandırma seti nasıl uygulanır?",
+    "cevap": "Dikimden önce setteki solucan gübresi, leonardit ve iri perlit mevcut toprakla homojen olacak şekilde harmanlanır. Dikili alanlarda karışım kök çevresine serilip çapayla toprağa karıştırılır, ardından alan bol sulanır."
+   }
+  ]
+ },
+ "gubre|Solucan Gübresi": {
+  "metab": "Solucan Gübresi: Katı ve Sıvı Kullanım",
+  "meta": "Katı ve sıvı solucan gübresi arasındaki fark, saksı ve fidan için uygulama miktarları, seyreltme oranları ve uygulama zamanı. Ölçeğe göre ambalaj seçimi.",
+  "h1": "Solucan Gübresi",
+  "giris": "Organik atıkların solucanların sindiriminden geçmesiyle oluşan katı ve sıvı solucan gübreleri. Katı form toprağa organik madde katar, sıvı form gelişim döneminde düzenli besleme sağlar.",
+  "baslik": "Katı ve sıvı solucan gübresi: miktar, oran ve zamanlama",
+  "html": "<p><strong>Solucan gübresi</strong> (vermikompost), organik atıkların kırmızı Kaliforniya solucanlarının sindiriminden geçmesiyle oluşan organik bir gübredir. Katı formu toprağa karıştırılır, sıvı formu ise katı gübreden elde edilen konsantredir ve sulama suyuyla ya da yapraktan verilir.</p><h3>Katı mı sıvı mı?</h3><ul><li><strong>Katı solucan gübresi:</strong> Toprak hazırlığında ve saksı karışımında kullanılır. Toprağın organik maddesini artırır, besinleri yavaş verir, suyun daha iyi tutulmasına yardım eder. Yılın her mevsiminde uygulanabilir.</li><li><strong>Sıvı solucan gübresi:</strong> Büyüme döneminde düzenli besleme içindir. Suyla seyreltildiği için saksıda, fide döneminde ve damla sulamada kolay uygulanır.</li></ul><p>İkisi birbirinin yerine değil, birlikte düşünülür: katı gübre dikimde toprağı hazırlar, sıvı gübre sezon boyunca beslemeyi sürdürür.</p><h3>Uygulama miktarları</h3><table><tr><th>Uygulama</th><th>Miktar</th><th>Sıklık</th></tr><tr><td>Katı, saksı harcına</td><td>Saksı başına 100–125 g</td><td>Dikimde ve saksı değişiminde</td></tr><tr><td>Katı, meyve fidanı çukuruna</td><td>Çukur başına 1,5–2 kg</td><td>Dikimde</td></tr><tr><td>Sıvı, topraktan</td><td>10 litre suya 50–100 ml</td><td>Gelişim döneminde 15–21 günde bir</td></tr><tr><td>Sıvı, yapraktan</td><td>1 litre suya 10–20 ml</td><td>Gelişim döneminde 15–21 günde bir</td></tr></table><p>Bu değerler ürün ambalajlarındaki önerilerdir. Kullandığınız ürünün etiketini her zaman esas alın; fidelerde düşük dozla başlayın.</p><h3>Ölçeğe göre ambalaj seçimi</h3><p>Katı solucan gübresi 1 kg’dan 20 kg’a kadar, sıvı solucan gübresi 250 ml’den 25 litreye kadar ambalajlarda bulunur. Birkaç saksı için küçük ambalaj, bahçe yatağı ve sera için 10–20 kg’lık torba, düzenli sıvı besleme yapılan bahçede ise 5 litre ve üzeri bidon işi kolaylaştırır.</p><h3>Uygulamada dikkat edilecekler</h3><ol><li>Katı gübreyi dikim çukuruna ya da saksı toprağına karıştırın; dikili bitkide dibe serpip çapayla hafifçe toprağa katın.</li><li>Uygulamadan sonra sulayın.</li><li>Sıvı gübreyi ambalajdaki oranda seyreltin; konsantreyi doğrudan köke dökmeyin.</li><li>Yapraktan uygulamayı sabah ya da akşam serinliğinde yapın.</li></ol><h3>Sık yapılan hatalar</h3><ul><li><strong>Sıvı gübreyi öğle güneşinde yaprağa püskürtmek:</strong> Damlalar çabuk kurur, yaprak strese girer.</li><li><strong>Katı gübreyi yüzeyde bırakmak:</strong> Toprağa karıştırılmayan gübre rüzgârla savrulur ve köke geç ulaşır.</li></ul>",
+  "sss": [
+   {
+    "soru": "Katı ve sıvı solucan gübresi birlikte kullanılır mı?",
+    "cevap": "Evet. Katı gübre dikimde ya da toprak hazırlığında toprağa karıştırılarak organik madde kazandırır. Sıvı gübre ise gelişim döneminde 15–21 günde bir sulama suyuyla verilerek düzenli besleme sağlar. İki ürün farklı işleri gördüğü için birbirini tamamlar."
+   },
+   {
+    "soru": "Saksıya ne kadar solucan gübresi konur?",
+    "cevap": "Ürün ambalajlarındaki öneriye göre saksı harcına saksı başına 100–125 g katı solucan gübresi karıştırılır. Küçük saksılarda alt sınırdan başlamak, büyük saksılarda üst sınıra yaklaşmak uygundur. Kullandığınız ürünün etiketini esas alın."
+   },
+   {
+    "soru": "Solucan gübresi kötü koku yapar mı?",
+    "cevap": "Ürün bilgisine göre katı solucan gübresi kötü koku yapmaz ve yabancı ot tohumu içermez. Bu yüzden balkonda ve ev bitkilerinde de kullanılabilir. Uygulamadan sonra sulamak gübrenin toprağa işlemesini sağlar."
+   },
+   {
+    "soru": "Sıvı solucan gübresi yapraktan verilebilir mi?",
+    "cevap": "Evet. 1 litre suya 10–20 ml karıştırılıp sabah ya da akşam serinliğinde yapraklara püskürtülür. Doğrudan güneş altında ve günün sıcak saatlerinde uygulama yapılmaz."
+   }
+  ]
+ },
+ "gubre|Hümik Asit": {
+  "metab": "Hümik Asit Nedir, Nasıl Kullanılır?",
+  "meta": "Sıvı hümik asidin toprakta ne işe yaradığı, leonarditten farkı, ekim öncesi ve gelişim döneminde damla sulamayla ya da kök bölgesine nasıl uygulandığı.",
+  "h1": "Hümik Asit",
+  "giris": "Toprağın suyu, havayı ve besini daha dengeli kullanmasına yardım eden sıvı hümik asit. Saksıdan tarlaya kadar farklı ölçeklerde suyla seyreltilerek uygulanır.",
+  "baslik": "Sıvı hümik asit toprakta ne yapar ve nasıl uygulanır?",
+  "html": "<p><strong>Hümik asit</strong>, organik maddenin uzun sürede ayrışmasıyla oluşan hümik maddelerin bir bölümüdür. Organik kökenli bir gübre ve <strong>toprak düzenleyicidir</strong>: bitkiye doğrudan besin vermekten çok, toprağın ve bitkinin mevcut besinden daha iyi yararlanmasına yardım eder.</p><h3>Hümik asit ne işe yarar?</h3><ul><li>Toprağın suyu, havayı ve besinleri daha dengeli kullanmasına yardım eder.</li><li>Bitkinin topraktaki besinlerden yararlanmasını destekler.</li><li>Yoğun üretimle yorulmuş, sıkışmış ya da organik maddesi azalmış topraklarda kök bölgesini destekler.</li></ul><h3>Ne zaman uygulanır?</h3><table><tr><th>Dönem</th><th>Amaç</th></tr><tr><td>Ekim ya da dikim öncesi</td><td>Toprak yapısını yeni sezona hazırlamak</td></tr><tr><td>Fide dikiminde</td><td>Kökün yeni toprağa tutunduğu dönemde kök bölgesini desteklemek</td></tr><tr><td>Gelişim döneminde</td><td>Düzenli bakım programının parçası olarak besin alımını desteklemek</td></tr></table><h3>Nasıl uygulanır?</h3><ol><li>Uygulama miktarını ürün etiketinden belirleyin; bitki türü, toprak yapısı ve dönem miktarı değiştirir.</li><li>Ürünü etikette yazan oranda suyla seyreltin.</li><li>Karışımı damla sulama hattından verin ya da kök bölgesine dökün.</li><li>Uygulamayı bakım programına göre sezon boyunca düzenli tekrarlayın.</li></ol><h3>Hümik asit, leonardit ve solucan gübresi arasındaki fark</h3><table><tr><th>Ürün</th><th>Form</th><th>Temel işi</th></tr><tr><td>Sıvı hümik asit</td><td>Sıvı, suyla seyreltilir</td><td>Kök bölgesinde toprak yapısını ve besin alımını destekler</td></tr><tr><td>Leonardit</td><td>Katı, toprağa karıştırılır</td><td>Hümik ve fülvik madde kaynağı olarak toprak hazırlığında kullanılır</td></tr><tr><td>Solucan gübresi</td><td>Katı ya da sıvı</td><td>Toprağa organik madde ve besin katar</td></tr></table><p>Sıvı form suyla verildiği için sezon içinde tekrar tekrar uygulanabilir; damla sulama yapılan bahçe ve seralarda bu kolaylık öne çıkar.</p><h3>Ölçeğe göre ambalaj</h3><p>Sıvı hümik asit 250 ml’den 25 litreye kadar ambalajlarda bulunur. Küçük ambalajlar saksı ve balkon, büyük bidonlar bahçe, sera ve tarla uygulamaları içindir.</p><h3>Sık yapılan hatalar</h3><ul><li><strong>Dozu artırınca etkinin artacağını düşünmek:</strong> Etiketteki miktar bitki ve toprağa göre belirlenmiştir.</li><li><strong>Besin programını hümik asitle değiştirmek:</strong> Hümik asit beslemenin yerini tutmaz, onu destekler.</li></ul>",
+  "sss": [
+   {
+    "soru": "Hümik asit bitkiyi doğrudan besler mi?",
+    "cevap": "Asıl işi bu değildir. Hümik asit organik kökenli bir gübre ve toprak düzenleyicidir. Toprağın su, hava ve besin dengesini destekler ve bitkinin mevcut besinden yararlanmasına yardım eder. Bitkinin azot, fosfor ve potasyum ihtiyacı için ayrıca gübreleme gerekir."
+   },
+   {
+    "soru": "Hümik asit saksı bitkilerinde kullanılır mı?",
+    "cevap": "Kullanılır. Küçük ambalajlı sıvı hümik asit, etiketteki oranda suyla seyreltilip saksı toprağına verilir. Saksı hacmi küçük olduğu için dozun etiketteki önerinin üstüne çıkmamasına dikkat edilir."
+   },
+   {
+    "soru": "Hümik asit damla sulamadan verilebilir mi?",
+    "cevap": "Evet. Sıvı hümik asit seyreltilerek damla sulama hattından verilebilir. Bu yöntem, ürünün doğrudan kök bölgesine ve tarlanın her noktasına eşit dağılmasını kolaylaştırır."
+   }
+  ]
+ },
+ "gubre|Leonardit": {
+  "metab": "Leonardit: Organik Toprak Düzenleyici",
+  "meta": "Leonardit nedir, toprağa ne kazandırır? Sebze bahçesi, yatak, çim ve saksıda ekim öncesi uygulama adımları ve solucan gübresiyle birlikte kullanım.",
+  "h1": "Leonardit",
+  "giris": "Hümik ve fülvik maddelerce zengin, doğal yollarla oluşmuş katı bir organik toprak düzenleyici. Ekim ya da dikim öncesinde toprağa karıştırılarak kullanılır.",
+  "baslik": "Leonardit toprağa ne kazandırır ve nasıl karıştırılır?",
+  "html": "<p><strong>Leonardit</strong>, linyit yataklarıyla ilişkili, doğal yollarla oksitlenmiş bir organik maddedir. Hümik ve fülvik maddelerce zengin olduğu için katı bir <strong>toprak düzenleyici</strong> olarak kullanılır. Toprağa karıştırıldığında yapısını iyileştirir, su tutma kapasitesini artırır ve besinlerin köke ulaşmasına yardım eder.</p><h3>Leonardit nerede kullanılır?</h3><table><tr><th>Alan</th><th>Uygulama biçimi</th></tr><tr><td>Sebze bahçesi</td><td>Ekim öncesi toprağın üst katmanına karıştırılır</td></tr><tr><td>Bahçe yatağı</td><td>Yatak doldurulurken toprak karışımına katılır</td></tr><tr><td>Çim alanı</td><td>Ekim öncesi yüzey hazırlığında toprağa karıştırılır</td></tr><tr><td>Saksı</td><td>Saksı toprağına az miktarda eklenir</td></tr></table><h3>Hazır topraklarda leonardit</h3><p>Leonardit birçok hazır toprağın bileşenidir. Fide toprağında kök gelişimini destekleyen hümik içerik olarak, çim kapama toprağında çimlenme sonrası köklenme için, narenciye karışımlarında ise demir ve çinko gibi elementlerin köke ulaşmasına yardım etmek için kullanılır. Leonardit içeren bir toprak kullanıyorsanız ayrıca ekleme yaparken ambalajdaki miktarı aşmayın.</p><h3>Leonardit nasıl uygulanır?</h3><ol><li>Ekim ya da dikimden önce uygulama yapılacak alanı temizleyin.</li><li>Leonarditi ambalajdaki doz önerisine göre toprağın üst katmanına serin.</li><li>Çapa ya da tırmıkla toprağa eşit biçimde karıştırın.</li><li>İsterseniz aynı aşamada katı solucan gübresini de ekleyin.</li><li>Alanı sulayın.</li></ol><h3>Leonarditin sınırları</h3><p>Leonardit toprak yapısını ve besin alımını destekler, ancak bitkinin ihtiyaç duyduğu besinin tamamını tek başına karşılamaz. Bu nedenle solucan gübresi gibi bir besin kaynağıyla birlikte düşünülür. Katı olduğu için toprakta yavaş etki eder; ekim öncesi hazırlıkta kullanılması bu yüzden yaygındır.</p><h3>Leonardit ile sıvı hümik asit arasındaki seçim</h3><p>İkisi de hümik madde sağlar, ancak kullanım anları farklıdır. Leonardit katıdır ve toprak hazırlanırken bir kez karıştırılır; etkisi toprakta yavaş yavaş ortaya çıkar. Sıvı hümik asit ise suyla verildiği için sezon içinde tekrar tekrar uygulanabilir. Yeni bir yatak ya da bahçe hazırlanırken leonardit, dikili bitkilerin bakımında sıvı hümik asit işi kolaylaştırır.</p><h3>Sık yapılan hatalar</h3><ul><li><strong>Yüzeye serip karıştırmamak:</strong> Leonardit kök bölgesine ulaşacak biçimde toprağa katılmalıdır.</li><li><strong>Saksıda bol kullanmak:</strong> Küçük hacimde az miktar yeterlidir.</li></ul>",
+  "sss": [
+   {
+    "soru": "Leonardit ne zaman uygulanır?",
+    "cevap": "Leonardit genellikle ekim ya da dikimden önce, toprak hazırlığı sırasında toprağın üst katmanına karıştırılır. Bahçe yatağı ve saksıda ise toprak karışımı hazırlanırken eklenir."
+   },
+   {
+    "soru": "Leonardit ile solucan gübresi birlikte kullanılır mı?",
+    "cevap": "Evet. Leonardit toprak yapısını ve besinlerin köke ulaşmasını desteklerken solucan gübresi organik madde ve besin katar. Toprak hazırlığında ikisi aynı anda toprağa karıştırılabilir."
+   },
+   {
+    "soru": "Leonardit saksıda kullanılır mı?",
+    "cevap": "Kullanılır, ancak az miktarda. Saksı toprağına ambalajdaki doz önerisine göre eklenir. Kullandığınız hazır toprak zaten leonardit içeriyorsa ek miktarı düşük tutmak uygundur."
+   }
+  ]
+ },
+ "gubre|Biochar": {
+  "metab": "Biochar (Biyoçar) Nedir, Nasıl Kullanılır?",
+  "meta": "Biochar nedir, toprakta ne yapar? Meşe odunu biyoçarın özellikleri, kullanmadan önce besinle yükleme adımları ve yüksek pH nedeniyle dikkat edilecekler.",
+  "h1": "Biochar",
+  "giris": "Odun artıklarının oksijensiz ortamda ısıtılmasıyla elde edilen gözenekli karbon. Toprağın su ve besin tutmasına yardım eder; kullanmadan önce besinle yüklenir.",
+  "baslik": "Biochar toprakta nasıl çalışır ve nasıl hazırlanır?",
+  "html": "<p><strong>Biochar</strong> (biyoçar), odun gibi organik artıkların oksijensiz ortamda ısıtılmasıyla (piroliz) elde edilen gözenekli bir karbondur. Toprağın su ve besin tutmasını artırmak ve sıkışmış toprağı havalandırmak için kullanılır.</p><h3>Biochar toprakta ne yapar?</h3><ul><li>Gözenekli yapısıyla suyu ve azot, fosfor, potasyum gibi besinleri tutar.</li><li>Yararlı mikroorganizmalara yaşam alanı sunar.</li><li>Sıkışmış toprakta hava boşluğu oluşturur.</li></ul><h3>Meşe odunu biyoçarın özellikleri</h3><table><tr><th>Özellik</th><th>Değer</th></tr><tr><td>Ham madde</td><td>Meşe odunu artıkları</td></tr><tr><td>Organik madde</td><td>%90</td></tr><tr><td>Partikül boyutu</td><td>0–6 mm</td></tr><tr><td>pH</td><td>9,5</td></tr><tr><td>Durum</td><td>Besin yüklemesi (şarj) yapılmamış saf form</td></tr></table><h3>Biochar nasıl besinle yüklenir?</h3><p>Saf biochar gözeneklerini besinle doldurmaya hazırdır. Doğrudan toprağa katılırsa ilk dönemde topraktaki besini kendine bağlayabilir. Bunu önlemek için kullanmadan önce şarj edilir:</p><ol><li>Biocharı geniş bir kapta kompost ya da suyla seyreltilmiş sıvı gübreyle nemlendirin.</li><li>Karışımı iyice çevirerek her parçanın ıslanmasını sağlayın.</li><li>Bir süre bekleterek gözeneklerin besinle dolmasına izin verin.</li><li>Şarj edilmiş biocharı dikim çukuruna ya da yatak toprağına karıştırın.</li></ol><p>Biochar kompost yığınına da eklenebilir; yığın olgunlaşırken besinle yüklenmiş olur.</p><h3>Nerede kullanılır?</h3><p>Sebze ve meyve yetiştiriciliğinde, tarla ve sera topraklarında, ağaç ve fidan dikiminde ve kompost yığınlarında kullanılır. Kumlu ve çabuk kuruyan topraklarda su tutma desteği, sıkışmış ve ağır topraklarda ise havalanma desteği için tercih edilir. Biochar bir kez toprağa karıştırıldığında uzun süre toprakta kalır; bu yüzden her sezon yeniden eklemek yerine ihtiyaca göre ölçülü miktarda kullanılır.</p><h3>Dikkat edilecekler</h3><ul><li><strong>Yüksek pH:</strong> pH değeri 9,5 olduğu için yaban mersini, ortanca ve açelya gibi asidik toprak isteyen bitkilerde az ve dikkatli kullanılır.</li><li><strong>Şarjsız ve bol kullanım:</strong> Besinle yüklenmemiş biochar ilk dönemde bitkinin besinine ortak olabilir.</li><li><strong>Toz:</strong> İnce parçalar savrulabilir; nemlendirerek çalışmak işi kolaylaştırır.</li></ul>",
+  "sss": [
+   {
+    "soru": "Biochar neden besinle yüklenir?",
+    "cevap": "Saf biochar gözenekli yapısıyla besinleri tutar. Doğrudan toprağa katılırsa ilk dönemde topraktaki besini kendine çekebilir. Kompost ya da sıvı gübreyle nemlendirilip bekletilmesi gözenekleri önceden doldurur ve bu etkiyi önler."
+   },
+   {
+    "soru": "Biochar asit seven bitkilerde kullanılır mı?",
+    "cevap": "Dikkatli kullanılmalıdır. Bu ürünün pH değeri 9,5’tir; toprağın pH değerini yükseltme eğilimindedir. Yaban mersini, ortanca ve açelya gibi asidik toprak isteyen bitkilerde çok az miktarda kullanılır ya da hiç kullanılmaz."
+   },
+   {
+    "soru": "Biochar kompost yığınına eklenir mi?",
+    "cevap": "Eklenebilir. Kompost yığınına katılan biochar, yığın olgunlaşırken besinle yüklenir. Olgun kompostla birlikte toprağa karıştırıldığında ayrıca şarj etmek gerekmez."
+   }
+  ]
+ },
+ "gubre|Bitki Besinleri": {
+  "metab": "Bitki Besinleri ve Yaprak Bakım Ürünleri",
+  "meta": "Çiçekli bitki, salon bitkisi, orkide ve kaktüs için sıvı bitki besini seçimi; şase, konsantre ve hazır sprey farkı, yaprak bakım spreyleri ve su boncukları.",
+  "h1": "Bitki Besinleri",
+  "giris": "Saksıdaki çiçekli bitkiler, yeşil yapraklı salon bitkileri, orkideler ve kaktüsler için sıvı besinler ile yaprak bakım spreyleri. Besin, bitki grubuna ve ürünün formuna göre seçilir.",
+  "baslik": "Bitki grubuna göre sıvı besin ve bakım ürünü seçimi",
+  "html": "<p><strong>Bitki besinleri</strong>, saksı toprağında bitkinin tüketimiyle ve sulamayla zamanla azalan besini tamamlamak için kullanılan, çoğunlukla sıvı ürünlerdir. Azot, fosfor ve potasyumu (NPK) mikro elementlerle birlikte verirler. Bitki grubuna göre oranları ve uygulama aralıkları farklıdır.</p><h3>Bitki grubuna göre besin seçimi</h3><table><tr><th>Bitki grubu</th><th>Dikkat edilecek nokta</th><th>Ürünlerde görülen aralık</th></tr><tr><td>Çiçekli bitkiler</td><td>Tomurcuk ve çiçek döneminde artan ihtiyaç; açmış çiçeğe yoğun sıkılmaz</td><td>Haftada bir</td></tr><tr><td>Yeşil yapraklı salon bitkileri</td><td>Yaprak gelişimi; tüylü yapraklı bitkilerde besin toprağa verilir</td><td>Haftada bir ya da 10–15 günde bir</td></tr><tr><td>Orkide</td><td>Kabuk harcı hızlı süzülür; doz artırılmaz</td><td>Ürüne göre haftada bir ya da iki haftada bir</td></tr><tr><td>Kaktüs ve sukulent</td><td>Az besin ister; gövdede sıvı kalmamalı</td><td>Konsantrede ayda bir; kışın aralık açılır</td></tr><tr><td>Farklı türler bir arada</td><td>Tek besinle hepsini beslemek</td><td>Ürüne göre, örneğin 15 günde bir</td></tr></table><p>Aralıklar, ürün ambalajlarındaki önerilerden alınmıştır; kullandığınız ürünün etiketi esastır. Kışın gelişimi yavaşlayan bitkilerde besleme aktif büyüme dönemine yoğunlaştırılır.</p><h3>Şase, konsantre ve hazır sprey farkı</h3><ul><li><strong>Tek dozluk şase:</strong> 20 ml’lik paket 1 litre suya karıştırılır. Ölçü kabı gerekmez, her seferinde aynı doz hazırlanır.</li><li><strong>Konsantre sıvı:</strong> Yalnızca suyla seyreltilerek kullanılır; seyreltmeden verilmez.</li><li><strong>Hazır sprey:</strong> Seyreltme gerektirmez; yaprağa ya da saksı toprağına doğrudan püskürtülür.</li></ul><h3>Yaprak bakım ve koruma ürünleri</h3><ul><li><strong>Yaprak parlatıcı:</strong> Yeşil yapraklardaki tozu ve su lekesini alır. Çiçeğe sıkılmaz; çok yumuşak ya da tüylü yapraklı bitkilerde kullanılmaz.</li><li><strong>Bitkisel yağ esaslı spreyler:</strong> Yaprak yüzeyini ince bir katmanla örterek unlu bit ve yaprak biti gibi küçük zararlıların bitkide tutunmasını zorlaştırır. Üreticiler bu ürünleri zirai ilaç olarak değil, bakım ürünü olarak tanımlar.</li><li><strong>Mantar önleyici sprey:</strong> Yaprakta un serpilmiş gibi beyaz lekeler ya da gri küf görüldüğünde koruyucu olarak kullanılır.</li><li><strong>Su boncukları:</strong> Toprağa karıştırılan tanecikler fazla suyu çekip toprak kurudukça geri verir. 1 ölçü boncuk 3 ölçü toprakla karıştırılır.</li></ul><p>Yayılmış bir zararlı ya da ilerlemiş bir hastalıkta il veya ilçe tarım müdürlüğüne ya da bir ziraat mühendisine danışın.</p><h3>Besin verirken sık yapılan hatalar</h3><ul><li><strong>Dozu artırmak:</strong> Fazla besin kökü zorlar; önerilen oran aşılmaz.</li><li><strong>Doğrudan güneşte püskürtmek:</strong> Spreyler sabah erken ya da akşamüstü uygulanır.</li><li><strong>Kaktüsü yoğun beslemek:</strong> Kaktüs ve sukulentler doğada besince fakir topraklarda yetişir; seyrek ve ölçülü beslenir.</li></ul>",
+  "sss": [
+   {
+    "soru": "Salon bitkilerine ne sıklıkla besin verilir?",
+    "cevap": "Yeşil yapraklı salon bitkilerine yönelik sıvı besinlerde aralık genellikle haftada bir ile 10–15 günde bir arasındadır. Kışın gelişim yavaşladığı için besleme aktif büyüme dönemine yoğunlaştırılır. Kullandığınız ürünün etiketindeki sıklık esas alınır."
+   },
+   {
+    "soru": "Orkide besini yapraklara püskürtülür mü?",
+    "cevap": "Ürüne göre değişir. Şase halindeki konsantre orkide besinleri suyla karıştırılıp yalnızca harca dökülür, yaprak ve çiçeğe püskürtülmez. Sprey formundaki bazı orkide besinleri ise yaprak, kök ve harca püskürtülecek şekilde hazırlanır. Etiketteki yöntem izlenir."
+   },
+   {
+    "soru": "Kaktüs ve sukulentlere besin verilir mi?",
+    "cevap": "Verilir, ama az ve seyrek. Konsantre kaktüs besinleri ayda bir, kışın daha seyrek verilecek biçimde hazırlanır. Besin gövdeye değil toprağa uygulanır ve iyi süzülen bir toprakla birlikte kullanılır."
+   },
+   {
+    "soru": "Su boncukları nasıl kullanılır?",
+    "cevap": "Bir ölçü su boncuğu üç ölçü saksı toprağıyla karıştırılır ya da toprağın üstüne serpilir. Boncuklar fazla suyu çeker, toprak kurudukça bu suyu yavaş yavaş geri verir. Bitki her zamanki düzeninde sulanmaya devam eder."
+   }
+  ]
+ },
+ "gubre|": {
+  "baslik": "Gübre ve toprak düzenleyici seçimi hakkında",
+  "html": "<p>Gübreler kategorisi beş gruptan oluşur: <strong>Solucan Gübresi</strong>, <strong>Hümik Asit</strong>, <strong>Leonardit</strong>, <strong>Biochar</strong> ve <strong>Bitki Besinleri</strong>. Bu ürünlerin bir kısmı bitkiye besin verir, bir kısmı da toprağın bu besini tutma ve köke iletme biçimini düzenler. Doğru seçim, hangi işin yapılacağını bilmekle başlar.</p><h3>Hangi grup ne işe yarar?</h3><table><tr><th>Grup</th><th>Temel işi</th><th>Form</th><th>Ne zaman kullanılır</th></tr><tr><td>Solucan Gübresi</td><td>Organik madde ve besin katar</td><td>Katı ve sıvı</td><td>Toprak hazırlığında ve gelişim döneminde</td></tr><tr><td>Hümik Asit</td><td>Toprağın su, hava ve besin dengesini destekler</td><td>Sıvı</td><td>Ekim öncesi, dikimde ve gelişim döneminde</td></tr><tr><td>Leonardit</td><td>Hümik ve fülvik madde kaynağı; toprak yapısını iyileştirir</td><td>Katı</td><td>Ekim ya da dikim öncesi</td></tr><tr><td>Biochar</td><td>Gözenekli karbon; su ve besin tutar</td><td>Katı</td><td>Besinle yüklendikten sonra dikimde</td></tr><tr><td>Bitki Besinleri</td><td>Saksı bitkisine NPK ve mikro element verir</td><td>Sıvı, şase, sprey</td><td>Büyüme ve çiçeklenme döneminde</td></tr></table><h3>Toprağı beslemek ile bitkiyi beslemek</h3><p>Gübre, bitkinin büyümek için kullandığı azot, fosfor, potasyum ve mikro elementleri sağlar. Toprak düzenleyici ise bu besinlerin toprakta tutulmasına, kök bölgesinin havalanmasına ve suyun dengeli dağılmasına yardım eder. Organik maddesi azalmış ya da sıkışmış bir toprakta yalnız besin vermek, besinin büyük kısmının köke ulaşmadan kaybolmasına yol açabilir. Bu yüzden iki grup birbirinin yerine değil, birlikte düşünülür.</p><h3>Bir sezonda sıralama nasıl kurulur?</h3><ol><li><strong>Toprak hazırlığı:</strong> Katı solucan gübresi ve leonardit toprağa karıştırılır; biochar kullanılacaksa önceden besinle yüklenir.</li><li><strong>Dikim:</strong> Fide ya da fidan dikilirken kök bölgesine hümik asit uygulanabilir.</li><li><strong>Gelişim dönemi:</strong> Sıvı solucan gübresi ve bitki besinleriyle düzenli besleme yapılır.</li><li><strong>Sezon sonu:</strong> Yatak ve saksılarda üst katman organik maddeyle tazelenir.</li></ol><h3>Ölçeğe göre seçim</h3><p>Birkaç saksı için küçük ambalajlı sıvı ürünler ve tek dozluk şaseler işi kolaylaştırır. Bahçe yatağı ve sera için katı ürünlerin büyük torbaları, damla sulama yapılan alanlarda ise sulama suyuyla verilebilen sıvı formlar öne çıkar.</p><h3>Sık yapılan hatalar</h3><ul><li><strong>Aynı gün birden fazla ürünü yüksek dozda vermek:</strong> Uygulamaları sezona yaymak kökü zorlamaz.</li><li><strong>Etiketi okumadan seyreltmek:</strong> Konsantre ürünlerde oran üründen ürüne değişir.</li><li><strong>Toprak düzenleyiciyi besin yerine koymak:</strong> Hümik asit, leonardit ve biochar beslemenin yerini tutmaz.</li></ul>",
+  "sss": [
+   {
+    "soru": "Gübre ile toprak düzenleyici arasındaki fark nedir?",
+    "cevap": "Gübre bitkiye azot, fosfor, potasyum gibi besinleri verir. Toprak düzenleyici ise toprağın bu besinleri tutmasını, suyu dengeli dağıtmasını ve kök bölgesinin havalanmasını destekler. Hümik asit, leonardit ve biochar düzenleyici; bitki besinleri ve solucan gübresi besin kaynağıdır."
+   },
+   {
+    "soru": "Saksı bitkisi için hangi gruptan başlamalıyım?",
+    "cevap": "Saksı değişiminde toprağa katı solucan gübresi karıştırmak iyi bir başlangıçtır. Büyüme döneminde bitki grubuna uygun sıvı bitki besini ya da sıvı solucan gübresiyle düzenli besleme yapılır. Düzenleyiciler, toprak yorulduğunda ya da sıkıştığında devreye girer."
+   },
+   {
+    "soru": "Organik gübre ile sıvı bitki besini birlikte kullanılır mı?",
+    "cevap": "Kullanılabilir. Katı organik gübre toprağın organik maddesini artırır, sıvı besin ise gelişim döneminde ihtiyacı tamamlar. Aynı gün yüksek dozda iki ürün vermek yerine uygulamaları ayrı günlere yaymak ve her ürünün etiketindeki dozu korumak uygundur."
+   }
+  ]
+ },
+ "fide|Çilek Fideleri": {
+  "metab": "Çilek Fidesi: Yediveren Albion Dikimi",
+  "meta": "Yediveren Albion çilek fidesi nasıl dikilir? Tüplü ve çiçekli fide farkı, dikim aralığı, toprak pH’ı, sulama ve hasat zamanı; saksı, kule ve yatak için.",
+  "h1": "Çilek Fideleri",
+  "giris": "Gün uzunluğundan etkilenmeden sezon boyunca ürün veren yediveren Albion çilek fideleri. Tüplü ve kök topaklı gelir; saksıda, bahçe kulesinde, yatakta ve serada yetiştirilir.",
+  "baslik": "Yediveren çilek fidesi dikimi ve bakımı",
+  "html": "<p><strong>Yediveren (gün nötr) çilek</strong>, çiçeklenmesi gün uzunluğuna bağlı olmayan çilek çeşitleridir. Tek bir hasat dönemi yerine sezon boyunca çiçek açıp meyve verir. Albion, erken ürün veren bir yediveren çeşittir ve fideleri tüpte, kökü toprağıyla birlikte gelir.</p><h3>Albion çilek fidesinin yetiştirme bilgileri</h3><table><tr><th>Konu</th><th>Bilgi</th></tr><tr><td>Dikim zamanı</td><td>İlkbahar ya da sonbahar</td></tr><tr><td>Işık</td><td>Doğrudan güneş alan açık yer</td></tr><tr><td>Toprak</td><td>Organik madde içeren, su biriktirmeyen; pH 5,5–6,5</td></tr><tr><td>Dikim aralığı</td><td>Fideler arası 30–35 cm</td></tr><tr><td>Su</td><td>Metrekareye haftada yaklaşık 25 litre; yağış azsa eksik kalan verilir, kumlu toprakta aralık kısaltılır</td></tr><tr><td>Hasat</td><td>Çiçek açtıktan yaklaşık 30 gün sonra meyve olgunlaşır</td></tr></table><h3>Tüplü fide ile çiçekli fide farkı</h3><p>Tüplü fide, kökü toprağıyla birlikte gelir; çıplak köklü fideye göre dikim sonrası kök şoku azdır. Çiçekli fide ise çiçek açmış, meyveye geçmeye hazır haldedir. Çiçekli fide dikildiğinde ilk meyveler daha kısa sürede gelir.</p><h3>Çilek fidesi adım adım dikim</h3><ol><li>Drenaj delikli bir saksı, kule gözü ya da yatak hazırlayın.</li><li>Fideyi kök topunu dağıtmadan tüpten çıkarın.</li><li>Kök boğazı toprak yüzeyinde kalacak şekilde dikin; gömmeyin.</li><li>Fideler arasında 30–35 cm bırakın.</li><li>Can suyunu verin; sonraki sulamaları sabah yapın.</li><li>Meyveye toprak değmemesi için bitkinin altına saman serin.</li></ol><h3>Kaç fide almalıyım?</h3><p>Paketler 6, 12 ve 30 fide olarak hazırlanır. 6 fide birkaç saksı ya da küçük bir kule için, 12 fide bir bahçe yatağı için, 30 fide ise birkaç metrekarelik bir çilek yatağı, sera ya da tünel dikimi için uygundur. Kule gözlerinde her göze bir fide dikilir.</p><h3>Sezon boyunca bakım</h3><ul><li>Toprağı nemli tutun ama suyun birikmesine izin vermeyin; çilek kökleri yüzeye yakındır.</li><li>Bitkinin uzattığı kolları (stolon) yeni bitki istemiyorsanız kesin.</li><li>Olgunlaşan meyveleri sık toplayın; yere değen ya da yumuşamış meyveleri ayıklayın.</li></ul>",
+  "sss": [
+   {
+    "soru": "Yediveren çilek ne demek?",
+    "cevap": "Yediveren ya da gün nötr çilek, çiçeklenmesi gün uzunluğuna bağlı olmayan çeşitlerdir. Tek bir hasat dönemi yerine uygun sıcaklıkta sezon boyunca çiçek açıp meyve verir. Albion bu gruptan, erken ürün veren bir çeşittir."
+   },
+   {
+    "soru": "Çiçekli çilek fidesi dikince meyve ne zaman olur?",
+    "cevap": "Çilekte meyve, çiçek açtıktan yaklaşık 30 gün sonra olgunlaşır. Çiçekli fide çiçek açmış halde geldiği için ilk meyveler, çiçeksiz fideye göre daha kısa sürede toplanır."
+   },
+   {
+    "soru": "Çilek fidesi saksıda yetişir mi?",
+    "cevap": "Yetişir. Drenaj delikli bir saksı, bahçe kulesi ya da balkon yatağı uygundur. Fide doğrudan güneş alan bir yere konur, kök boğazı toprak yüzeyinde kalacak şekilde dikilir ve toprak su biriktirmeden nemli tutulur."
+   },
+   {
+    "soru": "Çilek fidesi ne kadar derine dikilir?",
+    "cevap": "Kök boğazı, yani yaprakların çıktığı orta kısım toprak yüzeyinde kalacak şekilde dikilir. Fazla derin dikilen çilekte bu kısım toprağa gömülür ve çürüyebilir; çok yüzeyde kalan fidede ise kökler açıkta kalıp kurur."
+   }
+  ]
+ },
+ "fide|Fide Paketleri": {
+  "metab": "Fide Paketleri: Kışlık, Salata ve Yeşillik",
+  "meta": "Kış sebzesi, salata, mutfak yeşilliği ve çilek fide paketlerinin içeriği, dikim dönemi ve yerleşim aralıkları; paketteki fideleri bahçeye nasıl dağıtacağınız.",
+  "h1": "Fide Paketleri",
+  "giris": "Birlikte yetişen sebze ve yeşillik fidelerini bir arada sunan hazır paketler. Kış sebze bahçesi, salata, mutfak yeşilliği ya da çilek ve yeşillik bahçesini tek seferde kurmak için hazırlanmıştır.",
+  "baslik": "Fide paketleriyle bahçe planlamak",
+  "html": "<p><strong>Fide paketi</strong>, aynı mevsimde yetişen ve birbirini tamamlayan birkaç çeşidin fidelerini bir araya getirir. Her paket bir bahçe amacına göre seçilmiştir; fideler tüpte, kökü toprağıyla birlikte gelir.</p><h3>Paketlerin içeriği ve dikim dönemi</h3><table><tr><th>Paket</th><th>İçerik</th><th>Dikim dönemi</th></tr><tr><td>Kış Sebze Bahçesi, 24 fide</td><td>6 beyaz lahana, 6 karnabahar, 6 brokoli, 6 alabaş</td><td>Sonbahar ya da erken ilkbahar</td></tr><tr><td>Salata Bahçesi, 36 fide</td><td>12 dev kıvırcık marul, 12 Yedikule marul, 6 sugarloaf hindiba, 6 kırmızı yapraklı hardal otu</td><td>Sonbahar ve ilkbahar</td></tr><tr><td>Mutfak Yeşilliği, 42 fide</td><td>12 geniş yaprak maydanoz, 12 kıvırcık maydanoz, 12 dereotu, 6 demet yeşil taze soğan</td><td>İlkbahar ya da sonbahar</td></tr><tr><td>Çilek ve Yeşillik, 54 fide</td><td>6 Albion çilek, 12 dev kıvırcık marul, 12 Yedikule marul, 12 geniş yaprak ve 12 kıvırcık maydanoz</td><td>İlkbahar ya da sonbahar</td></tr></table><h3>Paketteki fideleri yerleştirme aralıkları</h3><table><tr><th>Fide</th><th>Bitkiler arası aralık</th></tr><tr><td>Beyaz lahana</td><td>40–45 cm</td></tr><tr><td>Karnabahar ve brokoli</td><td>45 cm</td></tr><tr><td>Alabaş</td><td>12–15 cm</td></tr><tr><td>Marul ve sugarloaf hindiba</td><td>25–30 cm</td></tr><tr><td>Kırmızı yapraklı hardal otu</td><td>10–15 cm</td></tr><tr><td>Maydanoz</td><td>15–20 cm</td></tr><tr><td>Dereotu</td><td>20–25 cm</td></tr><tr><td>Çilek</td><td>30–35 cm</td></tr></table><h3>Paketi bahçeye dağıtma sırası</h3><ol><li>Fideleri çeşide göre ayırın ve her grubu ayrı bir bölüme planlayın.</li><li>Aralığı geniş olan lahana, karnabahar ve brokoliyi önce yerleştirin.</li><li>Marul ve hindiba gibi hızlı biten yeşillikleri kenarlara ya da iri bitkilerin arasına dikin.</li><li>Taze soğan demetlerini dikmeden önce fidelere ayırın; 5 cm kadar derin karıklara 2,5 cm arayla dikin.</li><li>Her bölümü etiketleyin; hasat zamanlarını izlemek kolaylaşır.</li></ol><h3>Neden aynı paketteki çeşitler birlikte iyi gider?</h3><p>Paketteki çeşitlerin dikim dönemi ve ışık istekleri birbirine yakındır. Kış paketindeki lahana grubu serin havada baş yapar. Salata ve yeşillik paketlerindeki bitkiler ise uzun ve sıcak günlerde çiçek sapına kalkmaya eğilimlidir; bu nedenle ilkbahar ve sonbahar dikimi öne çıkar.</p>",
+  "sss": [
+   {
+    "soru": "Fide paketindeki çeşitler aynı yere dikilir mi?",
+    "cevap": "Aynı bahçeye ya da yatağa dikilebilir, ancak her çeşit kendi aralığıyla yerleştirilir. Lahana grubuna 40–45 cm, marula 25–30 cm, maydanoza 15–20 cm bırakılır. Çeşitleri bölümlere ayırmak bakım ve hasadı kolaylaştırır."
+   },
+   {
+    "soru": "Kış sebze bahçesi paketi ne zaman dikilir?",
+    "cevap": "Paketteki beyaz lahana, karnabahar, brokoli ve alabaş serin havada baş yapar. Bu yüzden sonbaharda ya da erken ilkbaharda dikilir. Kışı ılık geçen kıyı bölgelerinde dikim takvimi daha geniştir."
+   },
+   {
+    "soru": "Mutfak yeşilliği paketi balkonda yetişir mi?",
+    "cevap": "Evet. Maydanoz, dereotu ve taze soğan güneş alan bir balkonda saksılarda yetişir. Sıcak yörelerde maydanozun öğleden sonraları gölgede kalması bitkiyi rahatlatır."
+   },
+   {
+    "soru": "Taze soğan demetleri nasıl dikilir?",
+    "cevap": "Her tüpte 5 ile 10 arasında fide bulunur. Dikmeden önce fideler birbirinden ayrılır ve 5 cm kadar derin karıklara, aralarında 2,5 cm kalacak şekilde dikilir. Yeterince büyüyenler toprağı gevşetilerek sökülür."
+   }
+  ]
+ },
+ "fide|Sebze Fideleri": {
+  "metab": "Sebze Fideleri: Lahana, Brokoli, Havuç",
+  "meta": "Lahana, brokoli, karnabahar, alabaş, pancar, havuç, taze soğan ve kuşkonmaz fidelerinin dikim aralığı, hasat yöntemi ve demet fidelerin dikimi.",
+  "h1": "Sebze Fideleri",
+  "giris": "Lahanagillerden kök sebzelere ve çok yıllık kuşkonmaza kadar tüplü, kök topaklı sebze fideleri. Serin mevsim bahçesini fideyle başlatmak hasada ulaşmayı kısaltır.",
+  "baslik": "Sebze fidelerinde aralık, hasat ve bakım",
+  "html": "<p>Bu gruptaki <strong>sebze fidelerinin</strong> çoğu lahanagiller familyasındandır: beyaz, kırmızı ve Jersey lahana, karnabahar, brokoli, Brüksel lahanası, alabaş, kara lahana ve kale. Bunlara sarı pancar, havuç, taze soğan ve kuşkonmaz eşlik eder. Çoğu serin havayı sever ve sonbaharda ya da ilkbaharın başında dikilir.</p><h3>Dikim aralığı ve hasat</h3><table><tr><th>Sebze</th><th>Bitkiler arası aralık</th><th>Hasat</th></tr><tr><td>Beyaz ve kırmızı lahana</td><td>40–45 cm, sıralar 60–75 cm</td><td>Dikimden 60–100 gün sonra, baş sertleşince</td></tr><tr><td>Karnabahar</td><td>45 cm, sıralar 60–75 cm</td><td>Baş büyüyüp tomurcuklar açmadan</td></tr><tr><td>Brokoli</td><td>45 cm, sıralar 60–75 cm</td><td>Önce ortadaki baş, sonra yan sürgünler</td></tr><tr><td>Brüksel lahanası</td><td>45–60 cm</td><td>Başlar yaklaşık 2,5 cm çapa gelince, aşağıdan yukarıya</td></tr><tr><td>Kara lahana ve kale</td><td>30–45 cm</td><td>Yapraklar birer birer, alttakilerden başlanarak</td></tr><tr><td>Alabaş</td><td>12–15 cm, sıralar 30–45 cm</td><td>Şişen gövde 5–8 cm çapa gelince</td></tr><tr><td>Sarı pancar</td><td>8–10 cm</td><td>Kök çapı 2,5–8 cm olunca</td></tr><tr><td>Kuşkonmaz</td><td>30–45 cm, sıralar 90–120 cm</td><td>Birkaç yıl sonra; sürgünler 15–20 cm uzayınca</td></tr></table><h3>Baş yapan ve yaprak veren lahanalar</h3><p>Beyaz, kırmızı ve Jersey lahana tek bir baş yapar; baş sertleşip yeterince büyüyünce bütün olarak kesilir. Kara lahana ve kale ise göbek bağlamaz. Bunlarda yapraklar alttan başlanarak birer birer koparılır ve bitki uzun süre ürün vermeyi sürdürür. Brokolide ortadaki baş kesildikten sonra yandan çıkan küçük sürgünler de toplanır.</p><h3>Demet halinde gelen fideler</h3><p>Taze soğan ve havuç fideleri tüp başına 5 ile 10 fide içeren demetler halinde gelir. Taze soğanda fideler birbirinden ayrılıp 5 cm kadar derin karıklara 2,5 cm arayla dikilir. Havuç fideleri kök topu dağıtılmadan dikkatle ayrılır; kök oluşumu başlayınca aralık 5–10 cm’ye açılır. Havuç hafif, kumlu-tınlı ve taşsız toprakta daha düzgün kök verir.</p><h3>Kuşkonmaz: çok yıllık bir yatak</h3><p>Kuşkonmaz yıllarca aynı yerde kalır; bu yüzden dikim yeri kalıcı olarak seçilir. İlkbaharda don riski geçince dikilir. İlk ürün için birkaç yıl beklenir, sonra ilkbaharda topraktan çıkan genç sürgünler 15–20 cm uzayınca kesilir. Fideyle başlamak, tohumdan yetiştirmeye göre hasada ulaşmayı kısaltır.</p><h3>Sık yapılan hatalar</h3><ul><li><strong>Karnabahar ve brokoliyi geç toplamak:</strong> Tomurcuklar açınca baş dağılır.</li><li><strong>Lahanaları sık dikmek:</strong> Baş küçük kalır, hava dolaşımı azalır.</li><li><strong>Havuçta seyreltmeyi atlamak:</strong> Kökler birbirini sıkıştırır, şekil bozulur.</li></ul>",
+  "sss": [
+   {
+    "soru": "Brokoli başı kesildikten sonra yeniden ürün verir mi?",
+    "cevap": "Evet. Ortadaki ana baş sertken ve tomurcuklar açmadan kesildikten sonra bitki yandan küçük sürgünler vermeyi sürdürür. Bu yan sürgünler de aynı biçimde, tomurcukları açmadan toplanır."
+   },
+   {
+    "soru": "Kara lahana nasıl hasat edilir?",
+    "cevap": "Kara lahana baş yapmaz. Yeterince büyüyen yapraklar alttakilerden başlanarak birer birer koparılır. Büyüme ucu korunduğu sürece bitki yeni yaprak vermeye devam eder; olgunlaşması ortalama 60–120 gün sürer."
+   },
+   {
+    "soru": "Havuç fideyle yetiştirilir mi?",
+    "cevap": "Yetiştirilir. Kök topaklı havuç fideleri dikkatle ayrılıp dikildiğinde düzgün kök yapar. Kök oluşumu başlayınca fideler arası 5–10 cm’ye açılır. Hafif, kumlu-tınlı ve taşsız toprak tercih edilir."
+   },
+   {
+    "soru": "Kuşkonmaz fidesi ne zaman ürün verir?",
+    "cevap": "Kuşkonmaz çok yıllık bir sebzedir ve ilk ürün için birkaç yıl beklemek gerekir. Sonraki yıllarda ilkbaharda çıkan genç sürgünler 15–20 cm uzayınca kesilir. İyi kurulmuş bir yatak uzun yıllar ürün verebilir."
+   }
+  ]
+ },
+ "fide|Yeşillik ve Aromatik Fideler": {
+  "metab": "Yeşillik ve Aromatik Fideler: Marul, Nane",
+  "meta": "Marul, hindiba, pazı, maydanoz, dereotu, kokulu nane, ıtır ve ananas adaçayı fideleri: dikim aralığı, toplama yöntemi ve saksıda yetiştirme notları.",
+  "h1": "Yeşillik ve Aromatik Fideler",
+  "giris": "Salata yeşillikleri, mutfak otları ve kokulu aromatik bitkilerin tüplü fideleri. Çoğu dıştan yaprak toplanarak uzun süre ürün verir; bahçede de saksıda da yetişir.",
+  "baslik": "Yeşillik ve aromatik fidelerinde dikim ve toplama",
+  "html": "<p><strong>Yeşillik ve aromatik fideler</strong>, yaprağı için yetiştirilen bitkilerdir. Marul, hindiba, pazı, hardal otu, tatsoi ve kuzu kulağı salata ve yemeklerde; maydanoz, dereotu, nane, ıtır ve ananas adaçayı ise koku ve tat için kullanılır. Bu bitkilerin çoğu tek seferde değil, parça parça toplanır.</p><h3>Dikim aralığı ve toplama yöntemi</h3><table><tr><th>Bitki</th><th>Aralık</th><th>Toplama</th></tr><tr><td>Dev kıvırcık ve Yedikule marul</td><td>25–30 cm</td><td>Baş istenen boya gelince ya da sertleşince</td></tr><tr><td>Geniş yaprak pazı</td><td>15–25 cm</td><td>Dıştaki yapraklar büyüdükçe birer birer</td></tr><tr><td>Kırmızı yapraklı hardal otu</td><td>10–15 cm</td><td>Çiçek sapı belirmeden</td></tr><tr><td>Kuzu kulağı</td><td>Yaklaşık 30 cm</td><td>İlkbahardan ilk donlara kadar yaprak yaprak</td></tr><tr><td>Maydanoz</td><td>15–20 cm</td><td>Topraktan 2,5 cm kadar yukarıdan kesilir</td></tr><tr><td>Dereotu</td><td>20–25 cm</td><td>Çiçek salkımları açana dek yaprak</td></tr><tr><td>Kokulu naneler</td><td>Bahçede 30–40 cm; saksıda kap başına 1–3 fide</td><td>Gerektikçe sürgün ucu</td></tr><tr><td>Gül damlası ıtır ve ananas adaçayı</td><td>Itır 60 cm, adaçayı 60–90 cm</td><td>Gerektikçe yaprak; adaçayında çiçek de</td></tr></table><h3>Serin mevsim yeşillikleri ve sapa kalkma</h3><p>Marul, hindiba, hardal otu, tatsoi ve pak choi gibi yeşillikler uzun ve sıcak günlerde çiçek sapı verir. Sapa kalkan bitkide yapraklar sertleşir ve tadı acılaşabilir. Bu yüzden sonbahar ve ilkbahar dikimi öne çıkar. Sıcak yörelerde marula öğleden sonra hafif gölge sağlamak bitkiyi rahatlatır. Hindibalar serin havada daha az acı olur.</p><h3>Dona hassas ve çok yıllık aromatikler</h3><ul><li><strong>Ananas adaçayı ve ıtır:</strong> Dondan zarar görür, ilkbaharda dikilir. Itır günde en az 6 saat doğrudan güneş ister; ananas adaçayı yarı gölgeye katlanır ama doğrudan güneşte daha gürbüz büyür.</li><li><strong>Kokulu naneler:</strong> Çok yıllıktır; ilkbaharda havalar yumuşayınca dikilir. Doğrudan güneşi sever, biraz gölgede de büyür.</li><li><strong>Maydanoz ve dereotu:</strong> Soğuğa dayanır; ilkbaharda ya da sonbaharda dikilir.</li></ul><h3>Saksıda yeşillik yetiştirme notları</h3><ul><li>Nane yayılarak büyür; her saksıya 1–3 fide dikmek yeterlidir.</li><li>Maydanozu sürekli kesmek yeni yaprak çıkışını sürdürür.</li><li>Pazı ve kuzu kulağında dış yaprakları toplamak, ortadaki büyüme ucunu korur.</li></ul>",
+  "sss": [
+   {
+    "soru": "Marul neden sapa kalkar?",
+    "cevap": "Marul uzun ve sıcak günlerde çiçek sapı verir. Sapa kalkan bitkinin yaprakları sertleşir ve tadı acılaşabilir. Sonbaharda ya da ilkbaharda dikim yapmak ve sıcak yörelerde öğleden sonra hafif gölge sağlamak bu riski azaltır."
+   },
+   {
+    "soru": "Maydanoz fidesinden ne zaman ilk kesim yapılır?",
+    "cevap": "Geniş yaprak maydanozda ilk kesim, dikimin üzerinden ortalama 20–35 gün geçince yapılır. Kesim topraktan 2,5 cm kadar yukarıdan yapılır; düzenli kesilen maydanoz yeni yaprak vermeyi sürdürür."
+   },
+   {
+    "soru": "Bir saksıya kaç nane fidesi dikilir?",
+    "cevap": "Nane yayılarak büyüdüğü için her saksıya 1 ile 3 fide dikmek yeterlidir. Bahçede ise fideler arasında 30–40 cm bırakılır. Kokulu nane çeşitleri çok yıllıktır ve ilkbaharda havalar yumuşayınca dikilir."
+   }
+  ]
+ },
+ "yatak|Klasik Sebze Yatakları": {
+  "metab": "Klasik Sebze Yatakları: No:1–No:10 Ölçüleri",
+  "meta": "Kare ve dikdörtgen modüler sebze yataklarının ölçüleri, toprak hacimleri ve ekim alanları; doğru boyu seçme, uzatma setiyle büyütme ve torba hesabı.",
+  "h1": "Klasik Sebze Yatakları",
+  "giris": "60×60 cm’den 165×110 cm’ye kadar kare ve dikdörtgen modüler yükseltilmiş sebze yatakları. 30 cm yüksekliğindeki gövde parçalar eklenerek büyütülebilir.",
+  "baslik": "Klasik sebze yatağında boy seçimi ve toprak hesabı",
+  "html": "<p><strong>Klasik sebze yatakları</strong>, 30 cm yüksekliğinde, kare ya da dikdörtgen formlu modüler yükseltilmiş yataklardır. Dış mekâna dayanıklı plastik gövde cıvatayla kurulur; kutuda montaj anahtarı bulunur, ek alet gerekmez. Bej ve gri renk seçenekleri vardır.</p><h3>Model ölçüleri ve toprak hacimleri</h3><table><tr><th>Model</th><th>Ölçü (cm)</th><th>Toprak hacmi</th><th>Ekim alanı</th></tr><tr><td>No:1</td><td>60 × 60</td><td>108 litre</td><td>Yaklaşık 0,36 m²</td></tr><tr><td>No:2</td><td>85 × 60</td><td>153 litre</td><td>Yaklaşık 0,51 m²</td></tr><tr><td>No:3</td><td>85 × 85</td><td>217 litre</td><td>Yaklaşık 0,72 m²</td></tr><tr><td>No:4</td><td>110 × 60</td><td>198 litre</td><td>Yaklaşık 0,66 m²</td></tr><tr><td>No:5</td><td>110 × 85</td><td>281 litre</td><td>Yaklaşık 0,94 m²</td></tr><tr><td>No:6</td><td>110 × 110</td><td>363 litre</td><td>Yaklaşık 1,21 m²</td></tr><tr><td>No:7</td><td>140 × 85</td><td>357 litre</td><td>Yaklaşık 1,19 m²</td></tr><tr><td>No:8</td><td>165 × 85</td><td>421 litre</td><td>Yaklaşık 1,40 m²</td></tr><tr><td>No:9</td><td>140 × 110</td><td>462 litre</td><td>Yaklaşık 1,54 m²</td></tr><tr><td>No:10</td><td>165 × 110</td><td>545 litre</td><td>Yaklaşık 1,82 m²</td></tr></table><h3>Hangi boy size uygun?</h3><ul><li><strong>Erişim:</strong> 60 ve 85 cm genişlikteki yataklarda bir kenardan ortaya kolayca uzanılır. 110 cm genişlikteki modellere iki yandan ulaşılabilecek şekilde yer bırakın.</li><li><strong>İlk yatak:</strong> Sebze yetiştirmeyi ilk kez deneyecekler için No:1 ya da No:2 yönetilebilir bir başlangıçtır.</li><li><strong>Ürün çeşidi:</strong> Ortada bir iki domates ya da biber, kenarlarda yeşillik ve aromatik ot düşünülüyorsa No:3 ve üzeri rahat bir plan verir.</li><li><strong>Birden fazla yatak:</strong> Tek büyük yatak yerine aralarında yol bırakılan iki küçük yatak, bakımı ve münavebeyi kolaylaştırır.</li></ul><h3>Yatağı sonradan büyütmek</h3><p>Yataklar modülerdir. Uzatma seti iki düz parça ve 8 cıvatadan oluşur; yatağın bir kenarı açılıp parçalar araya eklenir ve ekim alanı 25 cm genişler. Set tek başına yatak değildir. Renk uyumu için bej yatağa bej, gri yatağa gri set seçilir.</p><h3>Kaç torba toprak gerekir?</h3><p>Toprak hacmi tablodaki litre değeridir. Torba sayısı, bu değerin torba hacmine bölünmesiyle bulunur. Örneğin 217 litrelik No:3, 50 litrelik torbalarla yaklaşık 4,5 torba eder. İlk sulamadan sonra toprak birkaç gün içinde oturacağı için hesaba küçük bir pay eklemek gerekir.</p><h3>Bitki destek ünitesiyle kullanım</h3><p>60, 85 ve 110 cm genişlikteki yataklara uygun bitki destek üniteleri vardır. Ünitenin boyu yatağın boyuyla eşleşecek şekilde seçilir; böylece domates, hıyar ve fasulye aynı yatakta yukarı yönlendirilebilir.</p>",
+  "sss": [
+   {
+    "soru": "No:3 sebze yatağına kaç torba toprak gerekir?",
+    "cevap": "No:3 yatağın toplam hacmi 217 litredir. 50 litrelik torbalarla yaklaşık 4,5 torba eder. İlk sulamadan sonra toprak oturacağı için bir miktar fazlasını hesaplamak uygundur."
+   },
+   {
+    "soru": "Sebze yatağı sonradan büyütülebilir mi?",
+    "cevap": "Evet. Yataklar modülerdir. Uzatma setindeki iki düz parça yatağın bir kenarına eklenerek ekim alanını 25 cm genişletir. Set yalnız uyumlu modüler yataklarla kullanılır."
+   },
+   {
+    "soru": "Plastik sebze yatağı açıkta bozulur mu?",
+    "cevap": "Gövde yağmur, güneş ve sıcak-soğuk değişimine dayanacak şekilde dış mekân için üretilmiştir. Plastik olduğu için çürüme ya da pas sorunu yaşanmaz; kışın boş kaldığında da yerinde bırakılabilir."
+   }
+  ]
+ },
+ "yatak|Uzun Sebze Yatakları": {
+  "metab": "Uzun Sebze Yatakları: 190–500 cm Uzun Seri",
+  "meta": "190 cm’den 500 cm’ye uzun seri sebze yatakları: 34, 60 ve 85 cm genişlik seçenekleri, ekim alanı ve toprak ihtiyacı, gergi telleri ve sıralı ekim planı.",
+  "h1": "Uzun Sebze Yatakları",
+  "giris": "Bahçede uzun sıralar halinde sebze yetiştirmek için 190, 290, 400 ve 500 cm boyunda, 34, 60 ve 85 cm genişliğinde modüler yükseltilmiş yataklar.",
+  "baslik": "Uzun sebze yatağında genişlik seçimi ve sıralı ekim",
+  "html": "<p><strong>Uzun seri sebze yatakları</strong>, 30 cm yüksekliğinde ve 190–500 cm boyunda modüler yataklardır. Klasik tarla sırasına benzeyen bir düzen sunar; yatak boyunca sıralı ekim ve bölüm bölüm ürün nöbeti (münavebe) yapmayı kolaylaştırır.</p><h3>Ölçüler, ekim alanı ve toprak ihtiyacı</h3><table><tr><th>Boy</th><th>34 cm genişlik</th><th>60 cm genişlik</th><th>85 cm genişlik</th></tr><tr><td>190 cm</td><td>No:30 · 0,63 m² · 180 L</td><td>No:34 · 1,12 m² · 310 L</td><td>No:38 · 1,59 m² · 450 L</td></tr><tr><td>290 cm</td><td>No:31 · 0,97 m² · 270 L</td><td>No:35 · 1,72 m² · 480 L</td><td>No:39 · 2,44 m² · 680 L</td></tr><tr><td>400 cm</td><td>No:32 · 1,34 m² · 380 L</td><td>No:36 · 2,38 m² · 670 L</td><td>No:40 · 3,38 m² · 950 L</td></tr><tr><td>500 cm</td><td>No:33 · 1,68 m² · 470 L</td><td>No:37 · 2,98 m² · 830 L</td><td>No:41 · 4,23 m² · 1180 L</td></tr></table><p>Alan ve litre değerleri yaklaşıktır; toprak pakete dahil değildir.</p><h3>Genişlik nasıl seçilir?</h3><ul><li><strong>34 cm:</strong> Tek sıra dikim için dar bir şerit; çit, duvar ya da yol kenarına uyar.</li><li><strong>60 cm:</strong> İki sıra dikime izin verir; bir kenardan ortaya uzanılabilir.</li><li><strong>85 cm:</strong> İki ya da üç sıra dikim yapılır; ortaya iki yandan rahat erişilir.</li></ul><h3>Uzun yatakta sıralı ekim planı</h3><p>Yatak boyu bölümlere ayrılır. Bir bölümde domates ve biber, bir bölümde destekli fasulye ya da bezelye, uçlarda marul ve soğan gibi kısa türler yer alabilir. Her yıl türlerin bölümünü kaydırmak, aynı sebzenin aynı yere art arda dikilmesini önler ve toprağın tek yönlü yorulmasını azaltır. Sıra üzerindeki bitki sayısı, türün dikim aralığı yatak boyuna bölünerek bulunur.</p><h3>Kurulumda dikkat edilecekler</h3><ol><li>Hacim büyük olduğu için doldurmaya başlamadan önce yatağın kesin yerini belirleyin ve zemini düzleyin.</li><li>Parçaları kutudaki M6×16 cıvatalar ve anahtarla birleştirin.</li><li>Gergi tellerini doldurmadan önce takın; teller uzun kenarların toprak basıncıyla dışa açılmasını önler.</li><li>Süzek, kompostlu bir toprağı katman katman doldurun ve ilk sulamadan sonra çöken kısmı tamamlayın.</li></ol>",
+  "sss": [
+   {
+    "soru": "Uzun sebze yatağında gergi teli ne işe yarar?",
+    "cevap": "Gergi telleri ya da destek milleri yatağın uzun kenarlarını birbirine bağlar. Toprakla dolan uzun yatakta kenarların dışa doğru açılmasını önler. Bu yüzden yatak doldurulmadan önce yerlerine takılmalıdır."
+   },
+   {
+    "soru": "500 cm uzunluğundaki yatağa ne kadar toprak gerekir?",
+    "cevap": "85 cm genişlikteki No:41 için yaklaşık 1180 litre, 60 cm genişlikteki No:37 için yaklaşık 830 litre, 34 cm genişlikteki No:33 için yaklaşık 470 litre toprak gerekir. Toprak pakete dahil değildir."
+   },
+   {
+    "soru": "Uzun yatakta münavebe nasıl yapılır?",
+    "cevap": "Yatak boyu birkaç bölüme ayrılır ve her bölüme bir sebze grubu verilir. Ertesi yıl gruplar bir bölüm kaydırılır. Böylece aynı sebze aynı toprağa art arda dikilmez ve toprak tek yönlü yorulmaz."
+   }
+  ]
+ },
+ "yatak|Şekilli Sebze Yatakları": {
+  "metab": "Şekilli Sebze Yatakları: Köşeli ve Bölmeli",
+  "meta": "Köşeli ve bölmeli şekilli sebze yatakları: kapladığı alan ve parça sayıları, bölmelere göre ekim planı, toprak hesabı ve kurulumda zemin tesviyesi.",
+  "h1": "Şekilli Sebze Yatakları",
+  "giris": "Düz dikdörtgen yerine köşeli ve bölmeli planlara sahip modüler sebze yatakları. Teras köşelerini ve bahçenin düzensiz alanlarını ekime açar, ekimi bölümlere ayırmayı kolaylaştırır.",
+  "baslik": "Şekilli sebze yatağında yerleşim, bölme ve toprak hesabı",
+  "html": "<p><strong>Şekilli sebze yatakları</strong>, 30 cm yüksekliğindeki modüler parçaların düz dikdörtgen yerine modele özel bir plana göre birleştirilmesiyle kurulur. Köşeli ve girintili gövde, yatağın içinde doğal bölmeler oluşturur. Bu da farklı bitki gruplarını aynı yatakta ayrı tutmayı kolaylaştırır.</p><h3>Modellerin kapladığı alan</h3><table><tr><th>Kapladığı alan</th><th>Model ve parça sayısı</th></tr><tr><td>140 × 85 cm</td><td>No:11 (16 parça), No:13 (16 parça)</td></tr><tr><td>110 × 110 cm</td><td>No:19 (16 parça), No:23 (22 parça)</td></tr><tr><td>140 × 140 cm</td><td>No:16 (20 parça), No:20 (20 parça)</td></tr><tr><td>165 × 110 cm</td><td>No:26 (30 parça)</td></tr><tr><td>165 × 140 cm</td><td>No:14 (22 parça), No:24 (28 parça)</td></tr><tr><td>165 × 165 cm</td><td>No:21 (24 parça)</td></tr><tr><td>190 × 110 cm</td><td>No:28 (44 parça)</td></tr><tr><td>190 × 190 cm</td><td>No:22 (28 parça)</td></tr><tr><td>220 × 140 cm</td><td>No:12 (26 parça)</td></tr><tr><td>220 × 220 cm</td><td>No:17 (32 parça)</td></tr><tr><td>240 × 190 cm</td><td>No:15 (32 parça), No:25 (40 parça)</td></tr><tr><td>270 × 140 cm</td><td>No:29 (42 parça)</td></tr><tr><td>300 × 165 cm</td><td>No:27 (50 parça)</td></tr><tr><td>300 × 300 cm</td><td>No:18 (44 parça)</td></tr></table><p>Aynı alanı kaplayan modeller iç planlarıyla birbirinden ayrılır; plan, kurulum kılavuzunda gösterilir.</p><h3>Bölmelere göre ekim planı</h3><ul><li><strong>Geniş bölüm:</strong> Domates, biber ve patlıcan gibi yayılan yaz sebzeleri.</li><li><strong>Orta bölmeler:</strong> Marul, roka ve ıspanak gibi yapraklılar.</li><li><strong>Dar uçlar ve köşeler:</strong> Fesleğen ve kekik gibi kompakt otlar ya da tozlayıcıları çeken çiçekler.</li></ul><p>Her yıl grupların bölmesini değiştirmek ürün nöbetini kolaylaştırır. Bitki sayısı, türlerin dikim aralığını yatağın iç planı üzerine çizerek hesaplanır.</p><h3>Toprak miktarı nasıl hesaplanır?</h3><p>Şekilli modellerin litre değeri ürün bilgisinde verilmez. Kurulumdan sonra yatağın iç planı dikdörtgen parçalara bölünür. Her parçanın eni ve boyu ölçülüp 30 cm doldurma derinliğiyle çarpılır, sonuçlar toplanır. Santimetreküp cinsinden bulunan değer 1000’e bölünerek litreye çevrilir.</p><h3>Kurulumda dikkat edilecekler</h3><ol><li>Zemini tesviye edin; geniş planlı yatakta eğim, sulama suyunun bir köşede toplanmasına yol açar.</li><li>Parçaları kılavuzdaki plana göre birleştirin.</li><li>Alt kısma kaba organik materyal, üste sebze toprağı ve kompost karışımı koyabilirsiniz.</li><li>Bahçe düzeni değişirse yatak sökülüp başka bir yerde yeniden kurulabilir.</li></ol>",
+  "sss": [
+   {
+    "soru": "Şekilli sebze yatağına ne kadar toprak gerekir?",
+    "cevap": "Şekilli modellerin litre değeri verilmez. Yatağın iç planı dikdörtgen parçalara ayrılır, her parçanın eni ve boyu 30 cm derinlikle çarpılır ve sonuçlar toplanır. Santimetreküp değeri 1000’e bölünerek litre bulunur; oturma payı için biraz fazlası hesaplanır."
+   },
+   {
+    "soru": "Şekilli yatak kurulduktan sonra taşınabilir mi?",
+    "cevap": "Evet. Parçalar modüler olduğu için yatak sökülüp başka bir noktada yeniden kurulabilir. Taşımadan önce toprağın boşaltılması gerekir."
+   },
+   {
+    "soru": "Şekilli yatakta hangi bitkiler nereye dikilir?",
+    "cevap": "Geniş bölüme domates, biber ve patlıcan gibi yayılan sebzeler, orta bölmelere marul ve roka gibi yapraklılar, dar uçlara ve köşelere fesleğen ve kekik gibi kompakt otlar ya da çiçekler dikilir."
+   }
+  ]
+ },
+ "yatak|Balkon ve Teras Sebze Yatakları": {
+  "metab": "Balkon ve Teras Sebze Yatakları: Ayaklı",
+  "meta": "Kapalı tabanlı, tekerlekli, sehpalı ve gölgelikli balkon sebze yatakları: yükseklik, toprak hacmi, taşıma kapasitesi ve hangi balkona hangi modelin uyduğu.",
+  "h1": "Balkon ve Teras Sebze Yatakları",
+  "giris": "Balkon ve teras zemininde suyu toplayan kapalı tabanlı, tekerlekli ve bel hizasında çalışmayı sağlayan sehpalı sebze yatakları. Bazı modellerde yaz güneşine karşı gölgelik çerçevesi bulunur.",
+  "baslik": "Balkon sebze yatağı modelleri ve seçim ölçütleri",
+  "html": "<p><strong>Balkon ve teras sebze yatakları</strong>, bahçe zemini yerine sert zeminde kullanılmak üzere tasarlanır. Süzülen su ve toprak bir tepside ya da altlıkta toplanır, zemin ıslanmaz. Modeller yükseklik, hareket kabiliyeti ve gölgelik seçeneğiyle ayrılır.</p><h3>Modellerin karşılaştırması</h3><table><tr><th>Model</th><th>Toprak</th><th>Toplam yükseklik</th><th>Öne çıkan özellik</th></tr><tr><td>No:4 sabit ayaklı, 110 × 60 cm</td><td>Yaklaşık 198 L, 30 cm derinlik</td><td>38 cm</td><td>16 ayak; alt tepsi; 400 kg taşıma kapasitesi</td></tr><tr><td>No:4 tekerlekli, 110 × 60 cm</td><td>Yaklaşık 198 L</td><td>38 cm</td><td>16 tekerlek; dolu haldeyken itilerek yer değiştirir</td></tr><tr><td>Sehpalı, 60 × 112 cm</td><td>Yaklaşık 200 L</td><td>80 cm</td><td>Galvaniz sehpa; ekim ve hasat bel hizasında</td></tr><tr><td>Tekerlekli sehpalı</td><td>Yaklaşık 200 L</td><td>88 cm</td><td>6 frenli tekerlek</td></tr><tr><td>Gölgelikli sehpalı</td><td>Yaklaşık 200 L</td><td>1,92 m</td><td>Yatağın 1,12 m üstünde gölgelik çerçevesi</td></tr><tr><td>Gölgelikli tekerlekli sehpalı</td><td>Yaklaşık 200 L</td><td>2,00 m</td><td>Gölgelik çerçevesi ve 6 frenli tekerlek</td></tr></table><h3>Hangi balkona hangi model?</h3><ul><li><strong>Geniş ve sabit düzen:</strong> Sabit ayaklı No:4, zemine yakın ve dengeli durur.</li><li><strong>Güneşi mevsime göre değişen balkon:</strong> Tekerlekli modeller sabah güneşine ya da öğleden sonra gölgeye kaydırılır.</li><li><strong>Eğilmekte zorlananlar:</strong> Sehpalı modellerde çalışma bel hizasında yapılır; diz çökmek gerekmez.</li><li><strong>Öğle güneşi sert balkonlar:</strong> Gölgelik çerçevesine yazın gölge filesi gerilerek fide ve yeşillikler korunur.</li></ul><h3>Balkonda yükseklik ve bitki seçimi</h3><p>30 cm toprak derinliği domates, biber, patlıcan, çilek, fasulye ve salata yeşilliklerine yeter. Sehpalı yataklarda uzun boylu domatesler göz hizasını geçebilir; çeri ya da bodur çeşitler daha kolay yönetilir. Boylu sebzeleri balkon duvarı tarafına, yeşillikleri ön sıraya almak ışığı paylaştırır.</p><h3>Kurulumda dikkat edilecekler</h3><ol><li>Kurulum yerini doldurmadan önce belirleyin; ıslak toprakla dolu yatak ağırdır.</li><li>Balkonun taşıma durumunu ve tepsiden süzülen suyun tahliyesini kontrol edin.</li><li>Sehpalı modellerde önce sehpayı kurun, altlığı yerleştirin, sonra yatağı üstüne birleştirin.</li><li>Tekerlekli modellerde yatağı yerine getirdikten sonra frenleri kilitleyin.</li></ol>",
+  "sss": [
+   {
+    "soru": "Balkon sebze yatağında su zemine akar mı?",
+    "cevap": "Kapalı tabanlı modellerde süzülen su taban kanalları ve köşe tahliyeleriyle alt tepsiye iner; sehpalı modellerde ise yatak altlığı suyu ve toprağı tutar. Bu sayede balkon zemini ıslanmaz. Tepside biriken su düzenli olarak boşaltılır."
+   },
+   {
+    "soru": "Sehpalı sebze yatağının yüksekliği ne kadar?",
+    "cevap": "Sabit sehpalı modelde toplam yükseklik 80 cm, tekerlekli sehpalı modelde 88 cm’dir. Gölgelikli modellerde gölgelik çerçevesiyle birlikte toplam yükseklik 1,92 m ve 2,00 m’ye çıkar."
+   },
+   {
+    "soru": "Tekerlekli yatak toprakla doluyken taşınır mı?",
+    "cevap": "Tekerlekli modeller toprakla dolu ve sulanmış haldeyken düz zeminde itilerek yer değiştirebilir. Yatak yerine getirildikten sonra frenli modellerde tekerlekler kilitlenir."
+   }
+  ]
+ },
+ "yatak|Çiçeklik Serisi Yataklar": {
+  "metab": "Çiçeklik Serisi: Dar Yükseltilmiş Yataklar",
+  "meta": "34 cm genişliğindeki dar çiçeklik yatakları: 60, 85, 110 ve 140 cm boy seçenekleri, uygun çiçek ve aromatikler, duvar dibinde yerleşim ve süzek toprak.",
+  "h1": "Çiçeklik Serisi Yataklar",
+  "giris": "Duvar dibi, çit kenarı ve korkuluk önü gibi ince şeritler için 34 cm genişliğinde, 30 cm yüksekliğinde dar yükseltilmiş yataklar. Çiçek ve aromatik bitkileri tek ya da çift sıra halinde toplar.",
+  "baslik": "Dar çiçeklik yatağında bitki seçimi ve yerleşim",
+  "html": "<p><strong>Çiçeklik serisi</strong>, 34 cm genişliğinde ve 30 cm yüksekliğinde dar modüler yataklardır. Geniş bir sebze yatağının sığmadığı ince şeritleri ekime açar; balkon, teras, bahçe ve peyzaj alanlarında kullanılır.</p><h3>Boy seçenekleri</h3><table><tr><th>Model</th><th>Ölçü</th><th>Parça sayısı</th></tr><tr><td>No:0</td><td>60 × 34 × 30 cm</td><td>6</td></tr><tr><td>No:1V2</td><td>85 × 34 × 30 cm</td><td>8</td></tr><tr><td>No:2V2</td><td>110 × 34 × 30 cm</td><td>10</td></tr><tr><td>No:3V2</td><td>140 × 34 × 30 cm</td><td>12</td></tr></table><h3>Dar yatağa hangi bitkiler uyar?</h3><ul><li><strong>Mevsimlik çiçekler:</strong> Petunya, sardunya ve kadife çiçeği.</li><li><strong>Kurakçıl aromatikler:</strong> Lavanta, biberiye ve kekik.</li><li><strong>Mutfak otları:</strong> Maydanoz, nane ve fesleğen.</li><li><strong>Alçak boylu süs bitkileri:</strong> Kompakt ve sarkan türler.</li></ul><p>34 cm genişlik genellikle tek sıra, küçük bitkilerde iki seyrek sıra dikime izin verir. Geniş yapraklı tek bir bitki yerine birkaç kompakt bitki seçmek alanı daha iyi kullanır.</p><h3>Duvar dibinde yerleşim</h3><ol><li>Yatağı duvara birkaç santimetre mesafe bırakarak yerleştirin; arka kenar da sulanabilsin ve su arkada birikmesin.</li><li>Balkonda süzülen suyun tahliye edilebileceği bir nokta seçin.</li><li>Yatağı çiçek ve aromatikler için hafif, süzek bir karışımla doldurun; kum ya da perlit eklenebilir.</li><li>Lavanta gibi ıslak kökü sevmeyen türler için alta ince bir çakıl katmanı serin.</li></ol><h3>Dar yatakta sulama ve bakım</h3><p>Dar yataklarda toprak hacmi küçük olduğu için toprak geniş modellere göre daha çabuk kurur. Sıcak günlerde toprağın üst katmanı daha sık kontrol edilir. Bitkileri sık dikmemek hava dolaşımını korur. Düzen değiştiğinde çiçeklik sökülüp başka bir yerde kurulabilir.</p><h3>Birden fazla çiçeklikle düzen kurmak</h3><p>Uzun bir duvar boyunca birkaç çiçekliği uç uca dizmek, tek parça uzun bir yatağa göre yerleşimi esnek tutar. Kısa boylar köşelere ve merdiven yanlarına, uzun boylar düz duvar önüne yerleştirilir. Her çiçekliğe farklı bir bitki grubu vermek, sulama ihtiyacı birbirine yakın bitkileri bir arada tutmayı da sağlar.</p><p>Çiçeklik boyları, bitki destek ünitelerinin kemer tipi modeliyle de eşleşir; 110 ve 140 cm’lik çiçeklikler iki yatak arasına kurulan yeşil tünelin bir kenarı olarak kullanılabilir.</p>",
+  "sss": [
+   {
+    "soru": "Çiçeklik yatağı balkona uygun mu?",
+    "cevap": "Evet. 34 cm’lik eni sayesinde balkon ve teras kenarına, korkuluk önüne sığar. Yatağı süzülen suyun tahliye edilebileceği bir noktaya yerleştirmek ve dolu yatağın ağırlığını göz önünde bulundurmak gerekir."
+   },
+   {
+    "soru": "Çiçeklik yatağına kaç sıra bitki dikilir?",
+    "cevap": "34 cm genişlik genellikle tek sıra dikime uygundur. Küçük boylu bitkilerde iki seyrek sıra yapılabilir. Sıra üzerindeki bitki sayısı türün olgun genişliğine göre belirlenir."
+   },
+   {
+    "soru": "Lavanta çiçeklikte nasıl yetiştirilir?",
+    "cevap": "Lavanta ıslak kökü sevmez. Çiçekliğin altına ince bir çakıl katmanı serilir, üstü kum ya da perlit eklenmiş süzek bir karışımla doldurulur. Yatak güneş alan bir yere konur ve sulama toprak kurudukça yapılır."
+   }
+  ]
+ },
+ "yatak|Bitki Destek Üniteleri": {
+  "metab": "Bitki Destek Üniteleri: Sebze Yatağı İskelesi",
+  "meta": "Sebze yatağına takılan galvaniz bitki destek ünitesi ve kemer tipi yeşil tünel: hangi yatağa hangi boy, kurulum sırası, ip aralığı ve sarılıcı sebzeler.",
+  "h1": "Bitki Destek Üniteleri",
+  "giris": "Modüler sebze yataklarının kenarlarına takılan galvaniz çerçeveler ve iki yatak arasına kurulan kemer tipi tünel. Domates, hıyar, fasulye ve bezelyeyi yukarı yönlendirir.",
+  "baslik": "Bitki destek ünitesi seçimi ve kurulumu",
+  "html": "<p><strong>Bitki destek ünitesi</strong>, sebze yatağının kısa kenarlarına sabitlenen galvaniz bir çerçevedir. 149,5 cm’lik dört dikme yatağın üstünde yaklaşık 153 cm yükselen bir iskelet oluşturur. Aradan gerilen iplere sarılan sebzeler yere yatmadan yukarı büyür.</p><h3>Hangi yatağa hangi ünite?</h3><table><tr><th>Yatak genişliği</th><th>Ünite boy seçenekleri</th><th>Örnek eşleşme</th></tr><tr><td>60 cm</td><td>85 ve 110 cm</td><td>85 × 60 cm yatağa 85 cm seçeneği</td></tr><tr><td>85 cm</td><td>85, 110, 140 ve 165 cm</td><td>165 × 85 cm No:8 yatağa 165 cm seçeneği</td></tr><tr><td>110 cm</td><td>110, 140 ve 165 cm</td><td>140 × 110 cm yatağa 140 cm seçeneği</td></tr></table><p>Ünite, yatağın genişliğine göre seçilir; boy seçeneği ise yatağın uzunluğuyla eşleşmelidir.</p><h3>Kemer tipi ünite: iki yatak arası tünel</h3><p>Kemer tipi ünite, yan yana kurulan iki yatağın arasındaki yolu üstünden geçen bir kemerle yeşil tünele çevirir. Geçiş genişliği 153 cm, tepe yüksekliği zeminden 202 cm’dir. İki yatağın boyu aynı olmalıdır, genişlikleri farklı olabilir. 110, 140 ve 165 cm boylarda iki kemer, 190 cm boyda üç kemer bulunur; 110 ve 140 cm’lik çiçeklikler de kemerin bir kenarı olabilir.</p><h3>Kurulum sırası</h3><ol><li>Yatağı kurun ve dört birleştirme aparatını kısa kenarlardaki cıvatalara takın.</li><li>Yatağı toprakla doldurun ve toprağın oturmasını bekleyin; dolu yatakta ünite daha sağlam durur.</li><li>Dikmeleri aparatlara oturtun, üst çerçeveyi köşe konnektörleriyle tamamlayın.</li><li>İpleri yaklaşık 20 cm arayla gerin.</li></ol><p>Kemer tipinde yataklar aralarında 153 cm kalacak şekilde paralel kurulur ve aparatlar yola bakan uzun kenarlara takılır. Sebze yatağı, ip, toprak ve bitki ünitelere dahil değildir.</p><h3>Dikey büyümenin bakıma etkisi</h3><p>Yukarı yönlendirilen bitkide yapraklar arasında hava daha rahat dolaşır, ıslanan yaprak çabuk kurur. Meyveler toprağa değmez, hasat ayakta yapılır. Sezon sonunda bitkiyle birlikte kompostlanabilen jüt ya da pamuk ip kullanmak temizliği kolaylaştırır.</p>",
+  "sss": [
+   {
+    "soru": "Bitki destek ünitesi hangi sebzeler için kullanılır?",
+    "cevap": "Domates, salatalık, hıyar, fasulye ve bezelye gibi sarılan ya da desteğe ihtiyaç duyan sebzeler için kullanılır. Bitkiler dikmeler arasına gerilen iplere sarılarak yere yatmadan yukarı büyür."
+   },
+   {
+    "soru": "Destek ünitesi yatağa ne zaman takılır?",
+    "cevap": "Birleştirme aparatları yatak kurulurken kısa kenarlardaki cıvatalara takılır. Dikmeler ve üst çerçeve ise yatak toprakla doldurulup toprak oturduktan sonra yerleştirilir; dolu yatakta ünite daha sağlam durur."
+   },
+   {
+    "soru": "Kemer tipi ünite için yatakların aynı ölçüde olması gerekir mi?",
+    "cevap": "İki yatağın boyu aynı olmalıdır, genişlikleri farklı olabilir. Örneğin 85 cm ve 60 cm genişlikte iki yatak karşılıklı kurulabilir. Yataklar arasında 153 cm geçiş bırakılır."
+   }
+  ]
+ },
+ "yatak|Dikey Tarım Kuleleri": {
+  "metab": "Dikey Tarım Kuleleri: Yediveren ve Yonca",
+  "meta": "Yediveren ve Yonca bahçe kuleleri: göz sayısı, ölçüler, kat ilavesiyle büyütme sınırları, tekerlek seti taşıma kapasitesi ve kulede yetişen bitkiler.",
+  "h1": "Dikey Tarım Kuleleri",
+  "giris": "Bitkileri yan yana değil üst üste yetiştiren dikey bahçe kuleleri, kat ilaveleri ve tekerlek seti. Küçük bir zemin payında çilek, yeşillik ve aromatik otlar için onlarca dikim gözü sunar.",
+  "baslik": "Dikey bahçe kulesi seçimi, büyütme ve taşıma",
+  "html": "<p><strong>Dikey tarım kulesi</strong>, dikim gözlerini üst üste dizen modüler bir yetiştirme kabıdır. Su tepeden tek noktadan verilir ve katlar boyunca aşağı dağılır. Seride iki kule ailesi vardır: geniş gövdeli <strong>Yediveren</strong> ve dar gövdeli <strong>Yonca</strong>.</p><h3>Kule modellerinin karşılaştırması</h3><table><tr><th>Özellik</th><th>Yediveren 42 gözlü</th><th>Yonca 6 kat</th><th>Yonca 8 kat</th></tr><tr><td>Dikim gözü</td><td>42</td><td>24</td><td>32 (kat başına 4)</td></tr><tr><td>Yükseklik</td><td>100 cm</td><td>75 cm</td><td>100 cm</td></tr><tr><td>Genişlik</td><td>55 cm</td><td>35 cm</td><td>35 cm</td></tr><tr><td>Göz ölçüsü</td><td>15 cm genişlik, 16 cm derinlik</td><td>Ürün bilgisinde yok</td><td>Ürün bilgisinde yok</td></tr><tr><td>Kat ilavesi</td><td>55 cm, her kat 15 cm yükseltir</td><td>35 cm, her kat 11 cm yükseltir</td><td>35 cm, her kat 11 cm yükseltir</td></tr><tr><td>Azami kat</td><td>20</td><td>15</td><td>15</td></tr></table><h3>Hangi kule kime uygun?</h3><ul><li><strong>Yediveren:</strong> Daha çok göz ve daha derin gözler isteyenler için. 1 m²’den küçük bir zemine sığar; alt katta tahliye için 2 tapa bulunur.</li><li><strong>Yonca:</strong> 35 cm’lik gövdesiyle küçük balkonlarda köşeye ya da duvar dibine sığar. Sabit tabanlıdır.</li></ul><h3>Kuleyi kat ekleyerek büyütmek</h3><p>Kat ilaveleri yalnız kendi serisiyle çalışır: Yediveren ilavesi Yonca kulesine, Yonca ilavesi Yediveren kulesine takılmaz. Kat eklemeden önce kulenin bulunduğu yerin tavan ya da saçak yüksekliği ölçülür. Kule uzadıkça devrilmeye karşı düz ve sağlam bir zemin seçilir; rüzgâr alan balkonlarda kule duvara yakın konumlandırılır. Yeni kat, alttaki katların toprağı oturduktan sonra doldurulur.</p><h3>Tekerlek seti ve ağırlık</h3><p>Tekerlek seti, kulenin tabanına takılan 7 adet 11 mm sekmanlı tekerlekten oluşur ve Yediveren ile Yonca kulelerinde kullanılır. Toplam taşıma kapasitesi 175 kg’dır. Toprakla dolu ve sulanmış kulenin ağırlığı kat eklendikçe artar; bu sınır her kat ilavesinde yeniden hesaplanır.</p><h3>Kulede ne yetişir?</h3><p>Kule gözleri kökü yüzeyde kalan, boyu kısa bitkiler içindir: çilek, marul, roka, tere, maydanoz, fesleğen, nane, kekik ve kompakt sebze çeşitleri. Çilekte sarkan meyveler toprağa değmeden olgunlaşır.</p>",
+  "sss": [
+   {
+    "soru": "Yediveren kat ilavesi Yonca kulesine takılır mı?",
+    "cevap": "Hayır. Kat ilaveleri yalnız kendi serisindeki kulelerle çalışır. Yediveren ilavesi 55 cm, Yonca ilavesi 35 cm genişliğindedir. Sipariş öncesinde kulenin hangi seriden olduğu kontrol edilmelidir."
+   },
+   {
+    "soru": "Bahçe kulesi en fazla kaç kata çıkarılabilir?",
+    "cevap": "Uyumlu sistemde Yediveren kulesi 20 kata, Yonca kulesi 15 kata kadar çıkarılabilir. Yediveren’de her kat 15 cm, Yonca’da 11 cm yükseklik ekler. Kule uzadıkça zeminin sağlamlığı ve devrilme riski göz önünde bulundurulur."
+   },
+   {
+    "soru": "Tekerlek seti kaç kilogram taşır?",
+    "cevap": "Yedi tekerlekten oluşan setin toplam taşıma kapasitesi 175 kg’dır. Kulenin toprakla dolu ve sulanmış haldeki ağırlığı bu sınırı aşmamalıdır; kat ilavesi yapıldıkça hesap yenilenir."
+   }
+  ]
+ },
+ "saksi|Dekoratif Saksılar": {
+  "metab": "Dekoratif Saksılar: İç ve Dış Mekân Modelleri",
+  "meta": "Fiber, tabaklı, askılı, ayaklı, şeffaf ve dış mekân dekoratif saksıları: kullanım yerine göre model seçimi, örnek ölçüler ve hangi bitkiye hangi saksı.",
+  "h1": "Dekoratif Saksılar",
+  "giris": "Masa üstü mini saksılardan alan bölücü separatörlere ve büyük dış mekân saksılarına kadar iç ve dış mekân dekoratif saksıları. Model, bitkinin durduğu yere ve büyüklüğüne göre seçilir.",
+  "baslik": "Kullanım yerine göre dekoratif saksı seçimi",
+  "html": "<p><strong>Dekoratif saksılar</strong>, bitkiyi taşımanın yanında bulunduğu mekânın düzenine de katkı veren kaplardır. Bu grupta fiber gövdeli büyük saksılar, tabağı gövdeye bütünleşik plastik saksılar, korkuluk saksıları, ayaklı masa üstü modeller ve şeffaf orkide saksıları yer alır.</p><h3>Hangi yere hangi model?</h3><table><tr><th>Kullanım yeri</th><th>Model tipi</th><th>Örnek ölçü</th></tr><tr><td>Kafe, ofis, teras bölmesi</td><td>Fiber separatör saksı</td><td>100 × 25 × 70 cm; 130 × 30 × 100 cm</td></tr><tr><td>Salon ve lobi zemini</td><td>Fiber küre, çömlek, altıgen, damla</td><td>Küre 40 cm’den 85 cm çapa</td></tr><tr><td>Büyük salon bitkisi, saksı ağacı</td><td>Tabaklı plastik saksı</td><td>12, 25, 50 ve 85 litre</td></tr><tr><td>Raf, sehpa, pencere önü</td><td>Tabağı bütünleşik çizgili saksı</td><td>1,1, 2,2, 5 ve 10 litre</td></tr><tr><td>Balkon korkuluğu</td><td>Askılı balkon saksısı</td><td>1,75 ve 3,1 litre</td></tr><tr><td>Masa üstü</td><td>Ayaklı saksı, mini kozalak saksı</td><td>0,15 litreden 2,25 litreye</td></tr><tr><td>Bahçe girişi, teras</td><td>Kalın cidarlı dış mekân saksısı</td><td>28, 70 ve 130 litre</td></tr><tr><td>Orkide, kaktüs</td><td>Şeffaf plastik saksı</td><td>0,75, 1,60 ve 3 litre</td></tr></table><h3>Model tiplerinin farkları</h3><ul><li><strong>Separatör saksı:</strong> Dar ve uzun gövdesiyle dik büyüyen bitkilerle birlikte duvar örmeden yeşil bir ayırıcı oluşturur.</li><li><strong>Büyük fiber formlar:</strong> Aynı ölçüdeki beton ya da taş saksıdan hafiftir; zeytin, palmiye ve büyük ficus gibi bitkilere geniş kök alanı verir.</li><li><strong>Tabağı bütünleşik saksı:</strong> Sulama sonrası fazla su gövdenin içinde kalır, zemin kuru kalır.</li><li><strong>Askılı saksı:</strong> Askısı gövdeyle tek parçadır; vida ya da kelepçe gerektirmeden korkuluğa takılır.</li><li><strong>Ayaklı saksı:</strong> Yüzeyden yükselen gövde masa ve rafta dengeli durur.</li><li><strong>Şeffaf saksı:</strong> Kökleri dışarıdan görmeyi sağlar; tek başına ya da dekoratif bir dış saksının içinde kullanılır.</li></ul><h3>Bitki büyüklüğüne göre seçim</h3><p>Mini kaktüs ve sukulentler 0,15 litrelik kozalak saksılarda sergilenir. Fide şaşırtma ve çelik köklendirme için 13 cm ağızlı küçük vakum saksılar uygundur. Orta boy salon bitkileri 36 cm çaplı silindir ya da damla formlarda dengeli durur. Kök yapısı gelişmiş büyük bitkiler ve saksı ağaçları için 85 litrelik tabaklı saksı ya da 85 cm çaplı küre saksı düşünülür.</p><h3>Dış mekânda kullanım</h3><p>Yıl boyu dışarıda kalacak saksılarda UV ışınlarına, yağmura ve dona dayanım önemlidir. Kalın cidarlı dış mekân serisi bu koşullar için üretilmiştir. Büyük saksıyı doldurmadan önce yerine koymak taşımayı kolaylaştırır.</p>",
+  "sss": [
+   {
+    "soru": "Separatör saksı nedir?",
+    "cevap": "Separatör saksı, dar ve uzun gövdeli bir alan bölücü saksıdır. İçine dik büyüyen bitkiler dikildiğinde kafe, restoran, ofis ya da terasta duvar örmeden yeşil bir ayırıcı oluşturur. Fiber gövdesi aynı ölçüdeki beton saksıya göre hafiftir."
+   },
+   {
+    "soru": "Orkide için neden şeffaf saksı kullanılır?",
+    "cevap": "Şeffaf saksı kökleri dışarıdan görmeyi sağlar. Böylece köklerin rengi, harcın nemi ve sulama zamanı saksıyı açmadan izlenebilir. Şeffaf saksı tek başına ya da dekoratif bir dış saksının içinde kullanılabilir."
+   },
+   {
+    "soru": "Askılı balkon saksısı nasıl takılır?",
+    "cevap": "Askı gövdeyle tek parça üretildiği için vida, kelepçe ya da ayrı bir aparat gerekmez; saksı doğrudan korkuluğa geçirilir. 1,75 litrelik boy tek bitki ve sarkan çiçekler, 3,1 litrelik uzun boy birkaç çiçeği yan yana dikmek içindir."
+   }
+  ]
+ },
+ "saksi|Viyoller": {
+  "metab": "Fide Viyolü: 45 Göz Yuvarlak Viyol Kullanımı",
+  "meta": "45 gözlü yuvarlak fide viyolünün ölçüleri, göz hacmi ve konik yapısı; viyol doldurma, tohum ekimi ve çimlenme döneminde bakım adımları.",
+  "h1": "Viyoller",
+  "giris": "Tohumu çimlendirip fideyi şaşırtma boyuna kadar büyütmek için kullanılan çok gözlü fide tepsileri. Evde birkaç tepsiyle çalışan hobi bahçecisine de, sezonda çok tepsi kullanan üreticiye de uygundur.",
+  "baslik": "Fide viyolü ile tohum ekimi",
+  "html": "<p><strong>Fide viyolü</strong>, her gözünde bir fide yetiştirilen çok gözlü bir tepsidir. Fideler ayrı gözlerde büyüdüğü için kökleri birbirine karışmaz ve şaşırtmada kök topu bütün çıkar. 45 göz yuvarlak viyolde her göz 75 cc toprak alır.</p><h3>45 göz yuvarlak viyolün ölçüleri</h3><table><tr><th>Özellik</th><th>Değer</th></tr><tr><td>Göz sayısı</td><td>45</td></tr><tr><td>Dış ölçü</td><td>515 × 325 mm</td></tr><tr><td>Göz ağız çapı</td><td>50 mm</td></tr><tr><td>Göz taban çapı</td><td>43 mm</td></tr><tr><td>Göz derinliği</td><td>50 mm</td></tr><tr><td>Tek göz hacmi</td><td>75 cc</td></tr><tr><td>Kullanım yeri</td><td>Sera ve açık alan</td></tr></table><h3>Konik göz neden önemli?</h3><p>Gözler yukarıdan aşağıya 50 mm’den 43 mm’ye daralır. Bu konik yapı, kökün göz duvarında dönüp sarmal oluşturmasını önler. Fide çıkarılırken kök topu bütün kalır ve şaşırtmada kök zedelenmesi azalır.</p><h3>Viyole tohum ekimi adım adım</h3><ol><li>Tüm gözler için yaklaşık 3,4 litre (45 × 75 cc) nemli fide harcı hazırlayın.</li><li>Harcı gözlere bastırmadan doldurun, fazlasını tepsi yüzeyinden sıyırın.</li><li>Her göze tohumun iriliğine uygun derinlikte ekim yapın; ince tohumların üstünü vermikülit gibi ince bir katmanla örtebilirsiniz.</li><li>İnce süzgeçle ya da tepsinin altından su vererek nemlendirin.</li><li>Viyolü aydınlık bir yere koyun ve çimlenene kadar yüzeyin kurumasına izin vermeyin.</li></ol><h3>Viyolde hangi fideler yetişir?</h3><p>75 cc’lik göz, sebze, çiçek ve aromatik bitki fidelerinin ilk haftaları için yeterli kök alanı verir. Domates, biber, lahana gibi fideler ve maydanoz, fesleğen gibi otlar bu boyda çimlendirilip büyütülebilir. Çok sayıda çeşit ekiliyorsa sıraları etiketlemek, fideleri dikime kadar karıştırmadan takip etmeyi sağlar.</p><h3>Sık yapılan hatalar</h3><ul><li><strong>Harcı gözlere bastırarak doldurmak:</strong> Sıkışan toprak suyu geç süzer ve çimlenmeyi yavaşlatır.</li><li><strong>Bir göze çok tohum ekmek:</strong> Fideler birbirini zayıflatır; fazlası çimlenince seyreltilir.</li><li><strong>Viyolü karanlıkta tutmak:</strong> Çimlenen fide ışık arayarak boyuna uzar ve incelir.</li></ul>",
+  "sss": [
+   {
+    "soru": "45 gözlü viyolü doldurmak için ne kadar toprak gerekir?",
+    "cevap": "Her göz 75 cc toprak aldığı için 45 gözün tamamı yaklaşık 3,4 litre fide harcıyla dolar. Harç önceden hafifçe nemlendirilir ve gözlere bastırılmadan doldurulur."
+   },
+   {
+    "soru": "Viyolün her gözüne kaç tohum ekilir?",
+    "cevap": "Genellikle her göze bir ya da iki tohum ekilir. İki tohum ekilen gözlerde ikisi de çimlenirse daha zayıf olan fide makasla dipten kesilerek seyreltilir; çekip koparmak diğer fidenin köküne zarar verebilir."
+   },
+   {
+    "soru": "Viyol sera dışında kullanılır mı?",
+    "cevap": "Evet. 45 göz yuvarlak viyol sera tezgâhında olduğu kadar pencere önünde ve açık alandaki fide köşesinde de kullanılır. Dış ölçüsü 515 × 325 mm olduğundan pencere önüne de rahatça yerleşir."
+   }
+  ]
+ },
+ "ekipman|İlaçlama Pompaları": {
+  "metab": "İlaçlama Pompası Seçimi: Kapasite ve Tip Rehberi",
+  "meta": "El tipi, basınçlı, manuel sırt ve akülü ilaçlama pompaları arasındaki fark; 0,5 litreden 20 litreye kadar alanınıza uygun depo boyunu seçme rehberi.",
+  "h1": "İlaçlama Pompaları",
+  "giris": "Saksı bakımından bağ ve tarla ilaçlamasına kadar sıvı uygulamaları için 0,5 ile 20 litre arasında el tipi, basınçlı, manuel sırt ve akülü pompalar.",
+  "baslik": "Alanınıza göre ilaçlama pompası nasıl seçilir?",
+  "html": "<p><strong>İlaçlama pompası</strong> (pulverizatör), sıvı ilacı, yaprak gübresini ya da dezenfektanı basınçla ince damlacıklara ayırıp yüzeye eşit dağıtan alettir. Seçimde iki soru belirleyicidir: Tek dolumla ne kadar alan bitecek ve basıncı kim üretecek, el mi motor mu?</p><h3>Dört temel pompa tipi</h3><table><tr><th>Tip</th><th>Depo</th><th>Basınç nasıl oluşur?</th><th>Uygun alan</th></tr><tr><td>El tipi püskürtücü</td><td>0,5–2 litre</td><td>Üstteki pistonla ya da küçük şarjlı motorla</td><td>Ev bitkileri, balkon, birkaç saksı</td></tr><tr><td>Basınçlı omuz askılı pompa</td><td>5–10 litre</td><td>Pistonla depoya hava basılır</td><td>Hobi bahçesi, küçük sera, birkaç ağaç</td></tr><tr><td>Manuel sırt pompası</td><td>16–20 litre</td><td>Yan kol inip kalktıkça</td><td>Bağ, meyve bahçesi, tarla</td></tr><tr><td>Akülü sırt pompası</td><td>5–16 litre</td><td>Şarjlı aküyle çalışan motor</td><td>Uzun ve sık tekrarlanan uygulamalar</td></tr></table><h3>Doğru boyu bulmak</h3><ul><li><strong>Küçük depo, büyük alan:</strong> Sık dolum hem zaman kaybettirir hem de karışımın oranının her seferinde yeniden ayarlanmasını gerektirir.</li><li><strong>Büyük depo, küçük alan:</strong> Hazırlanan karışımın çoğu artar; dolu pompa gereksiz yere ağırdır.</li><li><strong>Ara boy:</strong> 2 litrenin sık doldurulduğu, 16 litrenin ağır geldiği bahçeler için <a href=\"/uzman-5-lt-basincli-ilaclama-pompasi-k-71\">Uzman 5 Lt Basınçlı İlaçlama Pompası (K-71)</a> gibi omuz askılı 5 litrelik pompalar düşünülmüştür.</li></ul><h3>Manuel mi, akülü mü?</h3><p>Manuel pompa şarj beklemez, elektriğin olmadığı bağ ve tarlada her an çalışır; <a href=\"/delta-16-lt-manuel-ilaclama-pompasi-k-203\">Delta 16 Lt Manuel İlaçlama Pompası K-203</a> bu gruptandır. Akülü pompada kullanıcı yalnızca lanseti yönlendirir, basıncı motor sabit tutar. Gün boyu süren işlerde <a href=\"/guno-16-lt-akulu-sirt-ilaclama-pompasi\">Guno 16 Lt Akülü Sırt Ilaçlama Pompası</a> gibi tek şarjla çok sayıda depo boşaltabilen modeller kol yorgunluğunu ortadan kaldırır.</p><h3>Uç ve nozul</h3><p>Ayarlanabilir uçlarda ince sis yaprak yüzeyini ve yaprak altını kaplamak, jet ise uzak dallara ve dar noktalara ulaşmak içindir. Rüzgârlı havada ince sis hedef dışına sürüklenir; uygulamayı sakin havada, sabah erken ya da akşamüstü yapmak daha kontrollü sonuç verir. Sırt pompalarında gelen geniş açılı uçlar zemine yakın alan uygulamalarında, dar açılı uçlar ağaç ve fidede daha kontrollü çalışır.</p><p>Tiplere ayrı ayrı bakmak için <a href=\"/kategori?k=ekipman&amp;alt=Manuel%20%C4%B0la%C3%A7lama%20Pompalar%C4%B1\">Manuel İlaçlama Pompaları</a>, <a href=\"/kategori?k=ekipman&amp;alt=Ak%C3%BCl%C3%BC%20/%20%C5%9Earjl%C4%B1%20%C4%B0la%C3%A7lama%20Pompalar%C4%B1\">Akülü / Şarjlı İlaçlama Pompaları</a> ve <a href=\"/kategori?k=ekipman&amp;alt=El%20Tipi%20%C4%B0la%C3%A7lama%20Pompas%C4%B1\">El Tipi İlaçlama Pompası</a> sayfalarını kullanabilirsiniz.</p>",
+  "sss": [
+   {
+    "soru": "İlaçlama pompası kaç litre olmalı?",
+    "cevap": "Birkaç saksı için 0,5–2 litre, birkaç yatak ya da birkaç meyve ağacı için 5–10 litre, sıra sıra ağaç, bağ ve tarla için 16–20 litre uygundur. Tek dolumla işin büyük bölümünü bitirecek en küçük boyu seçmek pratiktir."
+   },
+   {
+    "soru": "Pulverizatör ile ilaçlama pompası aynı şey mi?",
+    "cevap": "Evet, pulverizatör sıvıyı basınçla ince damlacıklara ayıran ilaçlama pompasının diğer adıdır. Genellikle sırtta taşınan büyük pompalar için kullanılır."
+   },
+   {
+    "soru": "Aynı pompa ile hem gübre hem ilaç uygulanabilir mi?",
+    "cevap": "Uygulanabilir, ancak her kullanımdan sonra depo, hortum ve uç temiz suyla iyice durulanmalıdır. Herbisit kullanılan pompayı sebze ve meyve uygulamalarından ayırmak hedef dışı zarar riskini azaltır."
+   },
+   {
+    "soru": "Pompanın deposu tamamen doldurulur mu?",
+    "cevap": "Basınçlı pompalarda depo kapasite çizgisini aşmadan doldurulur ve üstte hava payı bırakılır. Hava payı olmadan pistonla yeterli basınç oluşmaz."
+   }
+  ]
+ },
+ "ekipman|Manuel İlaçlama Pompaları": {
+  "metab": "Manuel İlaçlama Pompası: Basınçlı ve Kollu Modeller",
+  "meta": "Elle basınç verilen ilaçlama pompalarında pistonlu ve kollu sırt tipinin farkı, 2 ile 20 litre arası boy seçimi, emniyet valfi ve düzenli basınç tekniği.",
+  "h1": "Manuel İlaçlama Pompaları",
+  "giris": "Şarj ya da elektrik gerektirmeden elle basınç verilerek çalışan 2, 5, 10, 16 ve 20 litrelik basınçlı ve kollu sırt tipi ilaçlama pompaları.",
+  "baslik": "Manuel ilaçlama pompası nasıl çalışır ve hangisi seçilir?",
+  "html": "<p><strong>Manuel ilaçlama pompası</strong>, basıncın tamamen el gücüyle oluşturulduğu pompadır. Akü ve şarj derdi yoktur; bağda, tarlada ya da elektriğin olmadığı bir arazide her an çalışmaya hazırdır. Bu grupta iki farklı mekanizma bulunur.</p><h3>Pistonlu basınçlı pompa ile kollu sırt pompası</h3><table><tr><th>Özellik</th><th>Pistonlu basınçlı pompa</th><th>Kollu sırt pompası</th></tr><tr><td>Depo</td><td>2, 5 ve 10 litre</td><td>16 ve 20 litre</td></tr><tr><td>Basınç</td><td>Üstteki pistonla depoya hava basılır; birkaç pompalama bir süre çalışmaya yeter</td><td>Yan kol inip kalktıkça pompa basınç üretir</td></tr><tr><td>Taşıma</td><td>Elde ya da omuz askısıyla</td><td>Sırt kayışlarıyla</td></tr><tr><td>Tipik iş</td><td>Balkon, hobi bahçesi, küçük sera</td><td>Meyve bahçesi, bağ, tarla</td></tr></table><h3>Boy seçimi</h3><ul><li><strong>5 litre:</strong> Birkaç sebze yatağını ya da birkaç ağacı tek depoyla bitirmeye çoğu zaman yeter; <a href=\"/delta-5-lt-basincli-ilaclama-pompasi-k-81\">Delta 5 Lt Basınçlı İlaçlama Pompası K-81</a> dolu haldeyken de rahat taşınır.</li><li><strong>10 litre:</strong> Çok sayıda meyve ağacı ya da birkaç sıra sebze olan bahçelerde dolum sayısını azaltır. <a href=\"/uzman-10-lt-basincli-ilaclama-pompasi-k-73\">Uzman 10 Lt Basınçlı İlaçlama Pompası (K-73)</a> aşırı basınçta fazla havayı tahliye eden emniyet valfi taşır.</li><li><strong>16 ve 20 litre:</strong> 20 litrelik depo, 16 litreye göre yaklaşık dörtte bir daha fazla sıvı alır ama daha ağırdır. Geniş bağ ve tarlada <a href=\"/pomsan-20-lt-manuel-ilaclama-pompasi-k-305\">Pomsan 20 Lt Manuel İlaçlama Pompası K-305</a> gibi modeller depo başına yürünen yolu kısaltır.</li></ul><h3>Basıncı düzenli tutmak</h3><ul><li>Pistonlu pompalarda emniyet valfi devreye girene kadar zorlamadan pompalayın; daha fazlası basıncı artırmaz.</li><li>Sırt pompasında kolu sakin ve düzenli bir tempoda çalıştırın. Basınç düştükçe damla irileşir ve yaprak eşit kaplanmaz.</li><li>Sırayı sabit bir yürüme hızıyla ilerleyin, aynı noktaya iki kez püskürtmeyin.</li><li>Karışımı ayrı bir kapta hazırlayıp süzerek depoya aktarın; nozul tıkanmaz.</li></ul><h3>Plastik uç mu, metal uç mu?</h3><p>Püskürtme ucu pompanın en çok yıpranan parçasıdır. Ağırlıklı olarak su ve sıvı gübre kullananlar için plastik uç yeterlidir; düzenli olarak ilaç, dezenfektan ya da aşındırıcı çözelti kullananlar için pirinç başlıklı modeller daha dirençlidir.</p><p>Uzun ve sık uygulamalarda kol yorgunluğu sorun oluyorsa <a href=\"/kategori?k=ekipman&amp;alt=Ak%C3%BCl%C3%BC%20/%20%C5%9Earjl%C4%B1%20%C4%B0la%C3%A7lama%20Pompalar%C4%B1\">Akülü / Şarjlı İlaçlama Pompaları</a> sayfasındaki modellerle karşılaştırabilirsiniz.</p>",
+  "sss": [
+   {
+    "soru": "Manuel ilaçlama pompası nasıl basınçlandırılır?",
+    "cevap": "Pistonlu modellerde depo doldurulup kapak sıkıca kapatılır ve üstteki pistonla birkaç kez pompalanır. Kollu sırt pompalarında yan kol düzenli aralıklarla indirilip kaldırılarak basınç sürekli tazelenir."
+   },
+   {
+    "soru": "16 litre mi 20 litre mi sırt pompası almalıyım?",
+    "cevap": "Orta büyüklükte bir bahçede ya da pompayı uzun süre sırtta taşımak zorlayıcıysa 16 litre daha rahattır. Uygulama alanı geniş ve depo başına yürünecek yol uzunsa 20 litre dolum sayısını azaltır."
+   },
+   {
+    "soru": "Emniyet valfi ne işe yarar?",
+    "cevap": "Depodaki basınç üst sınıra ulaştığında fazla havayı dışarı vererek pompanın aşırı basınçla zorlanmasını önler. Valf öttüğünde pompalamayı bırakmak yeterlidir."
+   },
+   {
+    "soru": "Manuel pompa uzun süre kullanılmayacaksa nasıl saklanır?",
+    "cevap": "Depo boşaltılır, temiz suyla çalkalanır ve hattan temiz su geçirilir. Pompa basınçsız, kuru ve güneş almayan bir yerde saklanır; hortum ve contalar sezon başında kontrol edilir."
+   }
+  ]
+ },
+ "ekipman|Akülü / Şarjlı İlaçlama Pompaları": {
+  "metab": "Akülü İlaçlama Pompası: Akü, Süre ve Menzil",
+  "meta": "Şarjlı ilaçlama pompalarını depo, akü, şarj başına depo sayısı ve atış mesafesine göre karşılaştırın; akü bakımı ve ilk şarj için dikkat edilecekler.",
+  "h1": "Akülü / Şarjlı İlaçlama Pompaları",
+  "giris": "Basıncı motorun ürettiği, kol pompalama gerektirmeyen 2 litrelik el tipi ve 5, 8, 10, 16 litrelik sırt tipi şarjlı ilaçlama pompaları.",
+  "baslik": "Akülü ilaçlama pompası seçerken hangi değerlere bakılır?",
+  "html": "<p><strong>Akülü ilaçlama pompası</strong>, depodaki sıvıyı şarj edilebilir aküyle çalışan bir motorla basınçlandırır. Kullanıcı kol çekmez, yalnızca lanseti yönlendirir. Basınç uygulama boyunca sabit kaldığı için damla iriliği değişmez; sıra sıra ağaç ya da uzun sera hatlarında yaprak daha eşit kaplanır.</p><h3>Karşılaştırmada dört değer</h3><ul><li><strong>Depo:</strong> Sırttaki yükü ve dolum sıklığını belirler.</li><li><strong>Şarj başına iş:</strong> Kimi üretici saat, kimi boşaltılan depo sayısı olarak verir.</li><li><strong>Atış mesafesi:</strong> Yüksek dallara ve uzak sıralara yaklaşmadan ulaşmayı sağlar.</li><li><strong>Şarj şekli:</strong> USB Type-C girişli küçük modeller telefon adaptörüyle, büyük aküler kendi şarj aletiyle doldurulur.</li></ul><h3>Gruptaki modellerin ürün bilgileri</h3><table><tr><th>Model tipi</th><th>Depo</th><th>Akü ve çalışma</th><th>Öne çıkan</th></tr><tr><td>Lityum akülü, bel destekli</td><td>5 ve 8 litre</td><td>Tek şarjda 5 litrelikte 23–37, 8 litrelikte 14–23 depo</td><td>3,1 L/dk akış, 8–10 m atış, üç başlıklı set</td></tr><tr><td>Type-C şarjlı sırt tipi</td><td>8 ve 10 litre</td><td>2000 mAh, tek şarjla 4 saate kadar</td><td>Hafif gövde, uzun hortum</td></tr><tr><td>12V 8A akülü sırt tipi</td><td>16 litre</td><td>Şarj başına en az 20 ya da 30 depoya kadar</td><td>10 m atış ve 6 nozul ya da karıştırma motoru</td></tr><tr><td>El tipi şarjlı püskürtücü</td><td>2 litre</td><td>Yaklaşık 2–3 saat</td><td>Tek tuş, sis ve jet ayarı</td></tr></table><h3>Hangi kullanıcıya hangisi?</h3><p>Ağır depo taşımak istemeyen ama geniş alan ilaçlayanlar için <a href=\"/uzman-lityum-akulu-ilaclama-pompasi-8-lt\">Uzman Lityum Akülü İlaçlama Pompası 8 Lt</a> daha az dolumla hafif yükü dengeler. Yüksek meyve ağaçları ve uzak sıralar için <a href=\"/ilposan-16-lt-akulu-sarjli-sirt-pulverizatoru-ilaclama-pompasi\">İlposan 16 lt Akülü/Şarjlı Sırt Pulverizatörü İlaçlama Pompası</a> 10 metreye kadar atış ve teleskopik uç sunar. Depoda bekledikçe dibe çöken karışımlarla çalışanlar için <a href=\"/guno-16-lt-akulu-sirt-ilaclama-pompasi\">Guno 16 Lt Akülü Sırt Ilaçlama Pompası</a> depo içi karıştırma motoru taşır.</p><h3>Akü bakımı</h3><ul><li>İlk kullanımdan önce aküyü tam şarj edin; bazı modellerde ilk şarj 8 saat sürer.</li><li>Uzun süre kullanılmayacak pompayı şarjlı halde, kuru bir yerde saklayın; bekleme döneminde birkaç ayda bir şarj edin.</li><li>Depoyu süzgeçten doldurun; tortu motora ve uca gitmez.</li><li>Elektronik aksama su temas ettirmeyin, aküyü kuru ortamda şarj edin.</li></ul><p>Elektriksiz çalışan modeller için <a href=\"/kategori?k=ekipman&amp;alt=Manuel%20%C4%B0la%C3%A7lama%20Pompalar%C4%B1\">Manuel İlaçlama Pompaları</a> sayfasına bakabilirsiniz.</p>",
+  "sss": [
+   {
+    "soru": "Akülü ilaçlama pompası tek şarjla ne kadar çalışır?",
+    "cevap": "Modele göre değişir. Gruptaki ürün bilgilerinde küçük akülü sırt pompaları için tek şarjla 4 saate kadar, lityum akülü modeller için 14 ile 37 depo arası, 12V 8A akülü 16 litrelik modeller için 20 ila 30 depo belirtilir."
+   },
+   {
+    "soru": "Akülü pompa manuel pompadan neden daha az yorar?",
+    "cevap": "Basıncı kol yerine motor üretir. Kullanıcı yalnızca lanseti yönlendirir; uzun uygulamada kolu sürekli çalıştırma gerekmez ve basınç düşmediği için püskürtme deseni aynı kalır."
+   },
+   {
+    "soru": "Akülü ilaçlama pompası nasıl saklanır?",
+    "cevap": "Depo ve hat temiz suyla durulanıp kurutulur. Akü şarjlı halde, kuru ve serin bir yerde saklanır; uzun bekleme dönemlerinde birkaç ayda bir şarj edilir."
+   },
+   {
+    "soru": "Akülü pompa ile herbisit uygulanabilir mi?",
+    "cevap": "Uygulanabilir; yayvan başlık yabani ot ve çim alanlarında geniş şerit verir. Herbisit için ayrı pompa kullanmak ya da arada depoyu çok iyi yıkamak sebze ve meyveye hedef dışı zarar riskini azaltır."
+   }
+  ]
+ },
+ "ekipman|El Tipi İlaçlama Pompası": {
+  "metab": "El Tipi İlaçlama Pompası ve Basınçlı Sprey",
+  "meta": "Ev bitkisi, orkide ve balkon saksıları için 0,5, 1 ve 2 litrelik el tipi basınçlı spreyler; sis ve jet ayarı, metal uç, şarjlı ve köpüklü modeller.",
+  "h1": "El Tipi İlaçlama Pompası",
+  "giris": "Tek elle taşınan 0,5 ile 2 litre arası basınçlı ve şarjlı el püskürtücüleri. Yaprak nemlendirme, sıvı gübre ve küçük alanda yerel ilaçlama için.",
+  "baslik": "El tipi basınçlı sprey hangi işte, hangi boyda kullanılır?",
+  "html": "<p><strong>El tipi ilaçlama pompası</strong>, tek elle taşınan küçük bir basınçlı püskürtücüdür. Üstteki pistonla birkaç kez pompalanır, ardından her püskürtmede yeniden pompalamadan tetiğe basılarak bir süre çalışılır. Sırt pompasının gereksiz kaldığı saksı, balkon ve ev bitkisi bakımı için yapılmıştır.</p><h3>Kaç litre yeterli?</h3><table><tr><th>Hacim</th><th>Uygun iş</th></tr><tr><td>0,5 litre</td><td>Birkaç saksılık pencere önü, orkide köşesi, teraryum</td></tr><tr><td>1 litre</td><td>Salon ve balkon bitkilerinin tamamını tek dolumla dolaşmak</td></tr><tr><td>2 litre</td><td>Balkon sebzeliği ve küçük bahçede yerel ilaçlama, sıvı gübre</td></tr></table><p>Örneğin <a href=\"/uzman-05-lt-basincli-sprey-puskurtucu-k-4\">Uzman 0.5 Lt Basınçlı Sprey Püskürtücü (K-4)</a> dolu haldeyken de hafiftir; <a href=\"/uzman-1-lt-basincli-sprey-puskurtucu-k-5\">Uzman 1 Lt Basınçlı Sprey Püskürtücü (K-5)</a> daha az doldurma ister ama 2 litrelik pompadan hafiftir.</p><h3>Sis mi, jet mi?</h3><ul><li><strong>İnce sis:</strong> Yaprak nemlendirme ve yaprak gübresi; aşırı ıslanmaya hassas yapraklarda su damla yerine sis olarak dağılır.</li><li><strong>Jet:</strong> Toprağa ya da tek bir noktaya yönelik iş; sukulent ve kaktüste yaprak üstünü ıslatmadan toprağa kontrollü su vermek.</li></ul><h3>Plastik uç, metal uç ve şarjlı modeller</h3><p>Plastik uçlu 2 litrelik modeller su ve hafif sıvı gübre için yeterlidir. Düzenli olarak ilaç, dezenfektan ya da aşındırıcı çözelti kullanılacaksa pirinç başlıklı <a href=\"/uzman-2-lt-metal-uclu-ilaclama-pompasi-k-61\">Uzman 2 Lt Metal Uçlu İlaçlama Pompası (K-61)</a> daha dirençlidir. Çok sayıda saksıya sık püskürtme yapanlar için <a href=\"/uzman-2-lt-sarjli-puskurtucu-usr-41\">Uzman 2 Lt Şarjlı Püskürtücü (USR-41)</a> gibi şarjlı modellerde pompalama yoktur; tek tuşla çalışır. Gruptaki köpük atarlı model ise bitki için değil, araç ve yıkanabilir yüzeylerde köpüklü temizlik içindir.</p><h3>Kullanım ipuçları</h3><ul><li>Yaprak nemlendirmesini sabah yapın; yapraklar akşama kadar kurur.</li><li>Bitki ve temizlik için ayrı sprey kullanın; bitkiye istenmeyen kalıntı gitmez.</li><li>İşten sonra depoyu boşaltıp memeden temiz su geçirin.</li><li>İlaç ya da gübre kullanıyorsanız karışım oranını ürünün kendi etiketinden alın.</li><li>Depoyu tamamen doldurmayın; üstte bırakılan hava payı basıncın oluşmasını kolaylaştırır.</li><li>Yaprak uygulamasında hem üst hem alt yüzü kaplayın, ama damlayacak kadar ıslatmayın.</li><li>Güçlü güneşte yaprağa püskürtme yapmayın; ıslak yaprak yanabilir.</li></ul><p>Bahçe ölçeğinde işler için <a href=\"/kategori?k=ekipman&amp;alt=Manuel%20%C4%B0la%C3%A7lama%20Pompalar%C4%B1\">Manuel İlaçlama Pompaları</a> sayfasına bakabilirsiniz.</p>",
+  "sss": [
+   {
+    "soru": "Orkide yaprağını nemlendirmek için hangi sprey uygundur?",
+    "cevap": "Suyu ince sis halinde veren 0,5 ya da 1 litrelik basınçlı el spreyleri uygundur. Sis ayarı yaprakta su birikmesini azaltır; nemlendirmeyi sabah yapmak yaprakların akşama kadar kurumasını sağlar."
+   },
+   {
+    "soru": "El tipi pompa ile balkonda ilaçlama yapılır mı?",
+    "cevap": "Yapılır. 2 litrelik el tipi pompa birkaç saksıda yaprak biti ya da mantar sorununa yerel uygulama için yeterlidir. Karışım ilacın etiketindeki orana göre hazırlanır, yaprağın üst ve alt yüzü kaplanır."
+   },
+   {
+    "soru": "El spreyinin ucu neden damlatır?",
+    "cevap": "Uçta biriken kalıntı ya da yıpranmış conta damlatmaya yol açar. Her kullanımdan sonra memeden temiz su geçirmek kalıntıyı önler; aşındırıcı sıvılar için metal uçlu modeller daha dayanıklıdır."
+   },
+   {
+    "soru": "Şarjlı el püskürtücüsü ne kadar çalışır?",
+    "cevap": "Gruptaki şarjlı 2 litrelik modellerin ürün bilgisinde tam şarjla yaklaşık 2 ile 3 saat çalışma belirtilir. Pil seviyesi düştüğünde koruma devresi cihazı durdurur."
+   }
+  ]
+ },
+ "ekipman|İlaçlama Pompası Yedek Parçası": {
+  "metab": "İlaçlama Pompası Yedek Parçası: Hortum, Çubuk, Tetik",
+  "meta": "İlaçlama pompasında damlatma, sızıntı ve dengesiz püskürtmenin hangi parçadan geldiğini bulun; hortum, çubuk ve tetik değişimi adım adım.",
+  "h1": "İlaçlama Pompası Yedek Parçası",
+  "giris": "Uzman, Pomsan ve Delta marka manuel ilaçlama pompalarıyla uyumlu yedek ilaçlama hortumu, plastik ilaçlama çubuğu ve plastik tetik.",
+  "baslik": "Pompanın hangi parçası değişmeli ve nasıl değiştirilir?",
+  "html": "<p>Bir <strong>ilaçlama pompası yedek parçası</strong>, gövdesi sağlam olan pompayı yeniden kullanıma hazırlar. Depo yıllarca dayanırken hortum, çubuk ve tetik kimyasal, güneş ve sürekli bükülmeyle daha çabuk yıpranır. Arızalı parçayı doğru bulmak, pompanın tamamını değiştirmekten daha az kaynak harcatır.</p><h3>Belirtiden parçaya</h3><table><tr><th>Belirti</th><th>Muhtemel neden</th><th>Değişecek parça</th></tr><tr><td>Hortum boyunca ıslaklık, sızıntı</td><td>Sertleşmiş ya da çatlamış hortum</td><td>İlaçlama hortumu</td></tr><tr><td>Tetik bırakılınca damlama</td><td>Zayıflamış yay, kapanmayan mekanizma</td><td>Tetik</td></tr><tr><td>Tetik kırık ya da sıkışıyor</td><td>Gövde hasarı</td><td>Tetik</td></tr><tr><td>Uç hedefe yönlenmiyor, çubuktan sızıntı</td><td>Kırık ya da çatlak çubuk</td><td>İlaçlama çubuğu</td></tr><tr><td>Püskürtme dengesiz, uç tıkalı</td><td>Kalıntı birikmesi</td><td>Önce ucu temiz suyla açın</td></tr></table><h3>Gruptaki parçalar</h3><ul><li><a href=\"/uzman-pomsan-delta-uyumlu-ilaclama-hortumu-yedek-parca\">Uzman Pomsan Delta Uyumlu İlaçlama Hortumu Yedek Parça</a>: Depo ile tetik arasındaki bağlantıyı kurar; uçlarında bağlantı aparatları bulunur.</li><li><a href=\"/uzman-pomsan-delta-uyumlu-plastik-ilaclama-cubugu\">Uzman Pomsan Delta Uyumlu Plastik İlaçlama Çubuğu</a>: Tetikten çıkan sıvıyı uca taşır, ucu yaprak altına ve bitkinin içine uzatır.</li><li><a href=\"/uzman-pomsan-delta-uyumlu-plastik-tetik\">Uzman Pomsan Delta Uyumlu Plastik Tetik</a>: Sıvının ne zaman ve ne kadar püskürtüleceğini belirler.</li></ul><p>Parçalar Uzman, Pomsan ve Delta marka pompalarla uyumludur. Parçayı seçmeden önce pompanızın markasını gövde ya da etiket üzerinden kontrol edin. Uyumsuz bir parça bağlantı noktasında tam oturmaz ve basınç altında sızdırabilir.</p><h3>Uç tıkanıklığını parça arızasından ayırmak</h3><p>Dengesiz püskürtmenin her zaman parça değişimi gerektirmez. Önce pompayı temiz suyla doldurup basınç verin ve ucu söküp yıkayın. Akış düzeliyorsa sorun kalıntı birikmesidir; her kullanımdan sonra memeden temiz su geçirmek bunu önler. Düzelmiyorsa hortum, çubuk ve tetiği sırayla kontrol edin.</p><h3>Değişim adımları</h3><ol><li>Pompanın basıncını tamamen boşaltın; depoyu ve hattı temiz suyla yıkayın.</li><li>Eldiven takın; eski parçaların içinde ilaç kalıntısı olabilir.</li><li>Hortumu tetikten, çubuğu tetiğin ön ucundan sökün; bağlantı contalarını kontrol edin.</li><li>Yeni parçayı takıp bağlantıları elle sıkın.</li><li>Temiz suyla basınç verin, tetiği birkaç kez açıp kapatarak sızıntı olmadığını görün.</li></ol><h3>Sezon başı kontrolü</h3><p>Hortumu elle bükerek çatlak arayın, tetiği suyla deneyin. Hortum, çubuk ve tetiği yedekte bulundurmak, ilaçlama döneminin ortasında pompanın kullanılamaz kalmasını önler. Pompa çok eskidiyse <a href=\"/kategori?k=ekipman&amp;alt=Manuel%20%C4%B0la%C3%A7lama%20Pompalar%C4%B1\">Manuel İlaçlama Pompaları</a> sayfasındaki modellere bakabilirsiniz.</p>",
+  "sss": [
+   {
+    "soru": "İlaçlama pompası tetiği neden damlatır?",
+    "cevap": "Sık kullanımda tetiğin yayı zayıflar ya da mekanizma tam kapanmaz. Damlatan tetik karışımı boşa harcar ve ele ilaç bulaşmasına yol açar; tetiği değiştirmek pompayı yeniden kullanılır hale getirir."
+   },
+   {
+    "soru": "Yedek parçalar hangi pompalara uyar?",
+    "cevap": "Gruptaki hortum, çubuk ve tetik Uzman, Pomsan ve Delta marka manuel ilaçlama pompalarıyla uyumludur. Parçayı seçmeden önce pompanızın markasını kontrol etmeniz önerilir."
+   },
+   {
+    "soru": "İlaçlama hortumu ne zaman değiştirilir?",
+    "cevap": "Hortumda sertleşme, çatlak ya da bağlantı noktalarında sızıntı görüldüğünde değiştirilir. Sezon başında hortumu elle bükerek kontrol etmek çatlağı iş ortasında değil önceden gösterir."
+   },
+   {
+    "soru": "Parça değiştirirken nelere dikkat edilir?",
+    "cevap": "Önce basınç boşaltılır ve hat temiz suyla yıkanır. Eldiven takılır, contalar kontrol edilir ve yeni parça takıldıktan sonra temiz suyla sızıntı denemesi yapılır."
+   }
+  ]
+ },
+ "ekipman|Bahçe El Aletleri": {
+  "metab": "Bahçe El Aletleri: Hangi Bahçeye Hangi Alet?",
+  "meta": "Balkon, küçük bahçe ve meyve bahçesi için hangi el aletlerinin gerektiğini öğrenin; toprak, dikim, budama, kenar ve sulama aletlerinin bakım rehberi.",
+  "h1": "Bahçe El Aletleri",
+  "giris": "Toprak işleme, dikim, budama, kenar düzenleme ve sulama için kısa saplı el aletleri, makaslar, testereler, çim ayırıcılar ve hortumlar.",
+  "baslik": "Bahçenize göre el aleti listesi ve alet bakımı",
+  "html": "<p><strong>Bahçe el aletleri</strong>, motor gücü olmadan elle kullanılan bahçe aletlerinin tamamıdır: toprağı işleyen kürek, tırmık ve çapa; dikim aletleri; budama makası ve testereler; çim ayırıcılar; hortum ve sulama tabancası. Herkesin her alete ihtiyacı yoktur; liste, bahçenin büyüklüğüne ve içindeki bitkilere göre kurulur.</p><h3>Bahçe tipine göre temel liste</h3><table><tr><th>Alan</th><th>Temel aletler</th><th>İhtiyaç olursa</th></tr><tr><td>Balkon ve pencere önü</td><td>El küreği, el tırmığı ya da el çapası</td><td>Karıştırma kabı, el tipi sprey</td></tr><tr><td>Yükseltilmiş yatak, küçük bahçe</td><td>El küreği, el çapası, ot sökme aleti, fide dikme aleti</td><td>Hortum ve sulama tabancası</td></tr><tr><td>Çimli ön bahçe</td><td>Plastik tırmık, çim ve çit makası</td><td>Kenar çiti ya da çim ayırıcı</td></tr><tr><td>Meyve bahçesi, bağ</td><td>Budama makası, kalın dal makası</td><td>Budama testeresi, sivri saplı çapa</td></tr><tr><td>Soğanlı çiçek tarhı</td><td>Soğan ekme aleti, el küreği</td><td>Kenar çiti</td></tr></table><p>Saksı ve balkon işlerine ilk kez başlayanlar için <a href=\"/sgs-bahce-seti-3-parca\">SGS Bahçe Seti 3 Parça</a> kısa saplı aletleri tek takımda toplar. Toprak doldurma, dikim çukuru açma ve saksı değişimi için <a href=\"/raco-bahce-el-kuregi\">Raco Bahçe El Küreği</a> en sık kullanılan alettir. Çim alanı olan bahçelerde biçilen ot ve dökülen yaprak <a href=\"/sgs-profesyonel-plastik-tirmik\">SGS Profesyonel Plastik Tırmık</a> ile toplanır.</p><h3>Aletlerin bakımı</h3><ul><li><strong>Temizlik:</strong> İşten sonra toprağı silin; emaye kaplamayı taşa ya da betona sürtmeyin.</li><li><strong>Kuruluk:</strong> Aletleri kuru yerde saklayın. Ahşap saplar ıslak kalırsa çatlar, metal uçlar paslanır.</li><li><strong>Makaslar:</strong> Bıçaklardaki reçine ve özsuyunu kurumadan silin, menteşeyi hafifçe yağlayın, makası kapalı ve kilitli saklayın.</li><li><strong>Hastalıklı bitki:</strong> Hastalıklı dal kestikten sonra bıçağı temizleyip öyle diğer bitkiye geçin.</li><li><strong>Hortum:</strong> Kışın içinde su bırakmadan, donmayan bir yerde saklayın.</li></ul><h3>Doğru zamanda çalışmak</h3><p>Toprak işleri toprak tavdayken, yani avuçta sıkılınca dağılabilen nemdeyken en az güç harcatır. Çok kuru toprak toz olur, çok ıslak toprak alete yapışır ve kök çevresini sıkıştırır. Budama ise çoğu meyve ağacında yaprak dökümünden sonra, kış dinlenmesinde yapılır; türe göre zamanlama değişir.</p><p>Gruplara ayrı bakmak için <a href=\"/kategori?k=ekipman&amp;alt=El%20Aletleri\">El Aletleri</a>, <a href=\"/kategori?k=ekipman&amp;alt=Budama%2C%20%C3%87im%2C%20%C3%87it%20Makaslar%C4%B1%20ve%20Testereleri\">Budama, Çim, Çit Makasları ve Testereleri</a> ve <a href=\"/kategori?k=ekipman&amp;alt=Sulama%20Malzemeleri\">Sulama Malzemeleri</a> sayfalarını kullanabilirsiniz.</p>",
+  "sss": [
+   {
+    "soru": "Küçük bir bahçe için hangi el aletleri yeterli?",
+    "cevap": "El küreği, el çapası ya da el tırmığı, ot sökme aleti ve bir fide dikme aleti çoğu işi karşılar. Hortumla sulama yapılıyorsa ucuna takılan bir sulama tabancası toprağın oyulmasını önler."
+   },
+   {
+    "soru": "Bahçe aletleri paslanmaması için nasıl saklanır?",
+    "cevap": "Toprağı silinip kurutulduktan sonra kuru ve kapalı bir yerde saklanır. Makas ve testerelerin bıçağı silinip hafifçe yağlanır; ahşap saplar ıslak bırakılmaz."
+   },
+   {
+    "soru": "Uzun saplı alet mi, kısa saplı el aleti mi seçmeliyim?",
+    "cevap": "Saksı, yükseltilmiş yatak ve dar tarhlarda kısa saplı el aletleri bitkilerin arasına rahat girer. Bahçe toprağında, bağda ve geniş sıralarda ayakta çalışmak için saplı çapa daha az yorar."
+   },
+   {
+    "soru": "Balkonda bahçe işi için hangi aletler gerekir?",
+    "cevap": "Saksı doldurma ve dikim için bir el küreği, sertleşen üst toprağı gevşetmek için el tırmığı ya da el çapası yeterlidir. Saksı toprağını karıştırmak için bir karıştırma kabı, yaprak bakımı için küçük bir el spreyi işleri kolaylaştırır."
+   }
+  ]
+ },
+ "ekipman|El Aletleri": {
+  "metab": "Bahçe El Aleti Çeşitleri: Çapa, Tırmık, Kürek",
+  "meta": "El çapası, el tırmığı, tel tırmık, el küreği, ot sökme, fide dikme ve soğan ekme aletlerinin ölçüleri; her aletin doğru kullanımı ve hangi işe yaradığı.",
+  "h1": "El Aletleri",
+  "giris": "Saksı, yatak ve tarhta toprak kabartma, ot sökme, dikim ve toprak karıştırma için kısa saplı çapa, tırmık, kürek ve dikim aletleri.",
+  "baslik": "Toprak işleyen el aletleri: ölçüler ve kullanım",
+  "html": "<p><strong>El aletleri</strong>, toprağa diz çökerek ya da oturarak çalışırken kullanılan kısa saplı aletlerdir. Her biri tek bir işe göre biçimlendirilmiştir: tırmık kabartır ve toplar, çapa açar ve keser, kürek taşır, ot sökme aleti kökü kaldırır, dikim aletleri aynı ölçüde çukur açar.</p><h3>Alet, ölçü ve iş</h3><table><tr><th>Alet</th><th>Ölçü</th><th>Asıl işi</th></tr><tr><td>Tel tırmık (küçük)</td><td>41 cm boy, 13,5 cm çalışma genişliği</td><td>Kabuk bağlamış yüzeyi kabartmak, yaprak toplamak</td></tr><tr><td>Bahçe el tırmığı</td><td>31 cm boy, 9 cm çalışma genişliği</td><td>Kesek dağıtmak, ekim öncesi yüzeyi düzlemek</td></tr><tr><td>İki dişli el çapası</td><td>28,5 cm boy</td><td>Dişli yüz sert toprağı deler, yassı yüz ot fidesini keser</td></tr><tr><td>Bahçe el küreği</td><td>30,5 cm boy, 8 cm ağız</td><td>Saksı doldurmak, dikim çukuru, saksı değişimi</td></tr><tr><td>Ot sökme aleti</td><td>35 cm boy</td><td>Otu kökünden kaldırmak</td></tr><tr><td>Fide dikme aleti (plastik)</td><td>33 mm çap, 150 mm derinlik</td><td>Eşit ölçüde fide çukuru</td></tr><tr><td>Soğan ekme aleti</td><td>24 cm boy, çelik</td><td>Lale, sümbül, nergis soğanı için çukur</td></tr></table><h3>Doğru kullanım</h3><ul><li><strong>Çapalama:</strong> <a href=\"/raco-iki-disli-bahce-el-capasi\">Raco İki Dişli Bahçe El Çapası</a> ile bitki gövdesinden birkaç santim uzakta, kısa vuruşlarla çalışın. Yüzeysel çapa toprağın kabuk bağlamasını önler.</li><li><strong>Tırmıklama:</strong> Dişleri yüzeyden 1–2 cm'den derine bastırmayın; amaç kabartmaktır, kök koparmak değil.</li><li><strong>Ot sökme:</strong> <a href=\"/raco-yabani-ot-sokme-aleti\">Raco Yabani Ot Sökme Aleti</a> ucunu otun dibine dik batırın, hafifçe geriye yatırıp kökü gevşetin, sonra otu çekin. Sulamadan bir gün sonra kök daha kolay çıkar.</li><li><strong>Fide dikimi:</strong> <a href=\"/star-garden-fide-dikme-aleti\">Star Garden Fide Dikme Aleti</a> toprağa bastırılıp çevrilerek çekilir; arkasında temiz bir delik kalır. Nemli toprakta çukur çökmez.</li><li><strong>Soğan dikimi:</strong> Soğanlar genelde soğan boyunun iki-üç katı derinliğe, sivri ucu yukarıda dikilir; ambalajdaki derinliği esas alın.</li></ul><h3>Sivri saplı çapa ve karıştırma kabı</h3><p>Saplı ve sivri ağızlı çapa, kuvveti küçük bir noktaya topladığı için kurumuş, kesekli ya da taşlı toprakta düz ağızlı çapadan kolay girer; bağ ve meyve ağacı diplerinde ayakta çalışmak içindir. 35 litrelik karıştırma kabı ise saksı toprağı hazırlarken toprak, torf, perlit ve kompostu zemine dökmeden karıştırmaya yarar.</p><p>Dal kesimi için <a href=\"/kategori?k=ekipman&amp;alt=Budama%2C%20%C3%87im%2C%20%C3%87it%20Makaslar%C4%B1%20ve%20Testereleri\">Budama, Çim, Çit Makasları ve Testereleri</a> sayfasına bakabilirsiniz.</p>",
+  "sss": [
+   {
+    "soru": "El çapası ile el tırmığı arasındaki fark nedir?",
+    "cevap": "Çapa toprağı açar, sert yüzeyi deler ve ot fidelerini keser. Tırmık ise açılmış toprağı ince dağıtır, yüzeyi düzler ve yaprak, ot gibi artıkları toplar. Çoğu bakımda ikisi birlikte kullanılır."
+   },
+   {
+    "soru": "Fide dikme aleti ne işe yarar?",
+    "cevap": "Toprağı kazmadan yana iterek her seferinde aynı çap ve derinlikte çukur açar. Böylece fideler aynı seviyede oturur, kök boğazı gömülmez ve sıra boyunca dikim hızlanır."
+   },
+   {
+    "soru": "Yabani otu kökünden sökmek neden önemli?",
+    "cevap": "Yalnızca yaprağı koparılan pek çok ot kökten yeniden sürer. Kökü sökülen ot kısa sürede geri gelmez; tohuma kaçmadan sökülürse sonraki sezon daha az ot çıkar."
+   },
+   {
+    "soru": "El aletleriyle ne zaman çalışmak en kolaydır?",
+    "cevap": "Toprak tavdayken, yani avuçta sıkıldığında dağılabilecek nemdeyken. Çok kuru toprak toz olur, çok ıslak toprak alete yapışır ve kök çevresini sıkıştırır."
+   }
+  ]
+ },
+ "ekipman|Budama, Çim, Çit Makasları ve Testereleri": {
+  "metab": "Budama Makası mı Testere mi? Dal Kalınlığına Göre",
+  "meta": "Dal çapına göre budama makası, kalın dal makası ve budama testeresi seçimi; düz ve dalgalı çit makası farkı, temiz kesim ve bıçak bakımı.",
+  "h1": "Budama, Çim, Çit Makasları ve Testereleri",
+  "giris": "İnce sürgünden kalın dala kadar budama makası, kısa ve uzun saplı kalın dal makası, katlanır ve sap takılabilir testere ile düz ve dalgalı çit makasları.",
+  "baslik": "Dal kalınlığına göre doğru kesim aleti",
+  "html": "<p><strong>Budama aleti</strong> seçiminde ilk ölçü dal kalınlığıdır. Makası kapasitesinin üstündeki dalda zorlamak hem bıçak ağzını bozar hem de dalda ezik, geç kapanan bir yara bırakır. Çit ve çim makasları ise kalın dal için değil, yumuşak sürgün ve yapraklı yüzey için yapılmıştır.</p><h3>Dal çapına göre alet</h3><table><tr><th>Dal kalınlığı</th><th>Alet</th><th>Not</th></tr><tr><td>25 mm'ye kadar</td><td>Tek elli budama makası</td><td>Su sürgünü, asma, gül, saksı bitkisi</td></tr><tr><td>25 mm'yi aşan, dar alan</td><td>Mini kalın dal makası (47 cm)</td><td>Çalı içi, bağ telleri arası</td></tr><tr><td>50 mm'ye kadar</td><td>Uzun saplı kalın dal makası (767 mm)</td><td>Biraz yüksekteki dallara merdivensiz erişim</td></tr><tr><td>50 mm üzeri</td><td>Budama testeresi</td><td>18 cm katlanır ya da 35 cm meyilli bıçak</td></tr><tr><td>Yaprak yüzeyi, çim kenarı</td><td>Düz ya da dalgalı çit makası</td><td>230 mm bıçak, iki elle</td></tr></table><h3>Gruptaki aletlerden örnekler</h3><ul><li><a href=\"/budama-makasi\">Budama Makası</a>: 225 mm boyunda, en fazla 25 mm çapındaki dalları keser; günlük budama içindir.</li><li><a href=\"/raco-kalin-dal-kesme-makasi\">Raco Kalın Dal Kesme Makası</a>: Teflon kaplı bıçak reçine yapışmasını azaltır, anti şok sistemi kesim sonundaki darbeyi sönümler.</li><li><a href=\"/budama-testeresi-35-cm-meyilli-sap-takilabilir\">Raco Budama Testeresi - 35 CM Meyilli, Sap Takılabilir</a>: Kabzesine sap takılınca merdivene çıkmadan üst dallara ulaşılır.</li><li><a href=\"/raco-dalgali-cim-ve-cit-makasi\">Raco Dalgalı Çim ve Çit Makası</a>: Dalgalı ağız sürgünü yakalayıp kaymasını azaltır; düz bıçak ise sık yapraklı çitte daha keskin bir hat bırakır.</li></ul><h3>Temiz kesim için</h3><ul><li>İnce dalı dışa bakan bir gözün yaklaşık yarım santim üzerinden, hafif eğimli kesin; kesik yüzeyde su birikmez.</li><li>Kalın dalda önce alttan kısa bir çentik açın, sonra üstten kesin; dal düşerken kabuğu yırtmaz.</li><li>Kesimi dal boğazının hemen dışından yapın, gövdeye sıfır kesmeyin.</li><li>Kalın dal makasında dalı bıçak ağzının derinine, menteşeye yakın yerleştirin; makası çevirerek zorlamayın.</li><li>Çiti tabanı tepesinden biraz geniş kalacak şekilde şekillendirin; alt dallar da ışık alır.</li></ul><h3>Güvenlik ve bakım</h3><p>Yüksek dal keserken dalın düşeceği yerde değil yanında durun; elektrik hatlarına yakın ağaçlarda uzun saplı aletle çalışmayın. Hastalıklı dal kestikten sonra bıçağı temizleyip öyle diğer ağaca geçin. Bıçaklardaki özsuyunu kurumadan silin, menteşeyi yağlayın ve makası kapalı saklayın.</p>",
+  "sss": [
+   {
+    "soru": "Budama makası kaç mm dal keser?",
+    "cevap": "Gruptaki tek elli budama makası en fazla 25 mm çapındaki dalları keser. Daha kalın dallar için 50 mm'ye kadar kesen kalın dal makası, onu da aşan dallar için budama testeresi kullanılır."
+   },
+   {
+    "soru": "Düz çit makası mı dalgalı çit makası mı almalıyım?",
+    "cevap": "Yumuşak sürgünlü, düzenli formdaki çitlerde düz bıçak temiz ve keskin bir hat bırakır. Karışık, sert ya da kaygan sürgünlü çit ve sarmaşıklarda dalgalı ağız sürgünü yerinde tutarak kaymayı azaltır."
+   },
+   {
+    "soru": "Yüksek dallar merdivensiz nasıl kesilir?",
+    "cevap": "Kabzesine sap takılabilen meyilli budama testeresi uzun bir budama aletine dönüşür. Uzun saplı kalın dal makası da biraz yüksekteki dallara ulaşmayı kolaylaştırır."
+   },
+   {
+    "soru": "Budama makası nasıl temizlenir?",
+    "cevap": "Kesim sonrası bıçak arasındaki reçine ve özsuyu kurumadan silinir, menteşe makine yağıyla hafifçe yağlanır. Makas kesim dışında kapalı ve kilitli saklanır."
+   }
+  ]
+ },
+ "ekipman|Çim, Çit ve Çiçek Ayırıcılar": {
+  "metab": "Çim Ayırıcı ve Bahçe Kenar Çiti Nasıl Döşenir?",
+  "meta": "Çim ile çiçek tarhını ayıran plastik kenar çitlerinde 15 ve 20 cm bant farkı, gereken metreyi hesaplama ve kanal açarak döşeme adımları.",
+  "h1": "Çim, Çit ve Çiçek Ayırıcılar",
+  "giris": "Çim alanını tarh, ağaç dibi ve yürüyüş yolundan ayırmak için 15 ve 20 cm yüksekliğinde 9 metrelik kenar çitleri ile 25 metrelik esnek çim ayırıcı.",
+  "baslik": "Kenar çiti seçimi, metre hesabı ve döşeme",
+  "html": "<p><strong>Çim ayırıcı</strong> ya da <strong>bahçe kenar çiti</strong>, toprağa gömülen plastik bir banttır. Çim kenarlarından tarha doğru yayılır; kökleri ve sürünücü otlar toprak altından ilerler. Gömülü bant bu geçişi sınırlar, tarhtaki toprak ve malçın çime dağılmasını azaltır ve kenar bakımını kolaylaştırır.</p><h3>Hangi ayırıcı hangi bahçeye?</h3><table><tr><th>Ürün</th><th>Ölçü</th><th>Uygun durum</th></tr><tr><td><a href=\"/raco-plastik-kenar-citi-bahce-cim-ve-cicek-ayraci-20-cm-x-9-m\">Raco kenar çiti 20 cm</a></td><td>20 cm × 9 m</td><td>Eğimli bahçe, yoğun sürünücü çim, derin gömme</td></tr><tr><td><a href=\"/raco-plastik-kenar-citi-bahce-cim-ve-cicek-ayraci-15-cm-x-9-m\">Raco kenar çiti 15 cm</a></td><td>15 cm × 9 m</td><td>Düz zemin, tek tarh, ağaç dibi çemberi</td></tr><tr><td><a href=\"/envaplas-esnek-yesil-cim-ayirici-ve-sinirlayici-25-metre\">Envaplas esnek çim ayırıcı</a></td><td>25 m, yeşil</td><td>Uzun çim kenarı, bol kavisli hat</td></tr></table><h3>Kaç metre gerekir?</h3><p>Düz kenarlarda sınır boyunu ölçün. Ağaç dibi çemberinde gereken uzunluk çemberin çapı × 3,14 ile bulunur; örneğin 1 metre çaplı bir ağaç dibi için yaklaşık 3,2 metre bant gerekir. Kavisli hatlarda ölçüyü ip ya da hortumu hat boyunca serip sonra düzleştirerek alın; bitişlerde birkaç santim bindirme payı ekleyin.</p><h3>Döşeme adımları</h3><ol><li>Sınır hattını ip ya da hortumla işaretleyin.</li><li>Bel küreğiyle hat boyunca dar ve dik bir kanal açın; 15 cm bant için yaklaşık 10–12 cm derinlik yeterlidir.</li><li>Bandı kanala yerleştirin; üst kenarı toprak seviyesinden birkaç santim yukarıda kalsın ki çim üstten geçmesin.</li><li>Kavislerde bandı yavaşça bükün; güneşte ısınmış plastik daha kolay şekil alır.</li><li>İki yanına toprak doldurup bastırın, sulayarak oturtun.</li></ol><h3>Sık yapılan hatalar</h3><ul><li>Bandı çok sığ gömmek: Çim kökleri altından tarha geçer.</li><li>Üst kenarı fazla yüksek bırakmak: Çim biçme makinesi bandı kesebilir ve hat göze batar.</li><li>Kavisi zorla bükmek: Bant kırışır; yavaşça açıp şekil vermek gerekir.</li><li>Kanalı toprak çok kuruyken açmak: Kenarlar dağılır; toprak hafif nemliyken çalışmak dik ve düzgün bir kanal bırakır.</li></ul><p>Ayırıcının çim tarafı biçme makinesiyle, tarh tarafı el aletiyle bakılır. Döşemeden sonra tarh tarafına malç sermek yabani ot çıkışını azaltır ve bandın üst kenarını daha düzgün gösterir.</p><p>Kenar düzenlemesinde kesim için <a href=\"/kategori?k=ekipman&amp;alt=Budama%2C%20%C3%87im%2C%20%C3%87it%20Makaslar%C4%B1%20ve%20Testereleri\">Budama, Çim, Çit Makasları ve Testereleri</a> sayfasındaki çim ve çit makaslarına bakabilirsiniz.</p>",
+  "sss": [
+   {
+    "soru": "Çim ayırıcı ne kadar derine gömülür?",
+    "cevap": "Bandın büyük bölümü toprağa gömülür, üst kenarı toprak seviyesinden birkaç santim yukarıda kalır. 15 cm bant için yaklaşık 10–12 cm derinlikte kanal açmak yeterlidir; 20 cm bant daha derine gömülebilir."
+   },
+   {
+    "soru": "15 cm mi 20 cm kenar çiti mi seçmeliyim?",
+    "cevap": "Düz zeminde sade bir hat ve kolay döşeme için 15 cm yeterlidir. Eğimli arazide ya da sürünücü çimin yoğun olduğu yerlerde derin gömülebilen 20 cm bant geçişi daha iyi sınırlar."
+   },
+   {
+    "soru": "Ağaç dibi çemberi için kaç metre kenar çiti gerekir?",
+    "cevap": "Çemberin çapı 3,14 ile çarpılır. 1 metre çaplı bir ağaç dibi için yaklaşık 3,2 metre, 1,5 metre çaplı çember için yaklaşık 4,7 metre bant gerekir; bitişte bindirme payı eklenir."
+   },
+   {
+    "soru": "Plastik kenar çiti kavisli hatta kullanılabilir mi?",
+    "cevap": "Kullanılabilir. Esnek plastik bant yavaşça bükülerek kavise uydurulur. Sıcak havada ya da güneşte ısınmış bant daha kolay şekil alır."
+   }
+  ]
+ },
+ "ekipman|Sulama Malzemeleri": {
+  "metab": "Bahçe Hortumu ve Sulama Tabancası Seçimi",
+  "meta": "1/2 inç 20 metrelik örgülü bahçe hortumlarının farkı, içme suyuna uygunluk ve UV dayanımı, 3 fonksiyonlu sulama tabancasında akış modu seçimi.",
+  "h1": "Sulama Malzemeleri",
+  "giris": "Ev bahçesi, sebze tarhı ve tekne kullanımı için 1/2 inç çaplı 20 metrelik 3 katlı örgülü esnek hortumlar ve 3 fonksiyonlu sulama tabancası.",
+  "baslik": "Bahçe hortumu nasıl seçilir, sulama tabancası nasıl kullanılır?",
+  "html": "<p><strong>Bahçe hortumu</strong> seçiminde üç soru belirleyicidir: Musluk ile en uzak bitki arası kaç metre, hortum gün boyu güneşte mi kalacak ve sulanan bitkiler yenecek mi? Hortumun ucuna takılan <strong>sulama tabancası</strong> ise suyun şeklini ve gücünü bitkiye göre ayarlar.</p><h3>Gruptaki hortumlar</h3><table><tr><th>Hortum</th><th>Ortak ölçü</th><th>Ayırt edici özellik</th></tr><tr><td><a href=\"/sgs-premium-flex-1-2-20-metre-3-katli-orgulu-bahce-hortumu\">SGS Premium Flex</a></td><td>1/2 inç, 20 m, 3 katlı örgülü</td><td>UV dayanımı, içme suyuna uygun</td></tr><tr><td><a href=\"/sgs-thermo-flex-1-2-20-metre-esnek-bahce-sulama-hortumu\">SGS Thermo Flex</a></td><td>1/2 inç, 20 m, 3 katlı örgülü</td><td>Esnek gövde, gündelik bahçe ve avlu kullanımı</td></tr><tr><td>SGS Marin Flex</td><td>1/2 inç, 20 m, 3 katlı örgülü</td><td>Tekne ve yatta güverte yıkama, tank doldurma</td></tr></table><h3>Seçerken</h3><ul><li><strong>Uzunluk:</strong> Musluktan en uzak bitkiye olan mesafeyi ölçün; köşelerden dolaşacak payı ekleyin. Daha uzun mesafede iki hortum uygun bir ek parçayla birleştirilebilir.</li><li><strong>Çap:</strong> 1/2 inç, ev bahçesi musluklarında yaygın kullanılan ölçüdür.</li><li><strong>Güneş:</strong> UV dayanımı olmayan hortum yaz boyunca güneşte sertleşip çatlayabilir.</li><li><strong>Yenen ürün:</strong> Sebze ve meyve sulamasında içme suyuna uygun hortum tercih edilir.</li></ul><h3>Sulama tabancasında mod seçimi</h3><p>Hortumun açık ucundan çıkan sert akış toprağı oyar ve genç fideleri yatırır. <a href=\"/sgs-3-fonksiyonlu-sulama-tabancasi\">SGS 3 Fonksiyonlu Sulama Tabancası</a> suyu üç farklı akışta verir: fide, tohum yatağı ve saksı için en yumuşak ve dağınık mod; yerleşmiş sebze ve çalıda suyu toprağa yakın, kök bölgesine veren mod; zemin ve araç yıkamada toplu akış.</p><h3>Sulama ve hortum bakımı</h3><ul><li>Yazın sulamayı sabah erken ya da akşam serinliğinde yapın; su buharlaşmadan toprağa iner.</li><li>Sık ve az yerine seyrek ama derin sulama köklerin aşağı doğru gelişmesini destekler.</li><li>Hortumu bitkilerin üzerinden çekmeyin, yol kenarından dolaştırın.</li><li>İş bitince musluğu kapatıp basıncı boşaltın; hortumu düğümsüz sarıp gölgeye alın.</li><li>Bağlantı contalarını mevsim başında kontrol edin, kışın hortumu içinde su bırakmadan saklayın.</li></ul><p>Gruptaki Marin Flex hortum tekne ve yat için hazırlanmıştır; esnek yapısı sayesinde bahçe ve avlu yıkamada da kullanılabilir. Tuzlu suyla temas eden donanımı yıkadıktan sonra hortumun suyunu boşaltıp güneş almayan bir yerde saklamak ömrünü uzatır.</p><p>Diğer bahçe işleri için <a href=\"/kategori?k=ekipman&amp;alt=Bah%C3%A7e%20El%20Aletleri\">Bahçe El Aletleri</a> sayfasına bakabilirsiniz.</p>",
+  "sss": [
+   {
+    "soru": "Bahçe hortumu kaç metre olmalı?",
+    "cevap": "Musluk ile en uzak sulama noktası arasındaki mesafe ölçülür ve köşelerden dolaşma payı eklenir. Gruptaki 20 metrelik hortumlar çoğu ev bahçesi için yeterlidir; daha uzun mesafede iki hortum ek parçayla birleştirilir."
+   },
+   {
+    "soru": "Sebze sulamak için hangi hortum uygundur?",
+    "cevap": "Yenen ürünlerin sulanmasında içme suyuna uygun olduğu belirtilen hortumlar tercih edilir. Gruptaki Premium Flex hortum hem içme suyuna uygun hem de güneşe dayanıklıdır."
+   },
+   {
+    "soru": "Sulama tabancası ne işe yarar?",
+    "cevap": "Hortumdan çıkan suyun şeklini ve gücünü ayarlar. Fide ve saksılara yumuşak, dağınık akış; yıkama işlerine toplu akış verilir. Böylece toprak oyulmaz, genç bitkiler yatmaz."
+   },
+   {
+    "soru": "Hortum kışın nasıl saklanır?",
+    "cevap": "İçindeki su tamamen boşaltılır, düzgün halkalar halinde sarılır ve donmayan, güneş almayan bir yerde saklanır. İçinde kalan su donarsa hortum ve bağlantılar zarar görebilir."
+   }
+  ]
+ },
+ "hasere|Böcek İlaçları": {
+  "metab": "Böcek İlacı Seçimi: Hazır Sprey, Konsantre, Tahta Kurdu",
+  "meta": "Uçan ve yürüyen böcekler ile tahta kurdu için kullanıma hazır sprey, konsantre ve ahşap ilacı arasındaki fark; doğru formu ve ambalaj boyunu seçme.",
+  "h1": "Böcek İlaçları",
+  "giris": "Uçan ve yürüyen böceklere karşı kullanıma hazır ve konsantre böcek ilaçları ile ahşaptaki tahta kurdu, ağaç kurdu ve tahta bitine karşı ürünler.",
+  "baslik": "Böcek ilacının formu nasıl seçilir?",
+  "html": "<p><strong>Böcek ilacı</strong> (insektisit) seçimi önce böceği tanımakla başlar; ardından alanın büyüklüğü ve ürünün formu belirlenir. Bu grupta üç ana ürün tipi vardır: seyreltmeden kullanılan hazır spreyler, suyla karıştırılan konsantreler ve ahşaptaki kurtlara karşı hazırlanmış ürünler.</p><h3>Form, kullanım ve uygun alan</h3><table><tr><th>Form</th><th>Nasıl uygulanır?</th><th>Ne zaman seçilir?</th></tr><tr><td>Kullanıma hazır sprey</td><td>Şişe çalkalanıp doğrudan yüzeye püskürtülür</td><td>Bir oda, ofis, sınırlı alan</td></tr><tr><td>Su bazlı konsantre</td><td>Etiketteki oranda suyla seyreltilip pompayla uygulanır</td><td>Ev geneli, bahçe, işletme, çiftlik</td></tr><tr><td>Tahta kurdu ilacı</td><td>Deliklere, çatlaklara ve ahşap yüzeye püskürtülür</td><td>Talaş dökülen mobilya, parke, çatı</td></tr></table><h3>Gruptaki ürünlerden örnekler</h3><ul><li><a href=\"/chrysamed-envira-effect-500-ml-kokusuz-hasere-ilaci\">Chrysamed Envira Effect 500 Ml | Kokusuz Haşere İlacı</a>: Seyreltilmez; ürün bilgisine göre 500 ml ortalama 25–50 m² kapalı yüzey içindir.</li><li><a href=\"/chrysamed-unicid-c10-konsantre-hasere-ilaci-1-lt-olcekli\">Chrysamed Unicid C10 Konsantre Haşere İlacı 1 Lt</a>: Ölçekli şişeli konsantre; sırt pompası ya da soğuk sisleme cihazıyla uygulanır.</li><li><a href=\"/chrysamed-g-05-pro-konsantre-bocek-ilaci\">Chrysamed G-05 Pro Konsantre Böcek İlacı 1 Lt</a>: Bitki kaynaklı Geraniol içeren su bazlı konsantre.</li><li><a href=\"/chrysamed-worm-ex-tahta-agac-kurdu-ilaci-1-lt\">Chrysamed Worm-Ex 1 Lt</a>: Tahta ve ağaç kurduna karşı; 500 ml, 1, 2 ve 5 litrelik ambalajları vardır.</li></ul><h3>Tahta kurdu nasıl anlaşılır?</h3><ul><li>Ahşabın içinden gelen kemirme sesi</li><li>Mobilya altında ya da yüzeyde biriken ince talaş</li><li>Yüzeyde küçük, yuvarlak çıkış delikleri</li></ul><p>Tahta kurdu ilacında ambalaj boyu alana göre seçilir: tek mobilya için küçük şişe, bir oda için 1 litre, ahşap çatı ve ev geneli için büyük bidon. Ürün bilgisine göre yeni başlamış istilada tek uygulama, derin istilada sorun bitene kadar 15 günde bir tekrar önerilir. Cilalı yüzeyde önce görünmeyen bir köşede deneme yapın.</p><h3>Uygulamadan önce</h3><p>Konsantre üründe oran sonucu doğrudan belirler; ölçüyü etiketten alın ve göz kararı karıştırmayın. Karışımı kullanacağınız kadar hazırlayın, artanı etiketteki talimata göre bertaraf edin. Açıktaki gıdaları kaldırın, eldiven takın ve çocukları, evcil hayvanları alandan uzak tutun.</p><p>Belirli zararlılar için <a href=\"/kategori?k=hasere&amp;alt=Hamamb%C3%B6ce%C4%9Fi%20ve%20Kar%C4%B1nca%20%C4%B0la%C3%A7lar%C4%B1\">Hamamböceği ve Karınca İlaçları</a> ve <a href=\"/kategori?k=hasere&amp;alt=Tahtakurusu%20%C4%B0la%C3%A7lar%C4%B1\">Tahtakurusu İlaçları</a> sayfalarına bakabilirsiniz.</p>",
+  "sss": [
+   {
+    "soru": "Hazır sprey mi konsantre böcek ilacı mı almalıyım?",
+    "cevap": "Tek oda ya da küçük alanda pompa hazırlamadan uygulamak için hazır sprey pratiktir. Ev geneli, bahçe ve işletme gibi geniş alanlarda konsantre ürün suyla seyreltilip pompayla daha geniş yüzeye uygulanır."
+   },
+   {
+    "soru": "Tahta kurdu ilacı nasıl uygulanır?",
+    "cevap": "Önce delik çevresindeki ahşap tozu süpürgeyle alınır. Ürün çıkış deliklerine, çatlaklara ve birleşim yerlerine püskürtülür. Ürün bilgisine göre derin istilada uygulama sorun bitene kadar 15 günde bir tekrarlanır."
+   },
+   {
+    "soru": "Konsantre böcek ilacı nasıl seyreltilir?",
+    "cevap": "Pompanın deposuna önce su konur, ardından etiketteki orana göre ölçülen ilaç eklenir ve hafifçe çalkalanır. Oran, hedef böceğe ve uygulama yöntemine göre etikette belirtilir."
+   },
+   {
+    "soru": "Böcek ilacı uygulanan yüzey silinir mi?",
+    "cevap": "Kalıcı etki beklenen ürünlerde uygulanan yüzey hemen silinmez; kendiliğinden kuruması beklenir. Gıdayla temas eden yüzeylere uygulama ve temizlik için etiketteki talimata uyulur."
+   }
+  ]
+ },
+ "hasere|Sinek İlaçları": {
+  "metab": "Karasinek ve Sivrisinek İlacı Nasıl Seçilir?",
+  "meta": "Karasinek için sıvı ve toz ürünler, sivrisinek ve tatarcık için yüzey spreyleri ile cilde uygulanan kovucular; kümes, ahır ve evde sinek kontrolü.",
+  "h1": "Sinek İlaçları",
+  "giris": "Karasinek, sivrisinek ve tatarcığa karşı sıvı ve toz karasinek ürünleri, kullanıma hazır ve konsantre spreyler ile cilde uygulanan kovucu sprey.",
+  "baslik": "Karasinek ve sivrisinekle mücadelede hangi ürün?",
+  "html": "<p><strong>Sinek ilacı</strong> seçerken önce sineğin türüne bakılır. Karasinek çöp, gübre, kümes ve ahır çevresinde ürer; mücadele bu kaynak noktalarına yöneltilir. Sivrisinek ve tatarcık ise durgun suda ürer, akşam saatlerinde insanı arar; burada hem yüzey uygulaması hem de kişiyi koruyan kovucu öne çıkar.</p><h3>Duruma göre ürün tipi</h3><table><tr><th>Durum</th><th>Ürün tipi</th><th>Gruptaki örnek</th></tr><tr><td>Kümes, ahır, çöp çevresinde karasinek</td><td>Sıvı karasinek ürünü</td><td><a href=\"/sinpest-karasinek-ilaci\">Sinpest Karasinek İlacı</a></td></tr><tr><td>Nemli zeminli kümes ve ahır</td><td>Toz karasinek ürünü</td><td><a href=\"/sinpest-toz-karasinek-ilaci\">Sinpest Toz Karasinek İlacı</a></td></tr><tr><td>Evde konan ve uçan sinekler</td><td>Kullanıma hazır ya da konsantre yüzey spreyi</td><td>Kokusuz su bazlı spreyler</td></tr><tr><td>Kamp, yürüyüş, yaz akşamı</td><td>Cilde uygulanan kovucu</td><td><a href=\"/chrysamed-repellent-d30-hasere-kovucu-sprey-100-ml\">Chrysamed Repellent D30 Haşere Kovucu Sprey 100 Ml</a></td></tr></table><p>Sinpest sıvı ve toz ürünlerin ikisi de Halk Sağlığı Ruhsatı taşır ve ürün bilgisine göre uygun koşullarda 30 güne kadar etki hedefler. Etki süresi sıcaklık, nem ve uygulama koşullarına göre değişir. Sıvı ile toz arasındaki seçim, zeminin durumuna ve etiketteki yönteme göre yapılır.</p><h3>Önce kaynak, sonra ilaç</h3><ul><li>Çöp kutularını kapaklı tutun ve sık boşaltın.</li><li>Hayvan gübresini ve dökülen yemi düzenli toplayın.</li><li>Saksı altlıkları, kovalar ve oluklarda su biriktirmeyin; sivrisinek burada ürer.</li><li>Kapı ve pencerelerde sineklik kullanın.</li></ul><h3>Kovucu ile ilacın farkı</h3><p>Kovucu sprey böcek öldürmez, uzak tutar; ortamı değil kişiyi korur ve yalnızca açık cilde uygulanır. Yüze doğrudan sıkılmaz, önce avuca püskürtülüp göz ve dudak çevresinden uzak tutularak sürülür. Ürün bilgisine göre gruptaki %30 DEET içeren kovucu hamilelerde ve 2 yaşından küçük çocuklarda kullanılmaz.</p><h3>Güvenli kullanım</h3><p>Evde yüzey spreyi kullanılacaksa sineklerin konduğu pencere pervazları, kapı çevreleri ve tavan köşeleri hedeflenir. Uygulanan yüzeylerin doğrudan güneş almaması etkinin korunmasına yardım eder.</p><p>Uygulama noktasını seçerken yalnızca gözden uzak olmasına değil, etiketteki güvenlik koşullarına uymasına bakın. Hayvan yem ve su kaplarını, yumurtaları ve açıktaki gıdaları uygulama alanından uzak tutun. Eldiven takın, ürünü orijinal ambalajında ve çocukların erişemeyeceği yerde saklayın.</p>",
+  "sss": [
+   {
+    "soru": "Kümeste karasinek için ne kullanılır?",
+    "cevap": "Kümes ve ahır gibi alanlarda etiket ve ruhsatında bu alanlar için izin verilen karasinek ürünleri kullanılır. Nemli zeminde toz form, diğer noktalarda sıvı form tercih edilebilir; gübre ve dökülen yemin düzenli toplanması ilacın etkisini destekler."
+   },
+   {
+    "soru": "Sivrisinek kovucu sprey çocuklarda kullanılır mı?",
+    "cevap": "Ürüne göre değişir; etiketteki yaş sınırına uyulur. Gruptaki %30 DEET içeren kovucunun ürün bilgisinde 2 yaşından küçük çocuklarda ve hamilelerde kullanılmaması belirtilir. Çocuğa uygularken sprey önce yetişkinin eline sıkılıp sürülür."
+   },
+   {
+    "soru": "Karasinek ilacının etkisi ne kadar sürer?",
+    "cevap": "Gruptaki Sinpest ürünleri uygun koşullarda 30 güne kadar etki hedefler. Süre sıcaklığa, neme ve uygulama koşullarına göre kısalabilir; tekrar aralığı için etiket esas alınır."
+   },
+   {
+    "soru": "Sinek ilacı mı kovucu sprey mi kullanmalıyım?",
+    "cevap": "Sinek ilacı ortamdaki sineklere karşı yüzeye ya da üreme noktalarına uygulanır. Kovucu ise ortamı ilaçlamaz, cilde sürülür ve kişiyi açık havada sivrisinek, tatarcık ve keneden uzak tutar. İkisi farklı amaçlara hizmet eder."
+   }
+  ]
+ },
+ "hasere|Hamamböceği ve Karınca İlaçları": {
+  "metab": "Hamamböceği ve Karınca İlacı: Nereye, Nasıl?",
+  "meta": "Hamamböceği ve karıncanın saklandığı noktalar, mutfakta ilaçlamadan önce hazırlık, hazır sprey ile konsantre arasındaki seçim ve güvenli uygulama.",
+  "h1": "Hamamböceği ve Karınca İlaçları",
+  "giris": "Mutfak, banyo, depo ve bahçede hamamböceği ve karıncaya karşı kullanıma hazır sprey ve suyla seyreltilen konsantre haşere ilaçları.",
+  "baslik": "Hamamböceği ve karınca için ilaç nereye uygulanır?",
+  "html": "<p><strong>Hamamböceği</strong> ve <strong>karınca</strong> gündüz saklanır, gıda ve su bulduğu yerde çoğalır. Bu yüzden uygulamanın başarısı, ilacın türü kadar nereye uygulandığına bağlıdır. Hedef, böceklerin geçtiği ve saklandığı dar noktalardır; açık tezgâh yüzeyi değil.</p><p>Hamamböceği karanlık, sıcak ve nemli aralıkları sever; mutfak ve banyo en sık görüldüğü yerlerdir. Karınca ise bir besin kaynağı bulduğunda aynı hattı tekrar tekrar kullanır. Gece ışığı yakınca kaçan böcekleri ya da karınca sırasının nereden geldiğini izlemek, ilacın gideceği noktayı gösterir.</p><h3>Saklanma ve geçiş noktaları</h3><table><tr><th>Alan</th><th>Uygulama noktası</th></tr><tr><td>Mutfak</td><td>Tezgâh altları ve arkaları, dolap arkaları, buzdolabı ve ocak arkası, süpürgelikler</td></tr><tr><td>Banyo</td><td>Lavabo altı, gider çevresi, boru geçiş delikleri</td></tr><tr><td>Ev geneli</td><td>Kapı ve pencere çevreleri, duvar çatlakları, priz kenarları</td></tr><tr><td>Dış mekân</td><td>Karınca yolu, yuva girişi, bina dış eteği</td></tr></table><h3>Uygulamadan önce mutfağı hazırlayın</h3><ul><li>Açıktaki gıdaları, kapları ve mutfak eşyalarını kaldırın ya da kapatın.</li><li>Kırıntıları süpürün, yağ lekelerini temizleyin; besin kaynağı kalmazsa ilaçlanan noktaya yönelim artar.</li><li>Damlayan musluk ve nemli köşeleri giderin.</li><li>Çatlak ve boru geçişlerini mümkünse kapatın.</li></ul><h3>Hazır sprey mi, konsantre mi?</h3><p>Tek bir mutfakta ya da dolap arkasında sınırlı bir sorun için <a href=\"/chrysamed-insektisit-max-500-ml-sprey-tahtakurusu-akrep-ilaci\">Chrysamed İnsektisit Max 500 Ml Sprey</a> gibi kullanıma hazır spreyler pompa gerektirmez. Ev geneli, depo, restoran ya da bahçe gibi geniş alanlarda <a href=\"/chrysamed-unicid-c10-konsantre-hasere-ilaci-1-lt-olcekli\">Chrysamed Unicid C10 Konsantre Haşere İlacı 1 Lt</a> ya da <a href=\"/chrysamed-konsantre-ec-hasere-ilaci-1-lt\">Chrysamed Konsantre EC Haşere İlacı 1 Lt</a> gibi konsantreler etiketteki oranda suyla seyreltilip pompayla uygulanır. Ölçekli şişeler ayrı ölçü kabı gerektirmez.</p><h3>Uygulama sırasında</h3><ul><li>Ürünü noktalara ince püskürtme ile, yüzeyi hafifçe ıslatacak kadar uygulayın.</li><li>Gıdayla doğrudan temas eden yüzeylere uygulama yapmayın.</li><li>Kalıcı etki için uygulanan yüzeyi hemen silmeyin, kurumasını bekleyin.</li><li>Eldiven takın, alanı havalandırın; çocukları ve evcil hayvanları yüzeyler kuruyana kadar uzak tutun.</li></ul><p>Uygulamadan sonraki günlerde ölü böcekleri süpürüp atın ve mutfağı her akşam kırıntısız bırakın. Böcek görülmeye devam ediyorsa yeni noktaları not edin; tekrar uygulamayı etiketteki aralıkla bu noktalara yöneltin.</p><p>Uçan böcekler için <a href=\"/kategori?k=hasere&amp;alt=Sinek%20%C4%B0la%C3%A7lar%C4%B1\">Sinek İlaçları</a> sayfasına bakabilirsiniz.</p>",
+  "sss": [
+   {
+    "soru": "Mutfakta hamamböceği ilacı nereye sıkılır?",
+    "cevap": "Tezgâh altları ve arkaları, dolap arkaları, buzdolabı ve ocak arkası, süpürgelikler ve boru geçişleri gibi saklanma noktalarına uygulanır. Gıdayla doğrudan temas eden yüzeylere ve açık tezgâha uygulanmaz."
+   },
+   {
+    "soru": "Karınca yolu nasıl ilaçlanır?",
+    "cevap": "Karıncaların izlediği hat ve yuva girişi bulunur, ürün bu hatta ve girişe etiketteki yöntemle uygulanır. Ev içinde karıncayı çeken gıda artıkları ve şekerli lekeler önceden temizlenir."
+   },
+   {
+    "soru": "Hamamböceği ilacından sonra ne kadar beklenir?",
+    "cevap": "Bekleme süresi ürünün etiketinde yazar. Genel kural, uygulanan yüzeylerin kurumasını beklemek ve alanı havalandırmaktır; çocuklar ve evcil hayvanlar bu süre boyunca alandan uzak tutulur."
+   },
+   {
+    "soru": "Hamamböceği ilaçlamadan sonra neden tekrar görünür?",
+    "cevap": "İlaçlama sonrasında saklandıkları yerden çıkan böcekler bir süre görülebilir. Gıda ve su kaynağı devam ediyorsa sorun yeniden başlar; tekrar uygulama aralığı için etiket esas alınır."
+   }
+  ]
+ },
+ "hasere|Tahtakurusu İlaçları": {
+  "metab": "Tahtakurusu İlacı: Belirtiler ve Uygulama Noktaları",
+  "meta": "Tahtakurusunun saklandığı yatak dikişi, baza ve süpürgelik gibi noktalar, valiz kontrolü, tekrar uygulamanın nedeni ve ilaçlamaya hazırlık adımları.",
+  "h1": "Tahtakurusu İlaçları",
+  "giris": "Yatak, baza, koltuk ve süpürgeliklerde tahtakurusuna karşı kullanıma hazır sprey, kokusuz su bazlı ilaç ve konsantre ürünler.",
+  "baslik": "Tahtakurusu nerede saklanır, ilaç nasıl uygulanır?",
+  "html": "<p><strong>Tahtakurusu</strong>, gündüz dar aralıklarda saklanan, geceleri beslenmek için çıkan küçük bir böcektir. Genellikle tek bir noktada kalmaz; yatak, baza, koltuk ve süpürgelikler birlikte ele alınmadığında sorun tekrarlar. Seyahat dönüşü valizle eve taşınması da sık rastlanan bir yoldur.</p><h3>Kontrol ve uygulama noktaları</h3><table><tr><th>Nokta</th><th>Neye bakılır?</th></tr><tr><td>Yatak dikiş araları ve kenar biyeleri</td><td>Canlı böcek, kabuk, koyu lekeler</td></tr><tr><td>Baza içi ve altı, başlık arkası</td><td>Birleşim yerleri, vida delikleri</td></tr><tr><td>Koltuk kıvrımları</td><td>Minder altı, dikiş araları</td></tr><tr><td>Süpürgelik ve priz kenarları</td><td>Duvar ile zemin arasındaki aralık</td></tr><tr><td>Valiz</td><td>İç astar ve fermuar dikişleri</td></tr></table><h3>İlaçlamaya hazırlık</h3><ul><li>Çarşaf, nevresim ve yastık kılıflarını çıkarıp ayrı torbada taşıyarak yıkayın.</li><li>Yatak ve bazanın çevresini süpürgeyle temizleyin, süpürge torbasını dışarıda atın.</li><li>Yatağı duvardan biraz uzaklaştırın; dikişlere ve bazanın içine erişim kolaylaşır.</li><li>Odadaki gıdaları ve evcil hayvan eşyalarını çıkarın.</li></ul><h3>Ürün ve uygulama</h3><p>Valiz ya da tek bir yatak gibi sınırlı bir şüphede <a href=\"/chrysamed-insektisit-max-500-ml-sprey-tahtakurusu-akrep-ilaci\">Chrysamed İnsektisit Max 500 Ml Sprey</a> seyreltmeden uygulanır. Bir evin bütün yatak odalarını kapsayan uygulamada <a href=\"/chrysamed-insektisit-max-1-lt-tahtakurusu-akrep-ilaci\">Chrysamed İnsektisit Max 1 Lt | Tahtakurusu ve Akrep İlacı</a> el pompası ya da ayarlanabilir başlıkla kullanılır. Bitki kaynaklı Geraniol içeren konsantre bir seçenek arayanlar için <a href=\"/chrysamed-g-05-pro-konsantre-bocek-ilaci\">Chrysamed G-05 Pro Konsantre Böcek İlacı 1 Lt</a> suyla seyreltilerek püskürtülür.</p><ul><li>Başlığı en ince sisi verecek şekilde ayarlayın; damlacık küçüldükçe ilaç dikiş aralarına daha eşit dağılır.</li><li>Yüzeyi ıslatmadan, hafifçe nemlendirecek kadar uygulayın ve kurumasını bekleyin.</li><li>Uygulanan yüzeyi hemen silmeyin.</li><li>Uygulama sırasında eldiven takın, odayı havalandırın; çocukları ve evcil hayvanları yüzeyler kuruyana kadar odaya almayın.</li><li>Yatağı yalnızca üst yüzden değil, kenar biyeleri, alt yüzü ve bazayla birlikte ele alın.</li></ul><h3>Tekrar uygulama neden gerekir?</h3><p>Yumurtalar ilk uygulamadan sonra açılabilir. Bu yüzden tek seferlik ilaçlama çoğu zaman yetmez; etiketteki tekrar uygulama önerisini takip edin. Yoğun ve uzun süren istilalarda ya da konaklama işletmelerinde profesyonel ilaçlama hizmeti almak da bir seçenektir.</p>",
+  "sss": [
+   {
+    "soru": "Tahtakurusu olduğu nasıl anlaşılır?",
+    "cevap": "Yatak dikişlerinde, baza birleşim yerlerinde ve koltuk kıvrımlarında canlı böcek, dökülmüş kabuk ya da koyu renkli küçük lekeler görülür. Sabah fark edilen ısırıklar da şüpheyi artırır; kesin tanı için bu noktalar el feneriyle kontrol edilir."
+   },
+   {
+    "soru": "Tahtakurusu ilacı yatağa sıkılır mı?",
+    "cevap": "Etiketinde yatak ve kumaş yüzeyler için uygun olduğu yazan ürünler yatak dikişlerine, baza kenarlarına ve başlık arkasına hafifçe nemlendirecek kadar uygulanır. Yatak kuruyana kadar kullanılmaz."
+   },
+   {
+    "soru": "Tahtakurusu ilaçlaması kaç kez yapılır?",
+    "cevap": "Yumurtalar ilk uygulamadan sonra açılabildiği için genellikle tekrar uygulama gerekir. Aralık ve tekrar sayısı ürün etiketinde yazar; istila sürdüğü sürece kontrol devam eder."
+   },
+   {
+    "soru": "Seyahat dönüşü valizde tahtakurusu nasıl önlenir?",
+    "cevap": "Valiz eve girmeden kapı önünde açılıp astarı ve fermuar dikişleri kontrol edilir. Giysiler doğrudan yıkamaya alınır; şüphe varsa valiz içine kullanıma hazır sprey etiketteki şekilde uygulanır."
+   }
+  ]
+ },
+ "hasere|Kene ve Akar Ürünleri": {
+  "metab": "Kene ve Ev Tozu Akarı: Kovucu ve Sprey Seçimi",
+  "meta": "Kene ile ev tozu akarı arasındaki fark; açık havada kovucu kullanımı, yatak ve halıda akar spreyi uygulaması ve kene tutunduğunda yapılacaklar.",
+  "h1": "Kene ve Akar Ürünleri",
+  "giris": "Açık havada keneye karşı cilde uygulanan kovucu, alan uygulaması için konsantre haşere ilacı ve yatak, halı ile kumaşlarda ev tozu akarına karşı sprey.",
+  "baslik": "Kene ve akar için hangi ürün, nasıl kullanılır?",
+  "html": "<p><strong>Kene</strong> ve <strong>ev tozu akarı</strong> sık karıştırılır ama farklı sorunlardır. Kene; otlak, çalılık ve ormanlık alanda insana ve hayvana tutunan, gözle görülen bir canlıdır. Ev tozu akarı ise gözle görülmeyecek kadar küçüktür, deri döküntüleriyle beslenir ve yatak, yastık, halı ile kumaş döşemelerde yaşar.</p><h3>Sorun, yer ve ürün tipi</h3><table><tr><th>Sorun</th><th>Nerede?</th><th>Ürün tipi</th></tr><tr><td>Keneden korunma</td><td>Kamp, piknik, otlak, ormanlık alan</td><td>Cilde uygulanan kovucu</td></tr><tr><td>Bahçe, barınak çevresinde kene</td><td>Ot ve çalı kenarları, hayvan barınağı</td><td>Suyla seyreltilen konsantre</td></tr><tr><td>Ev tozu akarı</td><td>Yatak, yastık, yorgan, halı, kumaş koltuk</td><td>Kumaşa uygulanan su bazlı sprey</td></tr></table><h3>Açık havada keneden korunma</h3><p><a href=\"/chrysamed-repellent-d30-hasere-kovucu-sprey-100-ml\">Chrysamed Repellent D30 Haşere Kovucu Sprey 100 Ml</a> %30 DEET içerir ve öldürmez, uzak tutar. Açık cilde 15–20 cm mesafeden uygulanır; kene riski olan alanlarda bacak ve bilekler atlanmaz. Ürün bilgisine göre hamilelerde ve 2 yaşından küçük çocuklarda kullanılmaz. Açık renkli, uzun paçalı giysi giymek, paçaları çorabın içine almak ve dönüşte vücudu, özellikle diz arkası, bel ve saç diplerini kontrol etmek korumayı tamamlar.</p><h3>Kene tutunursa</h3><p>Keneyi çıplak elle koparmaya, ezmeye ya da üzerine kolonya, sigara gibi şeyler sürmeye çalışmayın. En yakın sağlık kuruluşuna başvurun; keneyle temastan sonraki günlerde ateş, halsizlik gibi şikâyetler olursa bunu hekime mutlaka söyleyin. Kedi ve köpekte görülen keneler için veterinere başvurun; insan için hazırlanmış kovucuları hayvana uygulamayın.</p><h3>Yatak ve halıda akar spreyi</h3><p><a href=\"/chrysamed-mite-ex-500-ml-akar-mite-spreyi\">Chrysamed Mite-Ex 500 Ml - Yatak ve Ev Tozu Akarlarına Karşı Doğal Kalkan</a> bitki kaynaklı Geraniol içeren su bazlı bir spreydir.</p><ul><li>Şişeyi çalkalayın, kumaşa 30–40 cm mesafeden, ıslatmadan nemlendirecek kadar püskürtün.</li><li>Odayı havalandırın, kumaşın kendiliğinden kurumasını bekleyin.</li><li>Kuruduktan sonra yüzeyi elektrikli süpürgeyle çekin; akar kalıntıları uzaklaşır.</li><li>Nevresim ve yastık kılıflarını düzenli yıkayın, odayı havalandırarak nemi düşük tutun.</li></ul><p>Bahçe ve barınak çevresinde alan uygulaması gerekiyorsa <a href=\"/chrysamed-konsantre-ec-hasere-ilaci-50-ml\">Chrysamed Konsantre EC Haşere İlacı 50 Ml</a> gibi konsantreler kullanılır. Hedef zararlıyı, seyreltme oranını ve uygulayıcı koşullarını etiketten kontrol edin; uygulamada eldiven takın.</p>",
+  "sss": [
+   {
+    "soru": "Kene kovucu sprey nasıl uygulanır?",
+    "cevap": "Giysinin dışında kalan açık cilde 15–20 cm mesafeden eşit miktarda püskürtülür. Yüze doğrudan sıkılmaz; önce avuca alınıp göz ve dudak çevresinden uzak sürülür. Kene riski olan alanda bacak ve bilekler atlanmaz."
+   },
+   {
+    "soru": "Ev tozu akarı spreyi nereye uygulanır?",
+    "cevap": "Yatak süngeri, yastık, yorgan, halı, kumaş koltuk, kalın perde, pelüş oyuncak ve araç koltuklarına uygulanır. Kumaş ıslatılmadan nemlendirilir, kuruduktan sonra süpürgeyle çekilir."
+   },
+   {
+    "soru": "Vücuda kene yapışırsa ne yapılmalı?",
+    "cevap": "Kene çıplak elle koparılmaz, ezilmez ve üzerine bir şey sürülmez. En yakın sağlık kuruluşuna başvurulur; sonraki günlerde ateş ya da halsizlik olursa keneyle temas hekime bildirilir."
+   },
+   {
+    "soru": "Kene ile akar aynı şey mi?",
+    "cevap": "Hayır. Kene gözle görülen, açık alanda insana ve hayvana tutunan bir canlıdır. Ev tozu akarı mikroskobiktir, yatak ve halı gibi kumaşlarda yaşar ve hassas kişilerde alerji belirtileriyle ilişkilendirilir."
+   }
+  ]
+ },
+ "hasere|Fare İlaçları": {
+  "metab": "Fare İlacı: Mum Blok, Pasta ve Tane Yem Farkı",
+  "meta": "Fare ve sıçan yemlerinde mum blok, pasta ve tane buğday formunun farkı; yem istasyonu kullanımı, geçiş yollarını bulma ve çocuk ile evcil hayvan güvenliği.",
+  "h1": "Fare İlaçları",
+  "giris": "Ev faresi, çatı faresi ve sıçana karşı mum blok, pasta ve tane buğday formunda, Difenacoum etken maddeli kemirgen yemleri.",
+  "baslik": "Fare yemi nasıl seçilir ve güvenle yerleştirilir?",
+  "html": "<p><strong>Fare ilacı</strong> (rodentisit), kemirgenlerin yiyeceği şekilde hazırlanmış bir yemdir. Bu gruptaki ürünlerin etken maddesi Difenacoum, kanın pıhtılaşmasını engelleyen antikoagülan bir maddedir ve etkisi gecikmeli görülür. Yemi yiyen fare hemen ölmediği için koloninin diğer bireyleri yemden çekinmez.</p><h3>Ortama göre yem formu</h3><table><tr><th>Form</th><th>Öne çıkan özellik</th><th>Uygun ortam</th></tr><tr><td><a href=\"/chrysamed-ratex-mum-blok-fare-ilaci-100-gr\">Mum blok</a></td><td>Neme ve suya dayanıklı, formunu korur</td><td>Bodrum, çatı arası, lağım, bahçe</td></tr><tr><td><a href=\"/chrysamed-ratex-pasta-fare-ilaci-100-gr\">Pasta</a></td><td>Yumuşak, kemirgen için çekici</td><td>Kuru ve kapalı alan, istasyon içi</td></tr><tr><td><a href=\"/ramorin-tane-bugday-fare-ilaci-200-gr\">Tane buğday</a></td><td>Acılaştırıcı madde içerir</td><td>Ev ve ticari alanlar, depo, kiler</td></tr></table><h3>Geçiş yollarını bulmak</h3><p>Fareler duvar diplerini izleyerek hareket eder. Dışkı, kemirilmiş ambalaj ve kablo, duvar dibinde yağlı sürtünme izleri ve delikler etkin geçiş noktalarını gösterir. Yem bu yolların üzerine, kuytu köşelere konur; açık alanın ortasına konan yem daha az tüketilir.</p><h3>Yem istasyonu ve güvenlik</h3><ul><li><strong>Kapalı, tercihen kilitli yem istasyonu kullanın:</strong> Çocukların, evcil hayvanların ve hedef dışı canlıların yeme ulaşmasını önler, yemi nemden korur.</li><li><strong>Eldivenle yerleştirin:</strong> İnsan kokusu yeme geçerse fareler yemi reddedebilir; eldiven sizi de korur.</li><li><strong>Etiketteki koruyucu ekipmanı kullanın:</strong> Ürün etiketlerinde maske, koruyucu giysi, eldiven ve gözlük belirtilir.</li><li><strong>Gıdadan uzak tutun:</strong> Yemi gıda, hayvan yemi ve mutfak eşyalarının yakınına koymayın.</li><li><strong>Düzenli kontrol edin:</strong> Tüketilen yemi etiketteki aralıkla yenileyin, ölü kemirgenleri eldivenle toplayıp kapalı torbada atın.</li></ul><h3>Kaza durumunda</h3><p>Bir çocuğun yemi ağzına aldığından şüpheleniliyorsa ürün ambalajıyla birlikte 114 Ulusal Zehir Danışma Merkezi aranır ya da sağlık kuruluşuna gidilir. Evcil hayvan yemi yediyse vakit kaybetmeden veterinere başvurulur; ambalaj yanında götürülür.</p><p>Fareyle mücadelede sabır gerekir: Etki gecikmeli olduğu için ilk günlerde yem tüketilse de fareler görülmeye devam edebilir. Tüketim durana kadar istasyonları kontrol etmek ve yemi yenilemek, yeni bir ürün denemekten daha sonuç alıcıdır.</p><p>Yem, sorunun bir kısmını çözer. Delikleri ve boru geçişlerini kapatmak, gıdayı kapalı kaplarda saklamak ve çöpü kapalı tutmak yeni farelerin gelmesini azaltır.</p>",
+  "sss": [
+   {
+    "soru": "Mum blok mu pasta fare ilacı mı seçmeliyim?",
+    "cevap": "Bodrum, çatı arası ve bahçe gibi rutubetli yerlerde neme dayanıklı mum blok formunu korur. Kuru ve kapalı alanlarda yumuşak dokulu pasta kemirgenler için daha çekicidir; her ikisi de istasyon içinde kullanılır."
+   },
+   {
+    "soru": "Fare ilacı ne kadar sürede etki eder?",
+    "cevap": "Difenacoum gecikmeli etki eden bir antikoagülandır. Pasta ürünün bilgisine göre ölüm, öldürücü miktar alındıktan 5–10 gün sonra gerçekleşir; bu gecikme koloninin yemden çekinmesini önler."
+   },
+   {
+    "soru": "Evcil hayvan olan evde fare zehiri nasıl kullanılır?",
+    "cevap": "Yem yalnızca hayvanın ulaşamayacağı kapalı, tercihen kilitli yem istasyonunda ve hayvanın girmediği noktalarda kullanılır. Hayvanın yem yediğinden şüphelenilirse ambalajla birlikte hemen veterinere başvurulur."
+   },
+   {
+    "soru": "Fare yemi nereye konur?",
+    "cevap": "Farelerin geçiş yolları olan duvar dipleri, delik ağızları ve dışkının görüldüğü kuytu köşelere konur. Yem gıda, hayvan yemi ve mutfak eşyalarından uzak tutulur."
+   }
+  ]
+ }
+}

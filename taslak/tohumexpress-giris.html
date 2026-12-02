@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<link rel="icon" href="/favicon.ico?v=2" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/tohumexpress-foto/favicon-32.png?v=2"><link rel="icon" type="image/png" sizes="192x192" href="/tohumexpress-foto/favicon-192.png?v=2"><link rel="apple-touch-icon" href="/tohumexpress-foto/favicon-180.png?v=2">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- HIZ_BAS --><link rel="preconnect" href="https://cdn.myikas.com" crossorigin>
+<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/tohumexpress-odeme*"}}]},"eagerness":"moderate"}],"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giriş yap ya da üye ol | Tohum Express</title>
+<meta name="description" content="Sebze, çiçek, çim, aromatik ve ata tohumları; her tohumun ne zaman ve nasıl ekileceği bilgisiyle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --g: #1d6b34; --g-d: #0f4220; --g-dd: #0a2e16; --g-l: #6fae3c; --g-s: #eef5e8;
+    --o: #f08a00; --o-d: #c86f00; --o-s: #fff3e2;
+    --cream: #f5f7f4; --sand: #eef1ec; --ink: #17201a; --muted: #5d685f; --line: #e3e7e1;
+    --r: 18px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font-family: Inter, system-ui, sans-serif; color: var(--ink); background: #fff; -webkit-font-smoothing: antialiased; line-height: 1.5; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; cursor: pointer; }
+  .wrap { max-width: 1320px; margin: 0 auto; padding: 0 24px; }
+  .serif { font-family: Fraunces, Georgia, serif; letter-spacing: -.01em; }
+
+  /* ---------- duyuru ---------- */
+  .announce { background: var(--g-dd); color: #e6f1e0; font-size: 13px; }
+  .announce .wrap { display: flex; justify-content: center; gap: 36px; padding-top: 9px; padding-bottom: 9px; }
+  .announce b { color: #ffc46b; font-weight: 600; }
+  .announce span + span { padding-left: 36px; border-left: 1px solid rgba(255,255,255,.18); }
+
+  /* ---------- üst alan ---------- */
+  header.top { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20; }
+  .bar { display: flex; align-items: center; gap: 28px; height: 84px; }
+  .logo { flex: none; display: block; width: 190px; height: 64px; overflow: hidden; }
+  .logo img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.18); }
+  .search { flex: 1; display: flex; align-items: center; gap: 10px; height: 50px; padding: 0 8px 0 18px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--cream); max-width: 620px; }
+  .search:focus-within { border-color: var(--g); background: #fff; }
+  .search svg { width: 20px; height: 20px; color: var(--muted); flex: none; }
+  .search input { flex: 1; min-width: 0; border: 0; background: none; font: inherit; font-size: 15px; outline: none; color: var(--ink); }
+  .search button { border: 0; background: var(--g); color: #fff; border-radius: 999px; height: 36px; padding: 0 18px; font-weight: 600; font-size: 14px; }
+  .acts { display: flex; align-items: center; gap: 6px; margin-left: auto; }
+  .acts a { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 12px; font-size: 14px; font-weight: 500; position: relative; }
+  .acts a:hover { background: var(--cream); }
+  .acts svg { width: 23px; height: 23px; }
+  .acts .cnt { position: absolute; top: 2px; left: 26px; background: var(--o); color: #fff; font-size: 11px; font-weight: 700; font-style: normal; min-width: 18px; height: 18px; border-radius: 9px; display: grid; place-items: center; }
+  .burger { display: none; border: 0; background: none; padding: 8px; margin-left: -8px; }
+  .burger svg { width: 26px; height: 26px; }
+  nav.cats { border-top: 1px solid var(--line); }
+  nav.cats ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 4px; }
+  nav.cats a { display: block; padding: 13px 14px; font-size: 14.5px; font-weight: 600; color: #2b352d; border-bottom: 2.5px solid transparent; }
+  nav.cats a:hover { color: var(--g); border-bottom-color: var(--g); }
+  nav.cats li.hl { margin-left: auto; }
+  nav.cats li.hl a { color: var(--o-d); }
+  nav.cats li.hl a::before { content: "● "; font-size: 10px; vertical-align: 2px; }
+  .msearch { display: none; }
+  .msearch .search { max-width: none; height: 46px; }
+
+  /* ---------- açılış ---------- */
+  .hero { background: #fff; padding: 36px 0 40px; }
+  .hero .wrap { display: grid; grid-template-columns: .95fr 1.05fr; gap: 44px; align-items: center; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: var(--g); background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px 6px 8px; }
+  .eyebrow i { width: 22px; height: 22px; border-radius: 50%; background: var(--g-s); display: grid; place-items: center; font-style: normal; }
+  .hero h1 { font-size: 54px; line-height: 1.06; margin: 20px 0 18px; font-weight: 700; color: var(--g-dd); }
+  .hero h1 em { font-style: normal; color: var(--o-d); }
+  .hero p.lead { font-size: 18px; color: var(--muted); margin: 0 0 28px; max-width: 520px; }
+  .btns { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; height: 52px; padding: 0 26px; border-radius: 999px; font-weight: 600; font-size: 15.5px; border: 0; }
+  .btn.pri { background: var(--g); color: #fff; }
+  .btn.pri:hover { background: var(--g-d); }
+  .btn.sec { background: #fff; color: var(--g-dd); border: 1.5px solid var(--line); }
+  .btn.sec:hover { border-color: var(--g); }
+  .hero .search-big { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13.5px; color: var(--muted); align-items: center; }
+  .hero .search-big a { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 6px 13px; color: var(--ink); font-weight: 500; }
+  .hero .search-big a:hover { border-color: var(--g); color: var(--g); }
+  .trip { display: grid; grid-template-columns: 1.25fr 1fr; grid-template-rows: 1fr 1fr; gap: 12px; height: 470px; position: relative; }
+  .trip figure { margin: 0; position: relative; border-radius: 22px; overflow: hidden; }
+  .trip figure:first-child { grid-row: span 2; }
+  .trip img { width: 100%; height: 100%; object-fit: cover; }
+  .trip figcaption { position: absolute; left: 14px; bottom: 14px; background: rgba(255,255,255,.94); border-radius: 12px; padding: 8px 12px; font-size: 13px; line-height: 1.3; }
+  .trip figcaption b { display: block; font-size: 14.5px; color: var(--g-dd); }
+  .trip figcaption i { font-style: normal; display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: var(--o); color: #fff; font-size: 11.5px; font-weight: 700; margin-right: 6px; vertical-align: 1px; }
+  .chip { position: absolute; right: 14px; top: 14px; background: #fff; border-radius: 16px; box-shadow: 0 12px 30px rgba(15,66,32,.16); padding: 10px 14px; display: flex; gap: 12px; align-items: center; font-size: 13px; z-index: 2; }
+  .chip b { display: block; font-size: 14px; }
+  .chip small { color: var(--muted); }
+  .chip .dot { width: 40px; height: 40px; border-radius: 12px; background: var(--o-s); color: var(--o-d); display: grid; place-items: center; font-weight: 700; font-size: 14px; }
+
+  /* ---------- güven ---------- */
+  .trust { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1px solid var(--line); }
+  .trust > div { display: flex; gap: 14px; align-items: center; padding: 22px 24px; }
+  .trust > div + div { border-left: 1px solid var(--line); }
+  .trust svg { width: 30px; height: 30px; color: var(--g); flex: none; }
+  .trust b { display: block; font-size: 14.5px; }
+  .trust small { color: var(--muted); font-size: 13px; }
+
+  /* ---------- bölüm başlıkları ---------- */
+  section.blk { padding-top: 72px; }
+  .head { display: flex; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: 26px; }
+  .head h2 { font-size: 36px; margin: 0; line-height: 1.1; color: var(--g-dd); }
+  .head p { margin: 8px 0 0; color: var(--muted); font-size: 16px; max-width: 640px; }
+  .more { font-weight: 600; color: var(--g); white-space: nowrap; font-size: 15px; }
+  .more::after { content: " →"; }
+
+  /* ---------- kategoriler ---------- */
+  .catgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .catgrid .cat:first-child { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; }
+  .cat { position: relative; display: block; border-radius: 20px; overflow: hidden; aspect-ratio: 4 / 3; background: var(--g-dd); }
+  .cat img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .35s; }
+  .cat:hover img { transform: scale(1.05); }
+  .cat::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(6,30,14,.82) 0%, rgba(6,30,14,.15) 55%, transparent 75%); }
+  .cat .tx { position: absolute; left: 18px; right: 18px; bottom: 16px; z-index: 1; color: #fff; display: flex; justify-content: space-between; align-items: end; gap: 10px; }
+  .cat b { display: block; font-size: 19px; line-height: 1.2; }
+  .cat small { display: block; font-size: 13px; color: #d4e6cf; margin-top: 2px; }
+  .cat .go { flex: none; width: 34px; height: 34px; border-radius: 50%; background: #fff; color: var(--g-dd); display: grid; place-items: center; font-weight: 700; transition: background .2s; }
+  .cat:hover .go { background: var(--o); color: #fff; }
+
+  /* ---------- öne çıkanlar üçlüsü ---------- */
+  .trio { display: grid; grid-template-columns: 1.35fr 1fr; grid-template-rows: auto auto; gap: 16px; }
+  .feat { grid-row: span 2; background: var(--cream); border-radius: 24px; display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; border: 1px solid var(--line); }
+  .feat .tx { padding: 30px; display: flex; flex-direction: column; }
+  .feat .lbl { align-self: start; font-size: 12px; font-weight: 700; background: var(--g); color: #fff; border-radius: 999px; padding: 4px 12px; }
+  .feat h3 { font-size: 28px; line-height: 1.15; margin: 14px 0 10px; color: var(--g-dd); }
+  .feat p { color: var(--muted); margin: 0 0 18px; font-size: 15px; }
+  .feat .inc { list-style: none; padding: 0; margin: 0 0 20px; font-size: 14px; }
+  .feat .inc li { padding: 6px 0 6px 24px; position: relative; }
+  .feat .inc li::before { content: "✓"; position: absolute; left: 2px; color: var(--g); font-weight: 700; }
+  .feat .fp { margin-top: auto; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .feat .fp b { font-size: 26px; color: var(--g-dd); }
+  .feat .fp s { color: #999; }
+  .feat .im { background: #fff; display: grid; place-items: center; padding: 20px; }
+  .feat .im img { max-height: 360px; object-fit: contain; }
+  .ask { background: #1b7a3c; color: #e8f5e3; border-radius: 24px; padding: 24px 26px; display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; align-items: end; position: relative; overflow: hidden; }
+  .ask .bub { grid-column: 1 / -1; display: grid; gap: 8px; margin-bottom: 8px; }
+  .ask .bub span { max-width: 78%; background: #fff; color: var(--ink); border-radius: 14px 14px 14px 4px; padding: 9px 13px; font-size: 13.5px; box-shadow: 0 4px 10px rgba(0,0,0,.08); }
+  .ask .bub span.me { justify-self: end; background: #dcf8c6; border-radius: 14px 14px 4px 14px; }
+  .ask small { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 11.5px; color: #bfe5b0; }
+  .ask h3 { margin: 2px 0 2px; color: #fff; font-size: 21px; }
+  .ask .wa { width: 54px; height: 54px; border-radius: 50%; background: #25d366; display: grid; place-items: center; color: #fff; grid-row: span 2; }
+  .ask .wa svg { width: 30px; height: 30px; }
+  .sets { background: var(--g-dd); color: #d9e8d4; border-radius: 24px; padding: 22px 24px; display: grid; grid-template-columns: 1fr 120px; gap: 16px; align-items: center; }
+  .sets small { font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 11.5px; color: #ffc46b; }
+  .sets h3 { margin: 4px 0 6px; color: #fff; font-size: 21px; }
+  .sets p { margin: 0 0 12px; font-size: 14px; }
+  .sets .row { display: flex; gap: 8px; flex-wrap: wrap; }
+  .sets .row a { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 600; color: #fff; }
+  .sets .row a:hover { background: var(--o); border-color: var(--o); }
+  .sets img { width: 120px; height: 140px; object-fit: contain; background: #fff; border-radius: 14px; padding: 6px; }
+
+  /* ---------- ürün kartı ---------- */
+  .rail { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; display: flex; flex-direction: column; transition: box-shadow .15s, border-color .15s; }
+  .card:hover { box-shadow: 0 14px 30px rgba(23,32,26,.08); border-color: #cfd6cd; }
+  .card .im { position: relative; background: #fff; aspect-ratio: 1 / 1; overflow: hidden; padding: 0; border-bottom: 1px solid var(--line); }
+  .card .im img { position: absolute; inset: 7%; width: 86%; height: 86%; object-fit: contain; max-width: none; }
+  .card .im .badge { z-index: 2; }
+  .card .fav, .fav2 { position: absolute; top: 10px; right: 10px; z-index: 3; width: 36px; height: 36px; border-radius: 50%; background: #fff; border: 1px solid var(--line); display: grid; place-items: center; color: #9aa59c; cursor: pointer; transition: color .15s, transform .15s; }
+  .card .fav:hover, .fav2:hover { color: #c0392b; transform: scale(1.06); }
+  .card .fav svg, .fav2 svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 2; }
+  .card .fav.on, .fav2.on { color: #c0392b; } .card .fav.on svg, .fav2.on svg { fill: currentColor; }
+  .badge { position: absolute; top: 12px; left: 12px; font-size: 12px; font-weight: 700; padding: 4px 9px; border-radius: 8px; background: var(--o); color: #fff; }
+  .badge.atab { background: var(--g); }
+  .badge.out { background: #6b6b6b; }
+  .card .bd { padding: 14px 16px 16px; display: flex; flex-direction: column; flex: 1; }
+  .card .br { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--g-l); min-height: 18px; }
+  .card h3 { font-size: 14.5px; font-weight: 600; line-height: 1.35; margin: 4px 0 10px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 39px; }
+  .card .pr { margin-top: auto; display: flex; align-items: baseline; gap: 4px; margin-bottom: 12px; }
+  .card .pr b { font-size: 18px; color: var(--g-dd); }
+  .card .pr s { color: #9a9a9a; font-size: 13px; margin-left: 6px; }
+  .card .add { width: 100%; height: 42px; border-radius: 12px; border: 0; background: var(--g); color: #fff; font-weight: 600; font-size: 14px; display: flex; align-items: center; justify-content: center; gap: 6px; }
+  .card .add:hover { background: var(--g-d); }
+  .card .add svg { width: 18px; height: 18px; }
+  .card.is-out .im img { opacity: .55; }
+  .card.is-out .add { background: #f1f1f1; color: #777; }
+  .eyb { display: block; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--o-d); margin-bottom: 6px; }
+
+  /* ---------- neden biz ---------- */
+  .why { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .why div { border: 1px solid var(--line); border-top: 3px solid var(--g); border-radius: 16px; padding: 20px; }
+  .why b { display: block; font-size: 16px; margin-bottom: 6px; color: var(--g-dd); }
+  .why p { margin: 0; color: var(--muted); font-size: 14px; }
+
+  /* ---------- rehber metni ---------- */
+  .seo { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: start; }
+  .seo h2 { font-size: 30px; margin: 0 0 14px; color: var(--g-dd); line-height: 1.15; }
+  .seo p { color: var(--muted); font-size: 15px; margin: 0 0 12px; }
+  .seo .lnk { font-weight: 600; color: var(--g); }
+  .seo .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .seo .cols div { background: var(--cream); border-radius: 16px; padding: 18px 20px; }
+  .seo .cols b { display: block; margin-bottom: 8px; font-size: 14.5px; }
+  .seo .cols ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 14px; color: var(--muted); }
+  .seo .cols a:hover { color: var(--g); }
+
+  /* ---------- bu ay ne ekilir ---------- */
+  .planner { background: var(--g-dd); color: #eaf3e4; border-radius: 30px; padding: 44px 44px 40px; position: relative; overflow: hidden; }
+  .planner::after { content: ""; position: absolute; right: -120px; top: -120px; width: 360px; height: 360px; border-radius: 50%; background: radial-gradient(circle, rgba(111,174,60,.28), transparent 70%); }
+  .planner .head h2 { color: #fff; }
+  .planner .head p { color: #b9cdb9; }
+  .months { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 26px; position: relative; z-index: 1; }
+  .months button { border: 1px solid rgba(255,255,255,.18); background: transparent; color: #d7e6d2; border-radius: 999px; padding: 8px 15px; font-size: 14px; font-weight: 500; }
+  .months button:hover { border-color: rgba(255,255,255,.5); }
+  .months button.on { background: var(--o); border-color: var(--o); color: #fff; font-weight: 700; }
+  .months button.now::after { content: " •"; color: #ffc46b; }
+  .months button.on.now::after { color: #fff; }
+  .plist { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; position: relative; z-index: 1; }
+  .pc { background: #fff; color: var(--ink); border-radius: 18px; padding: 18px 18px 16px; display: flex; flex-direction: column; }
+  .pc .t { display: flex; justify-content: space-between; align-items: start; gap: 10px; }
+  .pc h3 { margin: 0; font-size: 22px; color: var(--g-dd); }
+  .pc .tag { font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+  .pc .tag.t { background: var(--g-s); color: var(--g); }
+  .pc .tag.d { background: var(--o-s); color: var(--o-d); }
+  .pc .note { color: var(--muted); font-size: 13.5px; margin: 6px 0 12px; min-height: 20px; }
+  .pc dl { display: grid; grid-template-columns: auto 1fr; gap: 5px 12px; margin: 0 0 14px; font-size: 13.5px; }
+  .pc dt { color: var(--muted); }
+  .pc dd { margin: 0; font-weight: 600; }
+  .pc .prods { margin-top: auto; display: flex; gap: 8px; border-top: 1px dashed var(--line); padding-top: 12px; align-items: center; }
+  .pc .prods a { width: 46px; height: 58px; border-radius: 10px; background: var(--cream); display: grid; place-items: center; padding: 4px; }
+  .pc .prods a img { max-height: 100%; }
+  .pc .prods span { font-size: 13px; color: var(--g); font-weight: 600; margin-left: auto; }
+  .pc .prods em { font-size: 13px; color: var(--muted); font-style: normal; }
+  .pempty { grid-column: 1 / -1; color: #c8dac4; padding: 20px 0; }
+  .src { position: relative; z-index: 1; margin: 22px 0 0; font-size: 12.5px; color: #93ad93; }
+
+  /* ---------- ata tohumu bandı ---------- */
+  .ata { display: grid; grid-template-columns: 380px 1fr; gap: 28px; align-items: stretch; }
+  .ata .intro { background: linear-gradient(160deg, #fdf0e3, #f8e3c9); border-radius: 26px; padding: 34px 30px; display: flex; flex-direction: column; }
+  .ata .intro small { font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: 12px; color: var(--o-d); }
+  .ata .intro h2 { font-size: 34px; line-height: 1.1; margin: 12px 0 14px; color: var(--g-dd); }
+  .ata .intro p { color: #6a5a45; margin: 0 0 14px; font-size: 15px; }
+  .ata .intro ul { margin: 0 0 22px; padding: 0; list-style: none; font-size: 14.5px; }
+  .ata .intro li { padding: 7px 0 7px 28px; position: relative; border-top: 1px solid rgba(200,111,0,.15); }
+  .ata .intro li::before { content: "✓"; position: absolute; left: 4px; color: var(--g); font-weight: 700; }
+  .ata .intro .btn { margin-top: auto; align-self: start; }
+  .ata .rail { grid-template-columns: repeat(4, 1fr); }
+
+  /* ---------- tohumdan hasada ---------- */
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; counter-reset: s; }
+  .step { border: 1px solid var(--line); border-radius: 22px; padding: 22px; display: grid; grid-template-columns: 110px 1fr; gap: 18px; align-items: center; background: #fff; }
+  .step .im { background: var(--cream); border-radius: 16px; height: 130px; display: grid; place-items: center; padding: 10px; }
+  .step .im img { max-height: 100%; }
+  .step small { counter-increment: s; font-weight: 700; color: var(--o-d); font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; }
+  .step small::before { content: counter(s) ". adım"; }
+  .step h3 { margin: 4px 0 6px; font-size: 17px; }
+  .step p { margin: 0 0 10px; color: var(--muted); font-size: 14px; }
+  .step .pr { font-size: 13.5px; color: var(--muted); }
+  .step .pr b { color: var(--g-dd); font-size: 17px; }
+  .gift { margin-top: 18px; display: flex; align-items: center; gap: 16px; background: var(--g-s); border-radius: 18px; padding: 16px 22px; font-size: 15px; }
+  .gift svg { width: 30px; height: 30px; color: var(--g); flex: none; }
+
+  /* ---------- yıllık takvim ---------- */
+  .cal { border: 1px solid var(--line); border-radius: 22px; overflow: hidden; }
+  .cal .scroll { overflow-x: auto; }
+  .cal table { border-collapse: collapse; width: 100%; min-width: 860px; font-size: 13.5px; }
+  .cal th, .cal td { padding: 0; height: 40px; border-bottom: 1px solid #eceff0; }
+  .cal thead th { background: var(--cream); font-weight: 600; color: var(--muted); font-size: 12.5px; text-transform: uppercase; letter-spacing: .04em; }
+  .cal thead th.cur { color: var(--o-d); }
+  .cal td.n { padding: 0 18px; font-weight: 600; white-space: nowrap; width: 170px; position: sticky; left: 0; background: #fff; z-index: 1; }
+  .cal td.n small { display: block; font-weight: 400; color: var(--muted); font-size: 11.5px; line-height: 1.2; }
+  .cal td.m { position: relative; border-left: 1px solid #f1f3f0; }
+  .cal td.m.cur { background: #fff8ee; }
+  .cal td.m i { position: absolute; left: 3px; right: 3px; height: 10px; border-radius: 5px; }
+  .cal td.m i.t { background: var(--g-l); top: 9px; }
+  .cal td.m i.d { background: var(--o); bottom: 9px; }
+  .cal td.m i:only-child { top: 15px; bottom: auto; }
+  .legend { display: flex; gap: 22px; padding: 14px 18px; font-size: 13px; color: var(--muted); background: var(--cream); flex-wrap: wrap; }
+  .legend i { display: inline-block; width: 22px; height: 10px; border-radius: 5px; margin-right: 6px; }
+
+  /* ---------- rehber ---------- */
+  .guides { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .guide { background: var(--cream); border-radius: 22px; padding: 26px; }
+  .guide .ic { width: 48px; height: 48px; border-radius: 14px; background: #fff; display: grid; place-items: center; color: var(--g); margin-bottom: 16px; }
+  .guide .ic svg { width: 26px; height: 26px; }
+  .guide h3 { margin: 0 0 8px; font-size: 19px; color: var(--g-dd); }
+  .guide p { margin: 0; color: var(--muted); font-size: 14.5px; }
+
+  /* ---------- sss ---------- */
+  .faq { display: grid; grid-template-columns: 1fr 1.4fr; gap: 48px; }
+  .faq h2 { font-size: 36px; margin: 0 0 12px; color: var(--g-dd); line-height: 1.1; }
+  .faq .side p { color: var(--muted); }
+  .faq .contact { margin-top: 22px; display: grid; gap: 10px; }
+  .faq .contact a { display: flex; gap: 12px; align-items: center; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; font-weight: 600; }
+  .faq .contact svg { width: 22px; height: 22px; color: var(--g); }
+  details { border-bottom: 1px solid var(--line); }
+  details summary { list-style: none; cursor: pointer; padding: 20px 40px 20px 0; font-weight: 600; font-size: 16.5px; position: relative; }
+  details summary::-webkit-details-marker { display: none; }
+  details summary::after { content: "+"; position: absolute; right: 6px; top: 16px; font-size: 24px; font-weight: 400; color: var(--g); }
+  details[open] summary::after { content: "–"; }
+  details p { margin: -6px 0 20px; color: var(--muted); font-size: 15px; }
+
+  /* ---------- alt alan ---------- */
+  footer { margin-top: 88px; background: var(--g-dd); color: #c7d8c4; }
+  .fnews { border-bottom: 1px solid rgba(255,255,255,.1); }
+  .fnews .wrap { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-top: 34px; padding-bottom: 34px; }
+  .fnews h3 { margin: 0; color: #fff; font-size: 24px; }
+  .fnews p { margin: 4px 0 0; font-size: 14.5px; }
+  .fnews form { display: flex; gap: 8px; flex: 0 1 460px; }
+  .fnews input { flex: 1; min-width: 0; height: 50px; border-radius: 999px; border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.06); color: #fff; padding: 0 20px; font: inherit; }
+  .fnews input::placeholder { color: #93ad93; }
+  .fnews button { height: 50px; border: 0; border-radius: 999px; background: var(--o); color: #fff; font-weight: 700; padding: 0 24px; }
+  .fgrid { display: grid; grid-template-columns: 1.4fr repeat(3, 1fr) 1.3fr; gap: 32px; padding: 48px 0 40px; }
+  .fgrid .flogo { background: #fff; border-radius: 16px; width: 200px; height: 74px; overflow: hidden; margin-bottom: 16px; }
+  .fgrid .flogo img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.18); }
+  .fgrid p { font-size: 14px; margin: 0; }
+  .fgrid h4 { color: #fff; margin: 0 0 14px; font-size: 15px; }
+  .fgrid ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; font-size: 14px; }
+  .fgrid a:hover { color: #fff; }
+  .fgrid .ct li { display: flex; gap: 10px; }
+  .fgrid .ct svg { width: 18px; height: 18px; flex: none; margin-top: 2px; color: var(--g-l); }
+  .fbot { border-top: 1px solid rgba(255,255,255,.1); }
+  .fbot .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 20px; padding-bottom: 20px; font-size: 13px; flex-wrap: wrap; }
+  .soc { display: flex; gap: 10px; }
+  .soc a { width: 36px; height: 36px; border-radius: 10px; background: rgba(255,255,255,.08); display: grid; place-items: center; }
+  .soc svg { width: 18px; height: 18px; }
+  .pay { display: flex; gap: 8px; }
+  .pay span { background: #fff; color: #333; font-weight: 800; font-size: 11px; border-radius: 6px; padding: 5px 9px; letter-spacing: .03em; }
+
+  .tabbar { display: none; }
+
+  /* ---------- duyarlı ---------- */
+  @media (max-width: 1180px) {
+    .trio { grid-template-columns: 1fr; }
+    .feat { grid-row: auto; }
+    .why { grid-template-columns: 1fr 1fr; }
+    .seo { grid-template-columns: 1fr; }
+    .rail { grid-template-columns: repeat(4, 1fr); }
+    .ata { grid-template-columns: 1fr; }
+    .steps { grid-template-columns: 1fr; }
+    .fgrid { grid-template-columns: 1fr 1fr 1fr; }
+    nav.cats ul { overflow-x: auto; scrollbar-width: none; }
+    nav.cats a { white-space: nowrap; }
+  }
+  @media (max-width: 860px) {
+    .wrap { padding: 0 16px; }
+    .announce .wrap { gap: 0; }
+    .announce span + span { display: none; }
+    .bar { height: 64px; gap: 10px; }
+    .burger { display: block; }
+    .logo { width: 132px; height: 46px; }
+    .acts a span { display: none; }
+    .acts a { padding: 8px; }
+    .acts .cnt { left: 22px; }
+    .acts a.acc { display: none; }
+    .bar .search { display: none; }
+    .msearch { display: block; padding: 0 16px 12px; }
+    nav.cats { display: none; }
+    .hero { padding: 20px 0 32px; }
+    .hero .wrap { grid-template-columns: 1fr; gap: 22px; }
+    .trip { order: -1; height: 300px; gap: 8px; }
+    .trip figure { border-radius: 16px; }
+    .trip figcaption { left: 8px; bottom: 8px; padding: 6px 9px; font-size: 0; }
+    .trip figcaption b { font-size: 13px; }
+    .chip { display: none; }
+    .hero h1 { font-size: 34px; margin-top: 14px; }
+    .hero p.lead { font-size: 16px; }
+    .btn { height: 48px; padding: 0 20px; font-size: 15px; }
+    .trust { grid-template-columns: 1fr 1fr; }
+    .trust > div { padding: 14px 12px; gap: 10px; align-items: start; }
+    .trust > div:nth-child(3) { border-left: 0; }
+    .trust > div:nth-child(n+3) { border-top: 1px solid var(--line); }
+    .trust svg { width: 24px; height: 24px; }
+    .trust b { font-size: 13.5px; } .trust small { font-size: 12px; }
+    section.blk { padding-top: 52px; }
+    .head { flex-direction: column; align-items: start; gap: 8px; margin-bottom: 20px; }
+    .head h2, .faq h2 { font-size: 27px; }
+    .head p { font-size: 15px; }
+    .catgrid { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .catgrid .cat:first-child { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 2 / 1; }
+    .cat { border-radius: 16px; aspect-ratio: 1 / 1; }
+    .cat .tx { left: 12px; right: 12px; bottom: 12px; }
+    .cat b { font-size: 15px; } .cat small { font-size: 12px; } .cat .go { display: none; }
+    .rail, .ata .rail { display: flex; overflow-x: auto; gap: 12px; margin: 0 -16px; padding: 0 16px 8px; scroll-snap-type: x mandatory; scrollbar-width: none; }
+    .rail .card { flex: 0 0 64%; scroll-snap-align: start; }
+    .planner { border-radius: 22px; padding: 26px 18px; }
+    .months { flex-wrap: nowrap; overflow-x: auto; margin: 0 -18px 20px; padding: 0 18px; scrollbar-width: none; }
+    .months button { flex: none; }
+    .plist { grid-template-columns: 1fr; }
+    .ata .intro { padding: 26px 22px; }
+    .ata .intro h2 { font-size: 27px; }
+    .step { grid-template-columns: 90px 1fr; padding: 16px; gap: 14px; }
+    .step .im { height: 110px; }
+    .guides { grid-template-columns: 1fr; }
+    .feat { grid-template-columns: 1fr; }
+    .feat .im { order: -1; } .feat .im img { max-height: 220px; }
+    .feat .tx { padding: 22px; } .feat h3 { font-size: 23px; }
+    .sets { grid-template-columns: 1fr 86px; } .sets img { width: 86px; height: 104px; }
+    .why { grid-template-columns: 1fr; }
+    .seo .cols { grid-template-columns: 1fr; }
+    .seo h2 { font-size: 25px; }
+    .faq { grid-template-columns: 1fr; gap: 16px; }
+    .cal td.n { width: 130px; padding: 0 12px; }
+    .fnews .wrap { flex-direction: column; align-items: stretch; }
+    .fnews form { flex-basis: auto; }
+    .fgrid { grid-template-columns: 1fr 1fr; gap: 28px 20px; }
+    .fgrid > div:first-child, .fgrid > div:last-child { grid-column: 1 / -1; }
+    footer { margin-top: 64px; padding-bottom: 64px; }
+    .tabbar { display: grid; grid-template-columns: repeat(4, 1fr); position: fixed; left: 0; right: 0; bottom: 0; background: #fff; border-top: 1px solid var(--line); z-index: 30; padding-bottom: env(safe-area-inset-bottom); }
+    .tabbar a { display: grid; justify-items: center; gap: 2px; padding: 8px 0 7px; font-size: 11px; font-weight: 600; color: var(--muted); }
+    .tabbar a.on { color: var(--g); }
+    .tabbar svg { width: 22px; height: 22px; }
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  /* UST_MENU */
+  header.top .bar { height: 76px; gap: 22px; } header.top .bar .logo { flex: none; width: 210px; height: 70px; }
+  header.top .bar > form.search, header.top .msearch, header.top nav.cats { display: none !important; }
+  .ust-nav { flex: 1; min-width: 0; } .ust-nav > ul { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; align-items: center; justify-content: center; }
+  .ust-nav .mdl { display: inline-flex; align-items: center; gap: 3px; height: 76px; padding: 0 9px; font-weight: 700; font-size: 14.5px; color: var(--ink); white-space: nowrap; border-bottom: 2px solid transparent; }
+  .ust-nav .mdl svg { width: 14px; height: 14px; color: var(--muted); transition: transform .15s; }
+  .ust-nav .md:hover > .mdl, .ust-nav .md:focus-within > .mdl { color: var(--g); border-bottom-color: var(--g); } .ust-nav .md:hover > .mdl svg { transform: rotate(180deg); color: var(--g); }
+  .ust-nav .hl .mdl { color: var(--o-d, #b45f00); }
+  .ust-nav .mega { position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-top: 1px solid var(--line); box-shadow: 0 24px 40px rgba(16, 40, 22, .12); opacity: 0; visibility: hidden; transform: translateY(6px); transition: opacity .15s, transform .15s, visibility .15s; z-index: 30; }
+  .ust-nav .md:hover .mega, .ust-nav .md:focus-within .mega { opacity: 1; visibility: visible; transform: none; transition-delay: .08s; }
+  .ust-nav .mg { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 40px; padding: 26px 24px 30px; }
+  .ust-nav .mh { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 12px; } .ust-nav .mh b { font-size: 20px; color: var(--g-dd); font-family: Fraunces, Georgia, serif; } .ust-nav .mh a { color: var(--g); font-weight: 700; font-size: 14px; }
+  .ust-nav .ms ul { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 30px; } .ust-nav .ms li a { display: block; padding: 7px 0 7px 12px; border-left: 2px solid var(--line); color: #3d4a41; font-size: 14.5px; } .ust-nav .ms li a:hover { color: var(--g); border-left-color: var(--g); }
+  .ust-nav .ms li.gb { break-before: column; } .ust-nav .ms li.gb:first-child { break-before: auto; } .ust-nav .ms li.gb a { border-left: 0; padding: 4px 0 6px; font-weight: 800; color: var(--g-dd); font-size: 15px; }
+  /* Sol alt: WhatsApp ve hemen ara */
+  .hizli { position: fixed; left: 18px; bottom: 22px; z-index: 40; display: grid; gap: 10px; } .hizli a { width: 52px; height: 52px; min-height: 0; padding: 0; margin: 0; line-height: 0; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; box-shadow: 0 8px 22px rgba(0,0,0,.22); transition: transform .15s; } .hizli a:hover { transform: scale(1.07); } .hizli a.wa { background: #25d366; } .hizli a.tl { background: var(--g); } .hizli svg { width: 26px; height: 26px; display: block; margin: 0; flex: none; }
+  @media (max-width: 1023px) { .hizli { left: 12px; bottom: 84px; gap: 8px; } .hizli a { width: 46px; height: 46px; } .hizli svg { width: 23px; height: 23px; } }
+  .ust-nav .mcs { background: #f6f8f5; border-radius: 16px; padding: 16px; display: grid; gap: 10px; align-content: start; } .ust-nav .mt { font-size: 12px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+  .ust-nav .mc { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; align-items: center; color: var(--ink); font-size: 13.5px; font-weight: 600; line-height: 1.3; } .ust-nav .mc img { width: 56px; height: 56px; object-fit: contain; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+  .ust-nav .mc span { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; } .ust-nav .mc b { display: block; color: var(--g); margin-top: 2px; }
+  .ust-nav .mtum { display: flex; justify-content: center; align-items: center; min-height: 44px; border-radius: 12px; background: var(--g); color: #fff; font-weight: 700; font-size: 14px; margin-top: 4px; }
+  header.top .acts { gap: 6px; } header.top .acts a span { display: none; } header.top .acts a, header.top .ara-ac { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; position: relative; color: var(--ink); background: none; border: 0; cursor: pointer; }
+  header.top .acts a:hover, header.top .ara-ac:hover { background: var(--g-s); } header.top .acts svg, header.top .ara-ac svg { width: 24px; height: 24px; } header.top .acts .cnt { position: absolute; top: 2px; right: 0; }
+  @media (max-width: 1180px) { .ust-nav .mdl { padding: 0 6px; font-size: 13.5px; } header.top .bar { gap: 12px; } }
+  @media (max-width: 1023px) { .ust-nav { display: none; } header.top .bar { height: 62px; } header.top .bar .logo { margin-right: auto; width: 140px; height: 48px; } }
+/* MOBIL_BAS */
+.mmenu { position: fixed; inset: 0; z-index: 60; pointer-events: none; }
+.mmenu .ort { position: absolute; inset: 0; background: rgba(10, 20, 12, .45); opacity: 0; transition: opacity .2s; }
+.mmenu .pan { position: absolute; top: 0; bottom: 0; left: 0; width: min(84vw, 340px); background: #fff; transform: translateX(-100%); transition: transform .25s ease; display: flex; flex-direction: column; overflow-y: auto; padding: 10px 0 24px; box-shadow: 8px 0 30px rgba(0,0,0,.12); }
+.mmenu.on { pointer-events: auto; } .mmenu.on .ort { opacity: 1; } .mmenu.on .pan { transform: none; }
+.mmenu .bas { display: flex; align-items: center; justify-content: space-between; padding: 4px 12px 10px 18px; border-bottom: 1px solid var(--line); }
+.mmenu .bas img { height: 40px; width: auto; } .mmenu .kap { border: 0; background: none; font-size: 28px; line-height: 1; padding: 6px 10px; color: var(--ink); cursor: pointer; }
+.mmenu .bl { padding: 16px 20px 6px; font-size: 12px; font-weight: 700; letter-spacing: .06em; color: var(--muted); text-transform: uppercase; }
+.mmenu .kl > a, .mmenu .ac > summary { display: flex; align-items: center; gap: 12px; padding: 8px 18px; min-height: 56px; font-weight: 600; font-size: 16px; color: var(--ink); border-bottom: 1px solid #f0f2ef; cursor: pointer; list-style: none; }
+.mmenu .ac > summary::-webkit-details-marker { display: none; }
+.mmenu .kl > a::after, .mmenu .ac > summary::after { content: '›'; margin-left: auto; color: var(--muted); font-size: 22px; transition: transform .2s; }
+.mmenu .ac[open] > summary::after { transform: rotate(90deg); } .mmenu .ac[open] > summary { color: var(--g); }
+.mmenu .kl img { width: 40px; height: 40px; border-radius: 10px; object-fit: cover; flex: none; background: #f1f4ef; border: 1px solid #eef1ec; }
+.mmenu .alt { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 10px 18px 14px; background: #f7f9f6; border-bottom: 1px solid #f0f2ef; }
+.mmenu .alt a { display: flex; align-items: center; min-height: 44px; padding: 8px 12px; border-radius: 10px; background: #fff; border: 1px solid var(--line); font-size: 14px; font-weight: 600; color: var(--ink); line-height: 1.2; }
+.mmenu .vurgu { display: grid; gap: 8px; padding: 14px 18px 4px; } .mmenu .vurgu a { display: flex; align-items: center; min-height: 48px; padding: 0 14px; border-radius: 12px; font-weight: 700; font-size: 15px; }
+.mmenu .vurgu .hl { background: #fff3e2; color: #a35f00; } .mmenu .vurgu .hl2 { background: var(--g-s, #eef5e8); color: var(--g, #1d6b34); }
+.mmenu .hz { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 4px 18px 10px; } .mmenu .hz a { display: flex; align-items: center; justify-content: center; min-height: 46px; border: 1px solid var(--line); border-radius: 12px; font-weight: 600; font-size: 14.5px; color: var(--ink); }
+@view-transition { navigation: auto; }
+nav.cats ul { overflow-x: auto; scrollbar-width: none; } nav.cats a { white-space: nowrap; padding-left: 10px; padding-right: 10px; font-size: 14px; }
+@media (max-width: 1200px) { nav.cats a { padding-left: 7px; padding-right: 7px; font-size: 13.5px; } }
+@media (max-width: 860px) {
+  .announce { font-size: 12.5px; } .announce .wrap { padding-top: 6px; padding-bottom: 6px; }
+  .msearch { padding: 0 16px 10px; max-height: 60px; overflow: hidden; transition: max-height .2s, padding .2s, opacity .15s; }
+  .msearch .search { height: 40px; } .msearch .search input { font-size: 15px; }
+  body.kucuk .msearch { max-height: 0; padding-bottom: 0; opacity: 0; }
+}
+/* DOKUNMA: telefonda en az 44 px dokunma alanı, en az 12 px yazı */
+.soc a { width: 44px; height: 44px; }
+.grid3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (min-width: 1200px) { .grid3 { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; } }
+@media (max-width: 860px) {
+  .burger { min-width: 44px; min-height: 44px; } .acts a { min-width: 44px; min-height: 44px; justify-content: center; }
+  .tabbar a { font-size: 12px; min-height: 52px; }
+  .rm { padding: 12px 6px !important; margin: -12px -6px; }
+  .crumb a, .crumb2 a, .crumb3 a { display: inline-block; padding: 12px 2px; margin: -12px 0; }
+  .mmenu .kap { min-width: 44px; min-height: 44px; }
+  .st2 button { width: 44px !important; height: 44px !important; }
+  .gal { min-width: 0; max-width: 100%; } .thumbs { overflow-x: auto; max-width: 100%; scrollbar-width: none; }
+}
+/* MOBIL_SON */
+
+  .gi { min-height: calc(100vh - 220px); display: grid; grid-template-columns: 1fr 1fr; }
+  .gi .art { background: url(tohumexpress-foto/hero-fide.webp) center/cover; position: relative; }
+  .gi .art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(10,46,22,.85), rgba(10,46,22,.1) 60%); }
+  .gi .art div { position: absolute; left: 40px; right: 40px; bottom: 40px; z-index: 1; color: #e6f1e0; }
+  .gi .art h2 { font-family: Fraunces, Georgia, serif; color: #fff; font-size: 34px; margin: 0 0 10px; line-height: 1.15; }
+  .gi .art ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; } .gi .art li::before { content: "✓  "; color: #9fd67a; font-weight: 700; }
+  .gi .fm { display: grid; place-items: center; padding: 40px 20px; }
+  .gi .box { width: 100%; max-width: 420px; }
+  .gtabs { display: grid; grid-template-columns: 1fr 1fr; background: var(--cream); border-radius: 14px; padding: 4px; margin-bottom: 22px; }
+  .gtabs button { height: 44px; border: 0; border-radius: 10px; background: none; font-weight: 700; color: var(--muted); cursor: pointer; } .gtabs button.on { background: #fff; color: var(--g-dd); box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+  .gi h1 { font-family: Fraunces, Georgia, serif; font-size: 30px; color: var(--g-dd); margin: 0 0 6px; } .gi p.s { color: var(--muted); margin: 0 0 20px; }
+  .gi label { display: grid; gap: 6px; font-size: 13px; font-weight: 600; margin-bottom: 14px; }
+  .gi input { height: 50px; border: 1.5px solid var(--line); border-radius: 12px; padding: 0 14px; font: inherit; font-size: 15px; } .gi input:focus { outline: none; border-color: var(--g); box-shadow: 0 0 0 3px rgba(29,107,52,.12); }
+  .gi .go { width: 100%; height: 52px; border: 0; border-radius: 14px; background: var(--g); color: #fff; font-weight: 700; font-size: 16px; cursor: pointer; }
+  .gi .lnk { color: var(--g); font-weight: 600; font-size: 14px; background: none; border: 0; cursor: pointer; padding: 0; }
+  .gi .old { margin-top: 18px; background: var(--o-s); border-radius: 14px; padding: 14px 16px; font-size: 14px; color: #6a4a10; }
+  .gi .old b { display: block; color: #5a3d00; margin-bottom: 4px; }
+  .gi .ok { display: none; text-align: center; } .gi .ok i { width: 64px; height: 64px; border-radius: 50%; background: var(--g-s); color: var(--g); display: grid; place-items: center; font-size: 30px; font-style: normal; margin: 0 auto 14px; }
+  .gi [hidden] { display: none !important; }
+  @media (max-width: 860px) { .gi { grid-template-columns: 1fr; } .gi .art { display: none; } }
+</style>
+<meta name="robots" content="noindex">
+<!-- GA4_BAS --><script data-ga4>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); }
+(function () { var c = null; try { c = localStorage.getItem('te_cerez'); } catch (e) {} var k = c === 'red' ? 'denied' : 'granted'; // kullanıcı kararı: ölçüm varsayılan açık, reddedince durur ve çerezler silinir
+  gtag('consent', 'default', { analytics_storage: k, ad_storage: k, ad_user_data: k, ad_personalization: k, functionality_storage: 'granted', security_storage: 'granted', wait_for_update: 500 }); })();
+if (/(^|\.)ornek-magaza\.com$/.test(location.hostname)) { var g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX'; document.head.appendChild(g); }
+gtag('js', new Date()); gtag('config', 'G-XXXXXXXXXX');
+window.teGA = function (ev, p) { try { gtag('event', ev, Object.assign({ currency: 'TRY' }, p)); } catch (e) {} };
+window.teKalem = function (k, n) { var u = (window.URUN || {})[k] || (typeof URUN !== 'undefined' ? URUN[k] : null); if (!u) return null; var p = String(k).split('|'); return { item_id: p[0], item_name: u[0], item_brand: u[1] || undefined, item_variant: p[1] || undefined, price: u[2], quantity: n || 1 }; };</script><!-- GA4_SON -->
+<style>/* UYELIK */ .gi .hata { background: #fef3f2; border: 1px solid #fecdca; color: #b42318; border-radius: 10px; padding: 10px 12px; font-size: 14px; margin: 0 0 12px; } .gi label.ck { display: flex; gap: 10px; align-items: flex-start; font-weight: 500; font-size: 13.5px; line-height: 1.5; } .gi label.ck input { width: 18px; height: 18px; flex: none; margin-top: 2px; accent-color: var(--g); } .gi .go:disabled { opacity: .6; cursor: wait; } .gi .ok.on { display: block; }</style>
+<style>/* SMS_GIRIS */.gyol{display:flex;gap:6px;margin:0 0 18px}.gyol[hidden]{display:none}.gyol button{flex:1;height:40px;border:1.5px solid var(--line,#e3e9e1);border-radius:10px;background:#fff;font-weight:600;font-size:14px;color:var(--muted);cursor:pointer}.gyol button.on{border-color:var(--g);color:var(--g-dd);background:#f3f8f2}.otpK{letter-spacing:.5em;font-size:22px!important;text-align:center;font-variant-numeric:tabular-nums}.otpA{display:flex;justify-content:space-between;gap:10px;margin:-4px 0 16px;font-size:14px}.otpA .lnk:disabled{color:var(--muted);cursor:default}.gi .bilgi{background:#f3f8f2;border:1px solid #d6e6d3;border-radius:10px;padding:10px 12px;font-size:14px;margin:0 0 14px;color:#24462c}</style></head>
+<body>
+
+<div class="announce"><div class="wrap">
+  <span><b>975 TL</b> ve üzeri siparişlerde kargo ücretsiz</span>
+  <span>Her tohumda ekim zamanı, derinlik ve çimlenme bilgisi</span>
+</div></div>
+
+<header class="top">
+  <div class="wrap bar">
+    <button class="burger" aria-label="Menü"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <a class="logo" href="tohumexpress-ana-sayfa.html" aria-label="Tohum Express ana sayfa"><img src="https://cdn.myikas.com/images/theme-images/eebd094d-0ef6-4a42-9105-720bb3f2f004/image_720.webp" alt="Tohum Express"></a>
+    <form class="search" role="search" onsubmit="var v=this.querySelector('input').value.trim();location.href='tohumexpress-kategori.html'+(v?'?q='+encodeURIComponent(v):'?k=sebze');return false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" placeholder="Tohum, bitki ya da marka arayın: domates, lavanta, Arzuman…">
+      <button>Ara</button>
+    </form>
+    <nav class="ust-nav" aria-label="Kategoriler"><ul><li class="md"><a href="tohumexpress-kategori.html?k=sebze" class="mdl">Tohumlar<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><div class="mega"><div class="wrap mg"><div class="ms"><div class="mh"><b>Tohumlar</b><a href="tohumexpress-kategori.html?k=sebze">Tümünü gör ›</a></div><ul><li><a href="tohumexpress-kategori.html?k=sebze">Sebze Tohumları</a></li><li><a href="tohumexpress-kategori.html?k=ata">Ata Tohumları</a></li><li><a href="tohumexpress-kategori.html?k=aroma">Aromatik ve Yeşillik</a></li><li><a href="tohumexpress-kategori.html?k=cicek">Çiçek Tohumları</a></li><li><a href="tohumexpress-kategori.html?k=cim">Çim ve Yonca</a></li><li><a href="tohumexpress-kategori.html?k=meyve">Meyve Tohumu</a></li><li><a href="tohumexpress-kategori.html?k=set">Aylık Tohum Setleri</a></li></ul></div><div class="mcs"><span class="mt">Çok satanlar</span><a class="mc" href="tohumexpress-urun.html?u=ayas-beyaz-bodur-domates-ata-tohumu-50-adet"><img data-u="ayas-beyaz-bodur-domates-ata-tohumu-50-adet" alt="" loading="lazy"><span>Ayaş Beyaz Bodur Domates Ata Tohumu (50 Adet)<b data-f="ayas-beyaz-bodur-domates-ata-tohumu-50-adet"></b></span></a><a class="mc" href="tohumexpress-urun.html?u=turuncu-salkim-domates-ata-tohumu-50-adet"><img data-u="turuncu-salkim-domates-ata-tohumu-50-adet" alt="" loading="lazy"><span>Turuncu Salkım Domates Ata Tohumu (50 Adet)<b data-f="turuncu-salkim-domates-ata-tohumu-50-adet"></b></span></a><a class="mc" href="tohumexpress-urun.html?u=arzuman-nane-tohumu"><img data-u="arzuman-nane-tohumu" alt="" loading="lazy"><span>Arzuman Nane Tohumu<b data-f="arzuman-nane-tohumu"></b></span></a><a class="mtum" href="tohumexpress-kategori.html?k=sebze">Tüm tohumlar ›</a></div></div></div></li><li class="md"><a href="tohumexpress-kategori.html?k=fide" class="mdl">Fideler<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><div class="mega"><div class="wrap mg"><div class="ms"><div class="mh"><b>Fideler</b><a href="tohumexpress-kategori.html?k=fide">Tümünü gör ›</a></div><ul><li><a href="tohumexpress-kategori.html?k=fide&alt=Sebze%20Fideleri">Sebze Fideleri</a></li><li><a href="tohumexpress-kategori.html?k=fide&alt=Ye%C5%9Fillik%20ve%20Aromatik%20Fideler">Yeşillik ve Aromatik Fideler</a></li><li><a href="tohumexpress-kategori.html?k=fide&alt=%C3%87ilek%20Fideleri">Çilek Fideleri</a></li><li><a href="tohumexpress-kategori.html?k=fide&alt=Fide%20Paketleri">Fide Paketleri</a></li></ul></div><div class="mcs"><span class="mt">Çok satanlar</span><a class="mc" href="tohumexpress-urun.html?u=beyaz-lahana-fidesi-6-adet"><img data-u="beyaz-lahana-fidesi-6-adet" alt="" loading="lazy"><span>Beyaz Lahana Fidesi – Basık Yuvarlak Baş, 6 Adet<b data-f="beyaz-lahana-fidesi-6-adet"></b></span></a><a class="mc" href="tohumexpress-urun.html?u=pak-choi-fidesi-6-adet"><img data-u="pak-choi-fidesi-6-adet" alt="" loading="lazy"><span>Pak Choi Fidesi – Bebek Çin Lahanası, 6 Adet<b data-f="pak-choi-fidesi-6-adet"></b></span></a><a class="mc" href="tohumexpress-urun.html?u=cin-lahanasi-fidesi-6-adet"><img data-u="cin-lahanasi-fidesi-6-adet" alt="" loading="lazy"><span>Çin Lahanası Fidesi (Çin Marulu), 6 Adet<b data-f="cin-lahanasi-fidesi-6-adet"></b></span></a><a class="mtum" href="tohumexpress-kategori.html?k=fide">Tüm fideler ›</a></div></div></div></li><li class="md"><a href="tohumexpress-kategori.html?k=toprak" class="mdl">Topraklar<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><div class="mega"><div class="wrap mg"><div class="ms"><div class="mh"><b>Topraklar</b><a href="tohumexpress-kategori.html?k=toprak">Tümünü gör ›</a></div><ul><li><a href="tohumexpress-kategori.html?k=toprak&alt=Sebze%20ve%20Meyve%20Yeti%C5%9Ftirme%20Topraklar%C4%B1">Sebze ve Meyve Yetiştirme Toprakları</a></li><li><a href="tohumexpress-kategori.html?k=toprak&alt=%C3%96zel%20Ama%C3%A7l%C4%B1%20%C3%9Cr%C3%BCnler%20ve%20Setler">Özel Amaçlı Ürünler ve Setler</a></li><li><a href="tohumexpress-kategori.html?k=toprak&alt=Toprak%20D%C3%BCzenleyiciler%20ve%20Katk%C4%B1%20Maddeleri">Toprak Düzenleyiciler ve Katkı Maddeleri</a></li><li><a href="tohumexpress-kategori.html?k=toprak&alt=%C3%96zel%20Bitki%20Topraklar%C4%B1">Özel Bitki Toprakları</a></li><li><a href="tohumexpress-kategori.html?k=toprak&alt=Genel%20Kullan%C4%B1m%20ve%20Saks%C4%B1%20Topraklar%C4%B1">Genel Kullanım ve Saksı Toprakları</a></li></ul></div><div class="mcs"><span class="mt">Çok satanlar</span><a class="mc" href="tohumexpress-urun.html?u=cocopeat-hindistan-cevizi-torfu-5-kg"><img data-u="cocopeat-hindistan-cevizi-torfu-5-kg" alt="" loading="lazy"><span>Sıkıştırılmış Cocopeat (Kokopit) Hindistan Cevizi Torfu 4-5 Kg / 65 Lt<b data-f="cocopeat-hindistan-cevizi-torfu-5-kg"></b></span></a><a class="mc" href="tohumexpress-urun.html?u=hg-bol-verimli-sebze-topragi"><img data-u="hg-bol-verimli-sebze-topragi" alt="" loading="lazy"><span>HG Premium Sebze Yetiştirme Toprağı<b data-f="hg-bol-verimli-sebze-topragi"></b></span></a><a class="mc" href="tohumexpress-urun.html?u=yaban-mersini-ve-ortanca-topragi"><img data-u="yaban-mersini-ve-ortanca-topragi" alt="" loading="lazy"><span>Yaban Mersini ve Ortanca Toprağı – Asidik Bitkiler İçin Özel Karışım<b data-f="yaban-mersini-ve-ortanca-topragi"></b></span></a><a class="mtum" href="tohumexpress-kategori.html?k=toprak">Tüm topraklar ›</a></div></div></div></li><li class="md"><a href="tohumexpress-kategori.html?k=gubre" class="mdl">Gübreler<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><div class="mega"><div class="wrap mg"><div class="ms"><div class="mh"><b>Gübreler</b><a href="tohumexpress-kategori.html?k=gubre">Tümünü gör ›</a></div><ul><li><a href="tohumexpress-kategori.html?k=gubre&alt=Leonardit">Leonardit</a></li><li><a href="tohumexpress-kategori.html?k=gubre&alt=Solucan%20G%C3%BCbresi">Solucan Gübresi</a></li><li><a href="tohumexpress-kategori.html?k=gubre&alt=Biochar">Biochar</a></li><li><a href="tohumexpress-kategori.html?k=gubre&alt=H%C3%BCmik%20Asit">Hümik Asit</a></li><li><a href="tohumexpress-kategori.html?k=gubre&alt=Bitki%20Besinleri">Bitki Besinleri</a></li></ul></div><div class="mcs"><span class="mt">Çok satanlar</span><a class="mc" href="tohumexpress-urun.html?u=hasturk-sivi-solucan-gubresi"><img data-u="hasturk-sivi-solucan-gubresi" alt="" loading="lazy"><span>HasTürk Sıvı Solucan Gübresi<b data-f="hasturk-sivi-solucan-gubresi"></b></span></a><a class="mc" href="tohumexpress-urun.html?u=hasturk-kati-solucan-gubresi"><img data-u="hasturk-kati-solucan-gubresi" alt="" loading="lazy"><span>HasTürk Solucan Gübresi<b data-f="hasturk-kati-solucan-gubresi"></b></span></a><a class="mc" href="tohumexpress-urun.html?u=leonardit-organik-toprak-duzenleyici"><img data-u="leonardit-organik-toprak-duzenleyici" alt="" loading="lazy"><span>Leonardit - Organik Toprak Düzenleyici<b data-f="leonardit-organik-toprak-duzenleyici"></b></span></a><a class="mtum" href="tohumexpress-kategori.html?k=gubre">Tüm gübreler ›</a></div></div></div></li><li class="md"><a href="tohumexpress-kategori.html?k=yatak" class="mdl">Saksı & Bahçe Yatağı<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><div class="mega"><div class="wrap mg"><div class="ms"><div class="mh"><b>Saksılar ve Bahçe Yatakları</b><a href="tohumexpress-kategori.html?k=yatak">Tümünü gör ›</a></div><ul><li class="gb"><a href="tohumexpress-kategori.html?k=yatak">Bahçe Yatakları ve Kuleleri</a></li><li><a href="tohumexpress-kategori.html?k=yatak&alt=Klasik%20Sebze%20Yataklar%C4%B1">Klasik Sebze Yatakları</a></li><li><a href="tohumexpress-kategori.html?k=yatak&alt=Dikey%20Tar%C4%B1m%20Kuleleri">Dikey Tarım Kuleleri</a></li><li><a href="tohumexpress-kategori.html?k=yatak&alt=%C3%87i%C3%A7eklik%20Serisi%20Yataklar">Çiçeklik Serisi Yataklar</a></li><li><a href="tohumexpress-kategori.html?k=yatak&alt=%C5%9Eekilli%20Sebze%20Yataklar%C4%B1">Şekilli Sebze Yatakları</a></li><li><a href="tohumexpress-kategori.html?k=yatak&alt=Balkon%20ve%20Teras%20Sebze%20Yataklar%C4%B1">Balkon ve Teras Sebze Yatakları</a></li><li><a href="tohumexpress-kategori.html?k=yatak&alt=Bitki%20Destek%20%C3%9Cniteleri">Bitki Destek Üniteleri</a></li><li><a href="tohumexpress-kategori.html?k=yatak&alt=Uzun%20Sebze%20Yataklar%C4%B1">Uzun Sebze Yatakları</a></li><li class="gb"><a href="tohumexpress-kategori.html?k=saksi">Saksılar</a></li><li><a href="tohumexpress-kategori.html?k=saksi&alt=Dekoratif%20Saks%C4%B1lar">Dekoratif Saksılar</a></li><li><a href="tohumexpress-kategori.html?k=saksi&alt=Viyoller">Viyoller</a></li></ul></div><div class="mcs"><span class="mt">Çok satanlar</span><a class="mc" href="tohumexpress-urun.html?u=moduler-yukseltilmis-bahce-yatagi-108-litre"><img data-u="moduler-yukseltilmis-bahce-yatagi-108-litre" alt="" loading="lazy"><span>Modüler Yükseltilmiş Bahçe Sebze Yatağı No:1 (60x60)<b data-f="moduler-yukseltilmis-bahce-yatagi-108-litre"></b></span></a><a class="mc" href="tohumexpress-urun.html?u=moduler-yukseltilmis-bahce-yatagi-153-litre"><img data-u="moduler-yukseltilmis-bahce-yatagi-153-litre" alt="" loading="lazy"><span>Modüler Yükseltilmiş Bahçe Sebze Yatağı No:2 (85x60)<b data-f="moduler-yukseltilmis-bahce-yatagi-153-litre"></b></span></a><a class="mc" href="tohumexpress-urun.html?u=moduler-yukseltilmis-bahce-yatagi-217-litre"><img data-u="moduler-yukseltilmis-bahce-yatagi-217-litre" alt="" loading="lazy"><span>Modüler Yükseltilmiş Bahçe Sebze Yatağı No:3 (85x85)<b data-f="moduler-yukseltilmis-bahce-yatagi-217-litre"></b></span></a><a class="mtum" href="tohumexpress-kategori.html?k=yatak">Tüm bahçe yatakları ›</a></div></div></div></li><li class="hl"><a href="tohumexpress-ana-sayfa.html#planla" class="mdl">Bu ay ne ekilir?</a></li></ul></nav>
+    <div class="acts"><button class="ara-ac" type="button" aria-label="Ara" onclick="window.UrunArama ? UrunArama.open() : location.href='tohumexpress-kategori.html'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+      <a href="tohumexpress-hesabim.html" class="acc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>Hesabım</span></a>
+      <a href="tohumexpress-sepet.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><i class="cnt">0</i><span>Sepetim</span></a>
+    </div>
+  </div>
+  <div class="msearch"><form class="search" role="search" onsubmit="var v=this.querySelector('input').value.trim();location.href='tohumexpress-kategori.html'+(v?'?q='+encodeURIComponent(v):'?k=sebze');return false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input type="search" placeholder="Tohum ya da bitki arayın…">
+  </form></div>
+  <nav class="cats wrap" aria-label="Kategoriler"><ul>
+    <li><a href="tohumexpress-kategori.html?k=fide">Fideler</a></li>
+    <li><a href="tohumexpress-kategori.html?k=sebze">Sebze</a></li>
+    <li><a href="tohumexpress-kategori.html?k=ata">Ata Tohumu</a></li>
+    <li><a href="tohumexpress-kategori.html?k=aroma">Aromatik</a></li>
+    <li><a href="tohumexpress-kategori.html?k=cicek">Çiçek</a></li>
+    <li><a href="tohumexpress-kategori.html?k=cim">Çim</a></li>
+    <li><a href="tohumexpress-kategori.html?k=meyve">Meyve</a></li>
+    <li><a href="tohumexpress-kategori.html?k=toprak">Topraklar</a></li>
+    <li><a href="tohumexpress-kategori.html?k=gubre">Gübreler</a></li>
+    <li><a href="tohumexpress-kategori.html?k=yatak">Sebze Yatakları</a></li>
+    <li><a href="tohumexpress-kategori.html?k=saksi">Saksılar</a></li>
+    <li class="hl"><a href="tohumexpress-ana-sayfa.html#planla">Bu ay ne ekilir?</a></li>
+  </ul></nav>
+</header>
+<div class="mmenu" id="mMenu" aria-hidden="true"><div class="ort"></div><nav class="pan" aria-label="Menü">
+  <div class="bas"><img src="https://cdn.myikas.com/images/theme-images/eebd094d-0ef6-4a42-9105-720bb3f2f004/image_720.webp" alt="Tohum Express"><button class="kap" aria-label="Menüyü kapat">×</button></div>
+  <div class="bl">Kategoriler</div>
+  <div class="kl">
+   <a href="tohumexpress-kategori.html?k=fide"><img src="tohumexpress-foto/kat-fide.webp" alt="" loading="lazy">Fideler</a>
+   <details class="ac"><summary><img src="tohumexpress-foto/kat-sebze.webp" alt="" loading="lazy">Tohumlar</summary><div class="alt">
+    <a href="tohumexpress-kategori.html?k=sebze">Sebze Tohumları</a><a href="tohumexpress-kategori.html?k=ata">Ata Tohumları</a><a href="tohumexpress-kategori.html?k=aroma">Aromatik &amp; Yeşillik</a><a href="tohumexpress-kategori.html?k=cicek">Çiçek Tohumları</a><a href="tohumexpress-kategori.html?k=cim">Çim &amp; Yonca</a><a href="tohumexpress-kategori.html?k=meyve">Meyve Tohumu</a><a href="tohumexpress-kategori.html?k=set">Aylık Tohum Setleri</a></div></details>
+   <a href="tohumexpress-kategori.html?k=toprak"><img src="tohumexpress-foto/kat-toprak.webp" alt="" loading="lazy">Topraklar</a>
+   <a href="tohumexpress-kategori.html?k=gubre"><img src="https://cdn.myikas.com/images/dcff75f6-d4ea-4a7a-8726-d44f86a1aac5/e77f2724-82e7-4ced-b71e-bf76ce94ff1f/image_540.webp" alt="" loading="lazy" style="object-fit:contain;background:#fff">Gübreler</a>
+   <details class="ac"><summary><img src="tohumexpress-foto/kat-yatak.webp" alt="" loading="lazy">Saksı &amp; Bahçe Yatağı</summary><div class="alt"><a href="tohumexpress-kategori.html?k=yatak">Bahçe Yatakları ve Kuleleri</a><a href="tohumexpress-kategori.html?k=saksi">Saksılar</a></div></details>
+  </div>
+  <div class="vurgu"><a class="hl" href="tohumexpress-ana-sayfa.html#planla">🌱 Bu ay ne ekilir?</a><a class="hl2" href="/blog">📖 Ekim ve yetiştirme rehberi</a></div>
+  <div class="bl">Hesap ve yardım</div>
+  <div class="hz"><a href="tohumexpress-sepet.html">Sepetim</a><a href="tohumexpress-hesabim.html">Hesabım</a><a href="tohumexpress-bilgi.html#iletisim">İletişim</a><a href="https://wa.me/905000000000">WhatsApp</a></div>
+</nav></div><!-- /mMenu -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<main class="gi">
+ <div class="art"><div><h2>Tohumlarınız, siparişleriniz ve ekim takviminiz tek yerde.</h2><ul><li>Siparişlerinizi ve kargonuzu takip edin</li><li>Aldığınız tohumların ekim zamanı gelince hatırlatalım</li><li>Adres ve fatura bilgileriniz kayıtlı, ödeme hızlı</li></ul></div></div>
+ <div class="fm"><div class="box">
+  <div class="gtabs"><button class="on" data-t="giris">Giriş yap</button><button data-t="uye">Üye ol</button></div>
+  <!-- UYELIK_GIRIS --><div id="f-giris"><h1>Tekrar hoş geldiniz</h1><p class="s" id="gAlt">E-posta adresiniz ve şifrenizle giriş yapın.</p>
+   <div class="gyol" id="gYol" hidden><button type="button" class="on" data-y="e">E-posta ile giriş</button><button type="button" data-y="s">SMS ile giriş</button></div>
+   <form id="gsForm" novalidate hidden><label>Cep telefonu<input id="gsTel" inputmode="tel" placeholder="5XX XXX XX XX" autocomplete="tel"></label>
+    <div id="gsKodW" hidden><p class="bilgi" id="gsBilgi"></p><label>Doğrulama kodu<input id="gsKod" class="otpK" inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="••••••"></label>
+    <div class="otpA"><button type="button" class="lnk" id="gsDeg">Numarayı değiştir</button><button type="button" class="lnk" id="gsTekrar" disabled>Kodu tekrar gönder</button></div></div>
+    <p class="hata" id="gsHata" hidden></p><button class="go" id="gsGo">Kod gönder</button></form>
+   <form id="gForm" novalidate><label>E-posta<input type="email" id="gMail" placeholder="ornek@eposta.com" autocomplete="email" required></label>
+   <label>Şifre<input type="password" id="gSifre" placeholder="Şifreniz" autocomplete="current-password" required></label>
+   <div style="display:flex;justify-content:flex-end;margin:-4px 0 16px"><button type="button" class="lnk" data-t="sifre">Şifremi unuttum</button></div>
+   <p class="hata" id="gHata" hidden></p><button class="go" id="gGo">Giriş yap</button></form>
+   <p class="s" style="margin:16px 0 0;text-align:center">Hesabınız yok mu? <button type="button" class="lnk" data-t="uye">Üye olun</button></p></div>
+  <div id="f-uye" hidden><h1>Üye olun</h1><p class="s">Siparişlerinizi ve kargonuzu takip edin, adresleriniz kayıtlı kalsın. Üye olmadan da sipariş verebilirsiniz.</p>
+   <form id="u1Form" novalidate><label>E-posta adresi veya cep telefonu<input id="u1" autocomplete="username" placeholder="ornek@eposta.com ya da 5XX XXX XX XX"></label><p class="hata" id="u1Hata" hidden></p><button class="go" id="u1Go">Devam et</button></form>
+   <form id="u2Form" novalidate hidden><p class="bilgi" id="u2Bilgi"></p><label>Doğrulama kodu<input id="u2Kod" class="otpK" inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="••••••"></label>
+    <div class="otpA"><button type="button" class="lnk" id="u2Deg">Geri dön</button><button type="button" class="lnk" id="u2Tekrar" disabled>Kodu tekrar gönder</button></div><p class="hata" id="u2Hata" hidden></p><button class="go" id="u2Go">Doğrula</button></form>
+   <form id="uForm" novalidate hidden><label>Ad soyad<input id="uAd" autocomplete="name" required></label>
+   <label>E-posta<input type="email" id="uMail" autocomplete="email" required></label><label>Cep telefonu <em style="font-weight:400;color:var(--muted)">(isteğe bağlı)</em><input id="uTel" inputmode="tel" placeholder="5XX XXX XX XX" autocomplete="tel"></label>
+   <label><span id="uSifreE">Şifre</span><input type="password" id="uSifre" placeholder="En az 8 karakter" autocomplete="new-password" required></label>
+   <label class="ck"><input type="checkbox" id="uKvkk"><span><a href="/gizlilik-politikasi" target="_blank" style="color:var(--g);text-decoration:underline">Gizlilik Politikası ve KVKK Aydınlatma Metni</a>'ni okudum; üyelik oluşturulmasını kabul ediyorum.</span></label>
+   <label class="ck"><input type="checkbox" id="uBulten"><span>Ekim zamanı hatırlatmaları ve yeni ürünlerden e-postayla haberdar olmak istiyorum.</span></label>
+   <p class="hata" id="uHata" hidden></p><button class="go" id="uGo">Üye ol</button></form>
+   <p class="s" style="margin:16px 0 0;text-align:center">Zaten üye misiniz? <button type="button" class="lnk" data-t="giris">Giriş yapın</button></p></div>
+  <div id="f-sifre" hidden><h1>Şifremi unuttum</h1><p class="s">E-posta adresinizi yazın; şifre yenileme bağlantısını gönderelim.</p>
+   <form id="sForm" novalidate><label>E-posta<input type="email" id="sMail" placeholder="ornek@eposta.com" autocomplete="email"></label><p class="hata" id="sHata" hidden></p><button class="go" id="sGo">Bağlantıyı gönder</button></form>
+   <div class="ok" id="sOk"><i>✓</i><b>E-postanızı kontrol edin</b><p class="s" style="margin-top:6px">Bu adresle bir hesap varsa yenileme bağlantısı birkaç dakika içinde gelir. Bağlantı 1 saat geçerlidir; gelmediyse gereksiz (spam) klasörüne bakın.</p></div>
+   <button type="button" class="lnk" data-t="giris" style="margin-top:16px">← Girişe dön</button></div>
+  <div id="f-yeni" hidden><h1>Yeni şifre belirleyin</h1><p class="s">Hesabınız için yeni bir şifre yazın.</p>
+   <form id="yForm" novalidate><label>Yeni şifre<input type="password" id="ySifre" placeholder="En az 8 karakter" autocomplete="new-password"></label><label>Yeni şifre (tekrar)<input type="password" id="ySifre2" autocomplete="new-password"></label><p class="hata" id="yHata" hidden></p><button class="go" id="yGo">Şifremi kaydet</button></form></div>
+ </div></div>
+</main>
+<footer>
+  <div class="fnews"><div class="wrap">
+    <div><h3 class="serif">Ekim zamanı geldiğinde haber verelim</h3><p>Ayda bir e-posta: o ay ne ekilir, yeni gelen tohumlar.</p></div>
+    <div><form class="te-abone" novalidate><input type="email" placeholder="E-posta adresiniz" aria-label="E-posta adresiniz" autocomplete="email"><button>Abone ol</button></form><small class="te-abone-n" style="display:block;margin-top:8px;font-size:12px;color:rgba(255,255,255,.65);max-width:440px">Abone olarak ekim hatırlatmaları ve yeni ürünlerle ilgili e-posta almayı kabul edersiniz; istediğiniz zaman ayrılabilirsiniz.</small></div>
+  </div></div>
+  <div class="wrap fgrid">
+    <div><div class="flogo"><img src="https://cdn.myikas.com/images/theme-images/eebd094d-0ef6-4a42-9105-720bb3f2f004/image_720.webp" alt="Tohum Express"></div><p>Sebze, çiçek, çim, aromatik ve ata tohumları; fide toprağı ve doğal gübreler. Her tohumda ekim bilgisiyle.</p></div>
+    <div><h4>Kategoriler</h4><ul><li><a href="tohumexpress-kategori.html?k=fide">Fideler</a></li><li><a href="tohumexpress-kategori.html?k=sebze">Sebze Tohumları</a></li><li><a href="tohumexpress-kategori.html?k=ata">Ata Tohumları</a></li><li><a href="tohumexpress-kategori.html?k=aroma">Aromatik &amp; Yeşillik</a></li><li><a href="tohumexpress-kategori.html?k=cicek">Çiçek Tohumları</a></li><li><a href="tohumexpress-kategori.html?k=cim">Çim &amp; Yonca</a></li><li><a href="tohumexpress-kategori.html?k=toprak">Topraklar</a></li><li><a href="tohumexpress-kategori.html?k=gubre">Gübreler</a></li></ul></div>
+    <div><h4>Kurumsal</h4><ul><li><a href="tohumexpress-bilgi.html#hakkimizda">Hakkımızda</a></li><li><a href="tohumexpress-bilgi.html#iletisim">İletişim</a></li><li><a href="tohumexpress-ana-sayfa.html#sss">Sık Sorulan Sorular</a></li><li><a href="tohumexpress-ana-sayfa.html#planla">Ekim Takvimi</a></li><li><a href="/blog">Blog</a></li></ul></div>
+    <div><h4>Bilgilendirme</h4><ul><li><a href="tohumexpress-bilgi.html#gizlilik">Gizlilik ve Çerez Politikası</a></li><li><a href="tohumexpress-bilgi.html#mesafeli">Mesafeli Satış Sözleşmesi</a></li><li><a href="tohumexpress-bilgi.html#teslimat">Teslimat ve İade Koşulları</a></li><li><a href="tohumexpress-hesabim.html">Hesabım / Siparişlerim</a></li></ul></div>
+    <div><h4>İletişim</h4><ul class="ct">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>[FİRMA ADRESİ]</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>0500 000 00 00</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>info@ornek-magaza.com</li>
+    </ul></div>
+  </div>
+  <div class="fbot"><div class="wrap">
+    <span>© 2026 Tohum Express. Tüm hakları saklıdır.</span>
+    <div class="soc">
+      <a href="https://www.instagram.com/ornekmagaza" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+      <a href="https://www.facebook.com/ornekmagaza" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></svg></a>
+      <a href="https://www.youtube.com/ornekmagaza" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2-2C18 5.7 12 5.7 12 5.7s-6 0-8 .5a3 3 0 0 0-2 2A31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2 2c2 .5 8 .5 8 .5s6 0 8-.5a3 3 0 0 0 2-2 31 31 0 0 0 .4-3.8 31 31 0 0 0-.4-3.8zM10 15V9l5 3z"/></svg></a>
+    </div>
+    <div class="pay"><span>VISA</span><span>Mastercard</span><span>TROY</span></div>
+  </div></div>
+</footer>
+
+<nav class="tabbar" aria-label="Alt menü">
+  <a class="on" href="tohumexpress-ana-sayfa.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11 12 4l8 7v9H4z"/></svg>Ana sayfa</a>
+  <a href="tohumexpress-kategori.html?k=sebze"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>Kategoriler</a>
+  <a href="tohumexpress-ana-sayfa.html#planla"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4m6-4v4"/></svg>Ekim takvimi</a>
+  <a href="tohumexpress-sepet.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Sepetim</a>
+</nav>
+
+<script>
+document.addEventListener('click', (e) => { const b = e.target.closest('[data-t]'); if (!b) return; e.preventDefault(); const t = b.dataset.t; ['giris', 'uye', 'sifre', 'yeni'].forEach((k) => document.getElementById('f-' + k).hidden = k !== t); document.querySelectorAll('.gtabs button').forEach((x) => x.classList.toggle('on', x.dataset.t === t)); });
+document.getElementById('sGo').onclick = () => { document.getElementById('sGo').style.display = 'none'; document.getElementById('sOk').style.display = 'block'; };
+</script>
+<!-- CEREZ_BAS --><div id="teCerez" role="dialog" aria-live="polite" aria-label="Çerez tercihi" hidden><div class="tc-ic"><p>Sitemizde çerezler kullanıyoruz; ölçüm çerezlerini reddedebilirsiniz. <a href="/gizlilik-politikasi">Çerez Politikası</a></p><div class="tc-d"><button type="button" data-tc="red">Reddet</button><button type="button" data-tc="kabul" class="tc-k">Kabul et</button></div></div></div>
+<style>#teCerez{position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;display:flex;justify-content:center;pointer-events:none}#teCerez[hidden]{display:none}#teCerez .tc-ic{pointer-events:auto;max-width:600px;width:100%;background:#fff;border:1px solid #dfe5dc;border-radius:12px;box-shadow:0 8px 24px rgba(16,40,24,.14);padding:9px 10px 9px 14px;display:flex;gap:10px;align-items:center;font-size:13px;line-height:1.4;color:#3b4a3c}#teCerez p{margin:0;flex:1}#teCerez a{color:#1f6b3a;text-decoration:underline;white-space:nowrap}#teCerez .tc-d{display:flex;gap:6px;flex:none}#teCerez button{height:32px;padding:0 12px;border-radius:8px;border:1px solid #1f6b3a;background:#fff;color:#1f6b3a;font:inherit;font-weight:700;cursor:pointer}#teCerez .tc-k{background:#1f6b3a;color:#fff}@media(max-width:700px){#teCerez{left:8px;right:8px;bottom:68px}#teCerez .tc-ic{padding:8px 8px 8px 12px;font-size:12.5px}}</style>
+<script>(function () { var el = document.getElementById('teCerez'); if (!el) return; var c = null; try { c = localStorage.getItem('te_cerez'); } catch (e) {} if (!c) el.hidden = false;
+  var sil = function () { document.cookie.split(';').forEach(function (x) { var a = x.split('=')[0].trim(); if (/^_ga|^_gid|^_gat/.test(a)) ['', '.ornek-magaza.com', 'ornek-magaza.com'].forEach(function (d) { document.cookie = a + '=; Max-Age=0; path=/' + (d ? '; domain=' + d : ''); }); }); };
+  el.addEventListener('click', function (e) { var b = e.target.closest('[data-tc]'); if (!b) return; var k = b.getAttribute('data-tc'); try { localStorage.setItem('te_cerez', k); localStorage.setItem('te_cerez_t', new Date().toISOString()); } catch (er) {}
+    var v = k === 'kabul' ? 'granted' : 'denied'; try { gtag('consent', 'update', { analytics_storage: v, ad_storage: v, ad_user_data: v, ad_personalization: v }); } catch (er) {} if (k === 'red') sil(); el.hidden = true; });
+  window.teCerezAc = function () { el.hidden = false; }; })();</script><!-- CEREZ_SON -->
+<!-- URUNBUL --><script src="/urunbul/kopru.js"></script><script src="/urunbul/pm-search.js" async data-json="/urunbul/products.json" data-menu-json="/urunbul/menu.json" data-akfab="off" data-ak="off" data-collect="off" data-dmenu="off" data-footer="off" data-catpage="off"></script>
+<script>/* UYELIK_GIRIS_JS */
+(function () {
+  const $ = (x) => document.getElementById(x), q = new URLSearchParams(location.search), don = /^\/(?!\/)[\w\-\/?=&%.#]*$/.test(q.get('don') || '') ? q.get('don') : '/hesabim';
+  const sekme = (t) => { ['giris', 'uye', 'sifre', 'yeni'].forEach((k) => $('f-' + k).hidden = k !== t); document.querySelectorAll('.gtabs button').forEach((x) => x.classList.toggle('on', x.dataset.t === t)); document.querySelector('.gtabs').hidden = t === 'yeni'; };
+  const hata = (id, m) => { const e = $(id); e.textContent = m; e.hidden = !m; };
+  const istek = async (yol, b) => { const r = await fetch('/api/uye/' + yol, { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(b) }); const d = await r.json().catch(() => ({})); if (!r.ok) { const e = new Error(d.hata || 'Bir sorun oluştu, tekrar deneyin.'); e.d = d; throw e; } return d; };
+  const bekle = (btn, a) => { btn.disabled = a; };
+  if (q.get('sifirla')) sekme('yeni'); else if (q.get('uye') !== null || location.hash === '#uye') sekme('uye');
+  else fetch('/api/uye/ben', { credentials: 'same-origin' }).then((r) => { if (r.ok) location.replace(don); }).catch(() => {});
+  $('gForm').onsubmit = async (e) => { e.preventDefault(); hata('gHata', ''); bekle($('gGo'), true);
+    try { await istek('giris', { eposta: $('gMail').value, sifre: $('gSifre').value }); location.href = don; } catch (er) { hata('gHata', er.message); bekle($('gGo'), false); } };
+  $('uForm').onsubmit = async (e) => { e.preventDefault(); hata('uHata', '');
+    if (!$('uKvkk').checked) return hata('uHata', 'Devam etmek için Gizlilik Politikası ve KVKK onayını işaretleyin.');
+    if ($('uSifre').value.length < 8 && !(window.teTelJeton && !$('uSifre').value)) return hata('uHata', 'Şifre en az 8 karakter olmalı.');
+    bekle($('uGo'), true);
+    try { await istek('kayit', { ad: $('uAd').value, eposta: $('uMail').value, tel: $('uTel').value, sifre: $('uSifre').value, kvkk: true, bulten: $('uBulten').checked, tel_jeton: window.teTelJeton || undefined }); location.href = don; }
+    catch (er) { hata('uHata', er.message); bekle($('uGo'), false); if (er.d && er.d.var) $('gMail').value = $('uMail').value; } };
+  $('sForm').onsubmit = async (e) => { e.preventDefault(); hata('sHata', ''); bekle($('sGo'), true);
+    try { await istek('sifre-unuttum', { eposta: $('sMail').value }); $('sForm').hidden = true; $('sOk').classList.add('on'); } catch (er) { hata('sHata', er.message); } bekle($('sGo'), false); };
+  $('yForm').onsubmit = async (e) => { e.preventDefault(); hata('yHata', '');
+    if ($('ySifre').value.length < 8) return hata('yHata', 'Şifre en az 8 karakter olmalı.'); if ($('ySifre').value !== $('ySifre2').value) return hata('yHata', 'Şifreler aynı değil.');
+    bekle($('yGo'), true); try { await istek('sifre-sifirla', { jeton: q.get('sifirla'), sifre: $('ySifre').value }); location.href = '/hesabim'; } catch (er) { hata('yHata', er.message); bekle($('yGo'), false); } };
+})();</script>
+<script>/* SMS_GIRIS_JS */
+(function () {
+  const $ = (x) => document.getElementById(x), q = new URLSearchParams(location.search), don = /^\/(?!\/)[\w\-\/?=&%.#]*$/.test(q.get('don') || '') ? q.get('don') : '/hesabim';
+  const hata = (id, m) => { const e = $(id); e.textContent = m; e.hidden = !m; };
+  const istek = async (yol, b) => { const r = await fetch('/api/uye/' + yol, { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(b) }); const d = await r.json().catch(() => ({})); if (!r.ok) { const e = new Error(d.hata || 'Bir sorun oluştu, tekrar deneyin.'); e.d = d; throw e; } return d; };
+  const normT = (t) => { let d = String(t || '').replace(/\D/g, ''); if (d.startsWith('90') && d.length === 12) d = d.slice(2); if (d.startsWith('0') && d.length === 11) d = d.slice(1); return /^5\d{9}$/.test(d) ? d : ''; };
+  const goster = (t) => t.slice(0, 3) + ' ' + t.slice(3, 6) + ' ' + t.slice(6, 8) + ' ' + t.slice(8);
+  const geri = (btn) => { let n = 60; btn.disabled = true; const f = () => { btn.textContent = n > 0 ? 'Kodu tekrar gönder (' + n + ')' : 'Kodu tekrar gönder'; if (n-- > 0) setTimeout(f, 1000); else btn.disabled = false; }; f(); };
+  const sekme = (t) => { ['giris', 'uye', 'sifre', 'yeni'].forEach((k) => $('f-' + k).hidden = k !== t); document.querySelectorAll('.gtabs button').forEach((x) => x.classList.toggle('on', x.dataset.t === t)); };
+  let SMS = false;
+  fetch('/api/uye/sms-durum').then((r) => r.json()).then((d) => { SMS = !!(d.data && d.data.acik); $('gYol').hidden = !SMS; $('u1').placeholder = SMS ? 'ornek@eposta.com ya da 5XX XXX XX XX' : 'ornek@eposta.com'; }).catch(() => {});
+  // ---- giriş: e-posta / SMS
+  const yol = (y) => { $('gYol').querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.y === y)); $('gForm').hidden = y === 's'; $('gsForm').hidden = y !== 's';
+    $('gAlt').textContent = y === 's' ? 'Cep telefonunuza gelen tek kullanımlık kodla giriş yapın.' : 'E-posta adresiniz ve şifrenizle giriş yapın.'; if (y === 's') setTimeout(() => $('gsKodW').hidden ? $('gsTel').focus() : $('gsKod').focus(), 50); };
+  $('gYol').onclick = (e) => { const b = e.target.closest('[data-y]'); if (b) yol(b.dataset.y); };
+  let gTel = '';
+  const gKod = async () => { const t = normT($('gsTel').value); if (!t) return hata('gsHata', 'Cep telefonu numaranızı 5XX XXX XX XX biçiminde yazın.'); $('gsGo').disabled = true;
+    try { await istek('sms-kod', { tel: t, amac: 'giris' }); gTel = t; $('gsTel').closest('label').hidden = true; $('gsKodW').hidden = false; $('gsBilgi').textContent = goster(t) + ' numarasına 6 haneli kod gönderdik. Kod 5 dakika geçerlidir.'; $('gsGo').textContent = 'Giriş yap'; geri($('gsTekrar')); $('gsKod').focus(); }
+    catch (er) { hata('gsHata', er.message); if (er.d && er.d.yok) $('gsHata').insertAdjacentHTML('beforeend', ' <button type="button" class="lnk" data-t="uye">Üye olun</button>'); } $('gsGo').disabled = false; };
+  $('gsForm').onsubmit = async (e) => { e.preventDefault(); hata('gsHata', ''); if (!gTel) return gKod(); $('gsGo').disabled = true;
+    try { await istek('sms-dogrula', { tel: gTel, kod: $('gsKod').value, amac: 'giris' }); location.href = don; } catch (er) { hata('gsHata', er.message); $('gsGo').disabled = false; } };
+  $('gsTekrar').onclick = () => { hata('gsHata', ''); gTel = ''; gKod(); };
+  $('gsDeg').onclick = () => { gTel = ''; $('gsKodW').hidden = true; $('gsTel').closest('label').hidden = false; $('gsGo').textContent = 'Kod gönder'; $('gsKod').value = ''; hata('gsHata', ''); $('gsTel').focus(); };
+  $('gsKod').addEventListener('input', () => { $('gsKod').value = $('gsKod').value.replace(/\D/g, '').slice(0, 6); if ($('gsKod').value.length === 6) $('gsForm').requestSubmit(); });
+  // ---- üyelik: e-posta veya telefon → devam
+  let uTel = '';
+  const formAc = () => { $('u1Form').hidden = true; $('u2Form').hidden = true; $('uForm').hidden = false; };
+  const uKod = async () => { $('u1Go').disabled = true; $('u2Tekrar').disabled = true;
+    try { await istek('sms-kod', { tel: uTel, amac: 'kayit' }); $('u1Form').hidden = true; $('u2Form').hidden = false; $('u2Bilgi').textContent = goster(uTel) + ' numarasına 6 haneli kod gönderdik. Kod 5 dakika geçerlidir.'; geri($('u2Tekrar')); $('u2Kod').focus(); }
+    catch (er) { const id = $('u2Form').hidden ? 'u1Hata' : 'u2Hata'; hata(id, er.message); if (er.d && er.d.var) { $('gsTel').value = uTel; sekme('giris'); yol('s'); hata('gsHata', ''); } } $('u1Go').disabled = false; };
+  $('u1Form').onsubmit = (e) => { e.preventDefault(); hata('u1Hata', ''); const v = $('u1').value.trim();
+    if (/@/.test(v)) { if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(v)) return hata('u1Hata', 'Geçerli bir e-posta adresi yazın.'); $('uMail').value = v; formAc(); $('uAd').focus(); return; }
+    const t = normT(v); if (!t) return hata('u1Hata', SMS ? 'Geçerli bir e-posta adresi ya da 5XX XXX XX XX biçiminde cep telefonu yazın.' : 'Geçerli bir e-posta adresi yazın.');
+    if (!SMS) return hata('u1Hata', 'Telefonla üyelik şu an kullanılamıyor; e-posta adresinizle devam edin.'); uTel = t; uKod(); };
+  $('u2Form').onsubmit = async (e) => { e.preventDefault(); hata('u2Hata', ''); $('u2Go').disabled = true;
+    try { const r = await istek('sms-dogrula', { tel: uTel, kod: $('u2Kod').value, amac: 'kayit' }); window.teTelJeton = r.data.jeton; $('uTel').value = goster(uTel); $('uTel').readOnly = true; $('uTel').closest('label').firstChild.textContent = 'Cep telefonu ✓ doğrulandı '; const em = $('uTel').closest('label').querySelector('em'); if (em) em.remove();
+      $('uSifreE').innerHTML = 'Şifre <em style="font-weight:400;color:var(--muted)">(isteğe bağlı; SMS koduyla da giriş yapabilirsiniz)</em>'; $('uSifre').required = false; formAc(); $('uAd').focus(); }
+    catch (er) { hata('u2Hata', er.message); } $('u2Go').disabled = false; };
+  $('u2Tekrar').onclick = () => { hata('u2Hata', ''); uKod(); };
+  $('u2Deg').onclick = () => { $('u2Form').hidden = true; $('u1Form').hidden = false; $('u2Kod').value = ''; };
+  $('u2Kod').addEventListener('input', () => { $('u2Kod').value = $('u2Kod').value.replace(/\D/g, '').slice(0, 6); if ($('u2Kod').value.length === 6) $('u2Form').requestSubmit(); });
+})();</script>
+<script>/* ABONE_FORM */ document.querySelectorAll('form.te-abone').forEach((f) => f.addEventListener('submit', async (e) => { e.preventDefault(); const i = f.querySelector('input'), b = f.querySelector('button'), n = f.parentElement.querySelector('.te-abone-n');
+  const v = (i.value || '').trim(); if (!/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(v)) { i.focus(); if (n) n.textContent = 'Geçerli bir e-posta adresi yazın.'; return; } b.disabled = true;
+  try { const r = await fetch('/api/abone', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ eposta: v }) }); const d = await r.json().catch(() => ({})); if (!r.ok) throw new Error(d.hata || 'Kaydedilemedi'); f.innerHTML = '<b style="color:#fff">✓ Abone oldunuz. Teşekkürler!</b>'; if (n) n.textContent = 'İstediğiniz zaman e-postalardaki bağlantıyla ayrılabilirsiniz.'; }
+  catch (er) { b.disabled = false; if (n) n.textContent = er.message; } }));</script>
+</body>
+</html>

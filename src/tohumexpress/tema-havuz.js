@@ -1,0 +1,196 @@
+// Tema havuzu (Ayarlar › Temalar): tüm sitelerde aynı tema listesi, aktif tema seçimi, tema → uygulama bağımlılığı.
+// KV: "site-tema" = aktif tema kimliği (yoksa sitenin kendi teması; site BİREBİR bugünkü gibi),
+//     "site-tema-log" = son 20 tema değişikliği { t, onceki, yeni, apps: { key: önceki "app:<key>" belgesi | null }, acilan: [key] }.
+// Şablon setleri: sitenin kendi sayfaları F["/tohumexpress-*.html"]; havuz temaları F["/~<id>/tohumexpress-*.html"]
+// (scripts/matbaa-sablon.py üretir, yayın betikleri pakete ekler). Tema düzen verisi tema.js'te tema başına ayrı anahtarlarda:
+// kendi tema → "tema:<sayfa>" (eski anahtarlar), havuz teması → "tema:<id>:<sayfa>".
+import { tanimlar } from './uygulama-ek.js';
+import { HAZIR, sablonAl, VARS as BASKI_VARS } from './baski.js';
+import { BASKI_JS } from './baski-site.js';
+import { teklifDemoSayfa } from './fiyat-teklif.js';
+
+export const HAVUZ = [
+  // 'Tohum' + ' Express': pompa yayın betiği bu metni kendi adıyla değiştirdiği için parçalı yazılır
+  { id: 'tohum', ad: 'Tohum' + ' Express', etiket: 'Tarım ve bahçe', aciklama: 'Tohum, fide, toprak ve bahçe ürünleri için: ekim takvimi, mevsime göre sıralama, ekim bilgisi kutuları ve rehber odaklı ürün sayfaları.',
+    renkler: ['#1d6b34', '#0a2e16', '#f08a00', '#f5f7f4'], onizleme: 'https://tohum' + 'express.com/', gerekli: [], onerilen: [] },
+  { id: 'pompa', ad: 'İlaçlama Pompası', etiket: 'Ekipman ve yedek parça', aciklama: 'Teknik ürün satan mağazalar için: sade kategori yapısı, kapasite ve kullanım bilgisi öne çıkan ürün kartları, seçim rehberi.',
+    renkler: ['#0b4a9a', '#062a58', '#1f8a3a', '#f4f7fb'], onizleme: 'https://ikinci-magaza.com/', gerekli: [], onerilen: [] },
+  { id: 'matbaa', ad: 'Matbaa ve Promosyon', etiket: 'Baskı, reklam, promosyon', yeni: true,
+    aciklama: 'Online matbaa ve promosyon firmaları için: ürün grubu ve sektöre göre gezinme, kesim saati ve kargo günü şeridi, malzeme ve dosya hazırlama rehberi, teklif iste. Baskı seçenekleri (ebat, kâğıt, yüzey, adet, süre) Baskı ve Promosyon Stüdyosu uygulamasıyla çalışır.',
+    renkler: ['#1F6FEB', '#16202E', '#FF6B4A', '#FBFAF7'], gerekli: ['baski'], onerilen: ['soru', 'bayi', 'adet', 'kur'] },
+];
+const TEMA = (id) => HAVUZ.find((t) => t.id === id);
+export const yerelTema = (F) => (F && F['/tohumexpress-foto/ip-logo.webp'] ? 'pompa' : 'tohum');
+const paketli = (F, id) => !!(F && F['/~' + id + '/tohumexpress-ana-sayfa.html']);
+
+let C = null, CT = 0;
+export async function aktifTema(env, taze) {
+  if (!taze && C !== null && Date.now() - CT < 30e3) return C || null;
+  let v = null; try { v = env && env.SIPARIS ? await env.SIPARIS.get('site-tema') : null; } catch (e) {}
+  C = v && TEMA(v) ? v : ''; CT = Date.now(); return C || null;
+}
+
+// İstek için tema: ?tema-onizle=<id> (yalnız panel oturumu) havuz temasını önizler; ?tema-onizle=1 aktif temanın taslağını.
+// Dönüş: { id, ns (kendi tema ise null), onizle (taslak katmanı), f (sayfa dosyası; kendi temada null → F[p]) }
+export async function havuzSec(env, url, p, F, opt = {}) {
+  const yerel = opt.yerel || yerelTema(F), q = url.searchParams.get('tema-onizle');
+  let id = (await aktifTema(env)) || yerel, onizle = false;
+  if (q !== null && opt.oturum && (await opt.oturum())) { onizle = true; if (q !== '1' && TEMA(q) && (q === yerel || paketli(F, q))) id = q; }
+  if (id !== yerel && !paketli(F, id)) id = yerel; // bu sitenin paketinde yoksa (ör. Tohum↔Pompa henüz) kendi teması
+  const ns = id === yerel ? null : id;
+  return { id, ns, onizle, f: ns ? F['/~' + ns + p] || null : null };
+}
+// Düzenleyici API'si (/theme) hangi temanın düzen verisini düzenliyor: ?tema=<id> ya da aktif tema
+export async function havuzNs(env, req, F) {
+  const yerel = yerelTema(F), q = new URL(req.url).searchParams.get('tema');
+  const id = q && TEMA(q) && (q === yerel || paketli(F, q)) ? q : (await aktifTema(env)) || yerel;
+  return id === yerel || !paketli(F, id) ? null : id;
+}
+
+// Havuz teması sayfalarında marka ve alan adı yer tutucuları (yayın anında yazılmaz; her sitede o sitenin bilgisi)
+const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+export function markaDoldur(h, url, m = {}) {
+  h = h.split(' | matbaa-alan.invalid').join(' | Firma Adı').split('matbaa-alan.invalid').join(url.host);
+  const ad = String(m.ad || m.magaza_adi || '').trim().slice(0, 60);
+  if (ad) h = h.split('Firma Adı').join(esc(ad));
+  if (m.logo && /^(https:\/\/|\/)[^\s"'<>]+$/.test(m.logo)) h = h.replace(/<span class="mtLogo"><b data-marka>[^<]*<\/b><i>LOGO<\/i><\/span>/g, `<img src="${esc(m.logo)}" alt="${esc(ad || 'Logo')}" style="height:100%;width:auto;max-width:220px;object-fit:contain">`);
+  return h;
+}
+
+// ---------- panel API: /themes (yetki: ana — yetki-api'de eşleşme yoksa varsayılan zaten 'ana') ----------
+const appDurum = async (env, k) => { try { return (await env.SIPARIS.get('app:' + k, 'json')) || null; } catch (e) { return null; } };
+const appAd = (k) => { const t = tanimlar().find((x) => x.key === k); return t ? t.ad : k; };
+const appAcik = (d) => !!(d && !d.kaldirildi && (d.aktif || (d.aktif === undefined && d.kurulu)));
+
+export async function havuzApi(req, env, p, j, opt = {}) {
+  if (!/^\/themes(\/|$)/.test(p)) return null;
+  const F = opt.F || {}, yerel = yerelTema(F);
+  const durum = (t) => t.id === yerel || paketli(F, t.id) ? 'secilebilir' : 'yakinda';
+  const log = async () => (await env.SIPARIS.get('site-tema-log', 'json')) || [];
+  const gov = async () => { try { return await req.json(); } catch (e) { return {}; } };
+  if (p === '/themes' && req.method === 'GET') {
+    const aktif = (await aktifTema(env, true)) || yerel, L = await log();
+    const temalar = await Promise.all(HAVUZ.map(async (t) => ({ ...t, durum: durum(t), aktif: t.id === aktif, yerel: t.id === yerel,
+      gerekli: await Promise.all(t.gerekli.map(async (k) => ({ key: k, ad: appAd(k), acik: appAcik(await appDurum(env, k)) }))),
+      onerilen: await Promise.all(t.onerilen.map(async (k) => ({ key: k, ad: appAd(k), acik: appAcik(await appDurum(env, k)) }))) })));
+    return j({ data: { aktif, yerel, temalar, gecmis: L.slice(0, 10).map((x) => ({ t: x.t, onceki: x.onceki, yeni: x.yeni, acilan: x.acilan || [] })) } });
+  }
+  if (p === '/themes/activate' && req.method === 'POST') {
+    const b = await gov(), t = TEMA(b.id); if (!t) return j({ hata: 'Tema bulunamadı.' }, 404);
+    if (durum(t) !== 'secilebilir') return j({ hata: 'Bu tema bu sitede henüz etkinleştirilemiyor.' }, 409);
+    const onceki = (await aktifTema(env, true)) || yerel; if (onceki === t.id) return j({ data: { aktif: t.id, acilan: [] } });
+    const ac = [...new Set([...t.gerekli, ...(Array.isArray(b.onerilen) ? b.onerilen.filter((k) => t.onerilen.includes(k)) : [])])], apps = {}, acilan = [];
+    for (const k of ac) { const d = await appDurum(env, k); if (appAcik(d)) continue; apps[k] = d; // kullanıcı ayarları korunur; yalnız kurulum/aktiflik
+      await env.SIPARIS.put('app:' + k, JSON.stringify({ ...(d || {}), kurulu: (d && d.kurulu) || new Date().toISOString(), aktif: true, kaldirildi: false })); acilan.push(k); }
+    let ftOnceki; if (t.id === 'matbaa') { ftOnceki = await env.SIPARIS.get('fteklif-ayar', 'json'); if (!(ftOnceki && ftOnceki.aktif === true)) await env.SIPARIS.put('fteklif-ayar', JSON.stringify({ ...(ftOnceki || {}), aktif: true })); } // Matbaa teması: Fiyat teklifi formu (varsayılan kapalı) açılır
+    if (t.id === yerel) await env.SIPARIS.delete('site-tema'); else await env.SIPARIS.put('site-tema', t.id);
+    const L = await log(); L.unshift({ t: new Date().toISOString(), onceki, yeni: t.id, apps, acilan, ...(ftOnceki !== undefined ? { ftOnceki } : {}) }); await env.SIPARIS.put('site-tema-log', JSON.stringify(L.slice(0, 20)));
+    C = null;
+    // önceki temanın açtığı ve yeni temanın gerektirmediği uygulamalar kapatılmaz; kullanıcıya sorulur
+    const eskiAcilan = [...new Set(L.slice(1).filter((x) => x.yeni === onceki).flatMap((x) => x.acilan || []))].filter((k) => !ac.includes(k) && !t.gerekli.includes(k));
+    const sor = []; for (const k of eskiAcilan) if (appAcik(await appDurum(env, k))) sor.push({ key: k, ad: appAd(k) });
+    return j({ data: { aktif: t.id, acilan: acilan.map((k) => ({ key: k, ad: appAd(k) })), sor } });
+  }
+  if (p === '/themes/rollback' && req.method === 'POST') { // son değişikliği geri al: önceki tema + (istenirse) uygulamaların önceki durumu
+    const b = await gov(), L = await log(), x = L[0]; if (!x) return j({ hata: 'Geri alınacak tema değişikliği yok.' }, 404);
+    if (x.onceki === yerel) await env.SIPARIS.delete('site-tema'); else await env.SIPARIS.put('site-tema', x.onceki);
+    const geri = [];
+    if (b.uygulamalar) for (const [k, d] of Object.entries(x.apps || {})) { if (d) await env.SIPARIS.put('app:' + k, JSON.stringify(d)); else await env.SIPARIS.delete('app:' + k); geri.push({ key: k, ad: appAd(k) }); }
+    if (b.uygulamalar && 'ftOnceki' in x) { if (x.ftOnceki) await env.SIPARIS.put('fteklif-ayar', JSON.stringify(x.ftOnceki)); else await env.SIPARIS.delete('fteklif-ayar'); geri.push({ key: 'fteklif', ad: 'Fiyat teklifi formu' }); }
+    L.shift(); await env.SIPARIS.put('site-tema-log', JSON.stringify(L)); C = null;
+    return j({ data: { aktif: x.onceki, geri } });
+  }
+  if (p === '/themes/apps-close' && req.method === 'POST') { // tema değişince sorulan uygulamaları kapat (kullanıcı onayıyla)
+    const b = await gov(), K = (Array.isArray(b.keys) ? b.keys : []).filter((k) => /^[a-z]{2,20}$/.test(k)).slice(0, 10), aktif = TEMA((await aktifTema(env, true)) || yerel), kapandi = [];
+    for (const k of K) { if (aktif && aktif.gerekli.includes(k)) continue; const d = await appDurum(env, k); if (!d) continue; await env.SIPARIS.put('app:' + k, JSON.stringify({ ...d, aktif: false })); kapandi.push(k); }
+    return j({ data: { kapandi } });
+  }
+  return j({ hata: 'bilinmeyen tema işlemi' }, 404);
+}
+
+// ---------- GEÇİCİ DEMO: /matbaa-demo ve /matbaa-demo/... (aktif temadan bağımsız, yalnız GET) ----------
+// Matbaa şablon setini örnek ürün yapılarıyla gösterir. Hiçbir KV yazılmaz; sipariş/ödeme/form gönderimi istemcide engellenir,
+// ödeme düğmesi yerine uyarı çıkar. Tüm sayfalar noindex. Kaldırmak için worker'daki tek satır silinir.
+const DEMO = '/matbaa-demo', AD_YER_DEMO = 'Firma Adı';
+const DEMO_SAYFA = { '': 'ana-sayfa', kategori: 'kategori', sepet: 'sepet', odeme: 'odeme', hesabim: 'hesabim', giris: 'giris', iletisim: 'iletisim', hakkimizda: 'hakkimizda',
+  blog: 'blog', 'teslimat-ve-iade': 'teslimat-ve-iade', 'mesafeli-satis-sozlesmesi': 'mesafeli-satis-sozlesmesi', 'gizlilik-politikasi': 'gizlilik-politikasi',
+  'on-bilgilendirme-formu': 'on-bilgilendirme-formu', 'teklif-iste': 'hakkimizda', urun: 'urun' };
+const DEMO_JS = `(function(){var D='${DEMO}';
+var ic=function(h){try{var u=new URL(h,location.href);if(u.origin!==location.origin)return null;var p=u.pathname;if(p===D||p.indexOf(D+'/')===0||/^\\/(g|api|tohumexpress-foto|urunbul)\\//.test(p)||/\\.(js|css|png|webp|jpg|svg|json|xml|txt|ico)$/.test(p))return null;return D+(p==='/'?'':p)+u.search+u.hash}catch(e){return null}};
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.target==='_blank')return;var y=ic(a.getAttribute('href'));if(y){e.preventDefault();location.href=y}},true);
+document.addEventListener('submit',function(e){var f=e.target,m=(f.getAttribute('method')||'get').toLowerCase();if(m!=='get'){e.preventDefault();if(!f.querySelector('.mtDemoUy')){var n=document.createElement('div');n.className='mtDemoUy';n.textContent='Demo — form gönderilmez.';f.appendChild(n)}return}var y=ic(f.getAttribute('action')||location.pathname);if(y){e.preventDefault();var q=new URLSearchParams(new FormData(f)).toString();location.href=y.split('?')[0]+(q?'?'+q:'')}},true);
+var of=window.fetch;window.fetch=function(u,o){var m=((o&&o.method)||'GET').toUpperCase(),s=String(u&&u.url||u);if(m==='GET'&&/\\/api\\/(teklif|popup|oyun|kampanya)/.test(s))return Promise.resolve(new Response('{"aktif":false}',{status:200,headers:{'Content-Type':'application/json'}}));if(m!=='GET'&&/\\/api\\//.test(s))return Promise.resolve(new Response(JSON.stringify({hata:'Demo — sipariş alınmaz, form gönderilmez.'}),{status:403,headers:{'Content-Type':'application/json'}}));return of.apply(this,arguments)};
+if(navigator.sendBeacon)navigator.sendBeacon=function(){return true};
+(function(){var X=XMLHttpRequest.prototype,oo=X.open,os=X.send;X.open=function(m,u){this.__d=String(m||'GET').toUpperCase()!=='GET'&&/\\/api\\//.test(String(u||''));return oo.apply(this,arguments)};X.send=function(){if(this.__d){var x=this;setTimeout(function(){Object.defineProperty(x,'status',{value:403});Object.defineProperty(x,'readyState',{value:4});Object.defineProperty(x,'responseText',{value:JSON.stringify({hata:'Demo — dosya yüklenmez.'})});if(x.onerror)x.onerror();if(x.onloadend)x.onloadend();try{x.dispatchEvent(new Event('error'))}catch(e){}},0);return}return os.apply(this,arguments)}})(); // demo: dosya yüklemesi (XHR) de gerçek uca gitmez
+addEventListener('DOMContentLoaded',function(){var b=document.getElementById('payBtn');if(b){var u=document.createElement('div');u.className='mtDemoUy';u.style.margin='16px 0 14px';u.textContent='Demo — bu ödeme sayfası yalnız tasarımı gösterir; sipariş ve ödeme alınmaz.';var mm=document.querySelector('main')||document.body;mm.insertBefore(u,mm.firstChild)}if(b){var n=document.createElement('div');n.className='mtDemoUy';n.textContent='Demo — sipariş alınmaz. Bu sayfa yalnız tasarımı göstermek içindir.';b.replaceWith(n)}
+document.querySelectorAll('.now2,.add2').forEach(function(x){if(x.classList.contains('now2'))x.style.display='none'})});
+})();`;
+const DEMO_CSS = '.mtDemoBant{position:sticky;top:0;z-index:60;background:#FF6B4A;color:#fff;text-align:center;font:600 13px/1.4 Inter,system-ui,sans-serif;padding:7px 12px}'
+  + '.mtDemoUy{background:#FFF0EC;border:1.5px solid #FF6B4A;color:#9a2f18;border-radius:12px;padding:14px 16px;font-weight:700;text-align:center;margin-top:16px;max-width:none}'
+  + 'main>.mtDemoUy:first-child{max-width:none;margin:16px 0 14px}.card .pr .mtOr{display:none!important}'
+  + '#waBtn,.ship,#ship{display:none!important}';
+// demo içindeki bağlantılar /matbaa-demo altında kalır (varlık, /g/ ve /api/ yolları olduğu gibi)
+function demoYol(h) {
+  return h.replace(/href="\/(?!matbaa-demo|g\/|api\/|tohumexpress-foto\/|urunbul\/|tv-|[A-Za-z0-9_.-]+\.(?:js|css|png|webp|jpg|svg|json|xml|txt|ico)")/g, 'href="' + DEMO + '/')
+    .replace(/href="tohumexpress-urun\.html\?u=/g, 'href="' + DEMO + '/urun?u=').replace(/href="tohumexpress-ana-sayfa\.html"/g, 'href="' + DEMO + '"').replace(/href="tohumexpress-([a-z-]+)\.html/g, 'href="' + DEMO + '/$1')
+    .replace(/(['"`])\/(kategori|sepet|odeme|hesabim|giris|iletisim|hakkimizda|blog|teklif-iste)(?=[?'"`#\/])/g, '$1' + DEMO + '/$2')
+    .replace(/location\.pathname/g, '__dp');
+}
+// demoda sitenin gerçek iletişim ve unvan bilgileri yerine yer tutucular
+function demoIletisim(h) {
+  const R = [[/\[FİRMA UNVANI\]/g, '[Firma unvanı]'],
+    [/\[FİRMA ADRESİ\]/g, '[Adres]'],
+    [/info@ornek-magaza\.com/g, '[E-posta]'], [/0500 000 00 00/g, '[Telefon]'], [/(?:https:\/\/)?wa\.me\/905000000000[^"']*/g, '#'], [/tel:\+?9?0?5000000000/g, '#'], [/mailto:\[E-posta\]/g, '#']];
+  for (const [a, b] of R) h = h.replace(a, b); return h;
+}
+// hazır şablon + açıkça "örnek" fiyatlar (yalnız demo; KV'ye yazılmaz)
+const ORNEK_FIYAT = (adet, i = 0) => Math.round((120 + i * 330) + (0.95 / (1 + i * 0.9)) * Math.pow(adet, 0.93));
+const ORNEK_KAT = (k) => { let h = 0; for (const c of String(k)) h = (h * 31 + c.charCodeAt(0)) % 997; return 0.75 + (h % 11) / 10; }; // şablona göre çeşitlenen örnek fiyat
+function demoSab(k) {
+  const x = HAZIR[k]; if (!x) return null; const v = JSON.parse(JSON.stringify(x.s));
+  (v.kademeler || []).forEach((r) => { if (r.fiyat == null) r.fiyat = Math.round(ORNEK_FIYAT(r.adet) * ORNEK_KAT(k)); });
+  if (v.fiyat_tablosu) Object.values(v.fiyat_tablosu.satirlar || {}).forEach((L, i) => L.forEach((r) => { if (r.fiyat == null) r.fiyat = Math.round(ORNEK_FIYAT(r.adet, i) * ORNEK_KAT(k)); }));
+  if (v.mod === 'm2') v.m2 = { ...(v.m2 || {}), fiyat: (v.m2 && v.m2.fiyat) || 180 };
+  v.tasarim = { acik: true, tip: 'sabit', ucret: 250, aciklama: 'Tasarımınızı bizim hazırlamamızı isterseniz (örnek ücret).' };
+  const r = sablonAl(v); return r && r.s ? r.s : null;
+}
+function demoKademe(sab) {
+  let adet = null, fiyat = null;
+  if (sab.fiyat_tablosu) { const L = Object.values(sab.fiyat_tablosu.satirlar || {}).flat(); for (const r of L) if (adet == null || r.adet < adet || (r.adet === adet && r.fiyat < fiyat)) { adet = r.adet; fiyat = r.fiyat; } }
+  else if ((sab.kademeler || []).length) { adet = sab.kademeler[0].adet; fiyat = sab.kademeler[0].fiyat; }
+  else if (sab.mod === 'm2') { adet = 1; fiyat = null; }
+  const su = (sab.secenekler || []).find((g) => g.id === 'sure'), gun = su ? Math.min(...su.degerler.map((d) => d.gun ?? 3)) : sab.sure_gun ?? 3;
+  return [adet || 1, fiyat, gun, 1];
+}
+export async function demoYanit(req, env, url, F, opt = {}) {
+  const yol = decodeURIComponent(url.pathname).replace(/\/+$/, '');
+  if (yol !== DEMO && !yol.startsWith(DEMO + '/')) return null;
+  if (req.method !== 'GET' && req.method !== 'HEAD') return new Response('Demo: yalnız görüntüleme', { status: 405 });
+  const alt = yol.slice(DEMO.length + 1), ilk = alt.split('/')[0];
+  if (ilk === 'baski.js') return new Response(demoYol(BASKI_JS), { headers: { 'Content-Type': 'application/javascript; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' } });
+  let sayfa = Object.hasOwn(DEMO_SAYFA, ilk) ? DEMO_SAYFA[ilk] : /^[a-z0-9-]{2,120}$/.test(ilk) ? 'urun' : null;
+  const f = sayfa && F['/~matbaa/tohumexpress-' + sayfa + '.html'];
+  const bas = { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' };
+  if (!f) return new Response('<!doctype html><meta name="robots" content="noindex,nofollow"><p>Demo sayfası bulunamadı. <a href="' + DEMO + '">Demo ana sayfa</a></p>', { status: 404, headers: bas });
+  let h = f[2];
+  if (ilk === 'teklif-iste') h = teklifDemoSayfa(h, opt.magaza || {}, AD_YER_DEMO); // gerçek teklif formu (gönderim demoda engelli)
+  // örnek ürün yapıları (fiyat/görsel yok): sayfanın canlı katman biçiminde
+  let L = []; try { L = JSON.parse((F['/~matbaa/ornek-urunler.json'] || [])[2] || '[]'); } catch (e) {}
+  const yer = url.origin + '/tohumexpress-foto/mt-yer.webp', C = {};
+  for (const u of L) if (u && /^[a-z0-9-]{2,120}$/.test(u.slug || '')) C[u.slug] = { yeni: true, ad: String(u.ad || u.slug).slice(0, 140), marka: 'Örnek ürün', fiyat: 0, stok: 1, img: yer, kategori: /^[a-z0-9-]{2,60}$/.test(u.kat || '') ? u.kat : 'pompa', alt: u.alt_ad ? [String(u.alt_ad).slice(0, 80)] : undefined,  aciklama: esc(String(u.kisa || '')).slice(0, 400) };
+  if (sayfa === 'urun') { const sl = String(ilk === 'urun' ? url.searchParams.get('u') || '' : ilk).split('|')[0]; if (!C[sl]) return new Response('<!doctype html><meta name="robots" content="noindex,nofollow"><p>Demo ürünü bulunamadı. <a href="' + DEMO + '/kategori">Örnek ürünler</a></p>', { status: 404, headers: bas }); }
+  const SB = {}, MK = {}; for (const u of L) { const sb = C[u.slug] && demoSab(u.sablon); if (!sb) continue; SB[u.slug] = sb; MK[u.slug] = demoKademe(sb); }
+  h = h.replace(/<script>window\.CANLI=[\s\S]*?<\/script>/g, '');
+  h = demoYol(demoIletisim(h));
+  const DS = {}, MS = {}, MB = {}; for (const [k, v] of Object.entries(C)) { DS[k] = '<p>' + v.aciklama + '</p><p>Bu bir örnek üründür; ebat, malzeme, adet ve fiyat bilgileri mağaza tarafından eklenecektir.</p>'; MS[k] = v.aciklama; MB[k] = v.ad; }
+  const js = (o) => JSON.stringify(o).replace(/</g, '\\u003c');
+  h = h.replace('__YALL__', '{}').replace('__DESC__', js(DS)).replace('__METAB__', js(MB)).replace('__META__', js(MS));
+  h = markaDoldur(h, url, opt.magaza || {});
+  let bas2 = '';
+  if (sayfa === 'urun') { const sl = String(ilk === 'urun' ? url.searchParams.get('u') || '' : ilk).split('|')[0], sab = SB[sl];
+    if (sab) { const A = BASKI_VARS; bas2 = '<script>window.TE_BASKI=' + JSON.stringify({ s: sl, sab, o: A.ozellik, acil_yuzde: A.acil_yuzde, acil_gun: A.acil_gun, sure: A.sure_gun, tatil: [], max: 20, tasma: A.tasma_notu, tb: A.teklif_baslik, kesim: '14:00', kdv: { g: 'dahil', anahtar: true, oran: 20 }, oran: 1 }).replace(/</g, '\\u003c') + ';</script><script src="' + DEMO + '/baski.js" defer></script>'; } }
+  const ek = '<meta name="robots" content="noindex,nofollow"><script>var __dp=location.pathname.replace(/^\\/matbaa-demo(?=\\/|$)/,"")||"/";window.CANLI=' + JSON.stringify(C).replace(/</g, '\\u003c') + ';window.MT_KADEME=' + JSON.stringify(MK) + ';' + DEMO_JS + '</script><style>' + DEMO_CSS + '</style>' + bas2;
+  h = h.replace(/<meta name="robots"[^>]*>/gi, '').replace('<head>', '<head>' + ek);
+  h = h.replace(/<body([^>]*)>/, '<body$1><div class="mtDemoBant">Matbaa ve Promosyon teması · tasarım önizlemesi (demo) — fiyatlar örnektir, sipariş alınmaz</div>');
+  return new Response(req.method === 'HEAD' ? null : h, { headers: bas });
+}

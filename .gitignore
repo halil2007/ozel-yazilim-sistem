@@ -1,0 +1,23 @@
+# Gizli ve yerel ayarlar (asla depoya girmez)
+.env
+.env.*
+!.env.ornek
+.dev.vars
+*.pem
+*.key
+
+# Yerel çalışma
+node_modules/
+.wrangler/
+__pycache__/
+*.pyc
+yerel-gecici/
+deneme/
+worker.mjs
+
+# Dışa aktarılan / müşteriye ait veri (depoya koymayın)
+veri/tohumexpress/aktarim/
+*.csv
+*.xlsx
+yedek/
+kv-yedek/
