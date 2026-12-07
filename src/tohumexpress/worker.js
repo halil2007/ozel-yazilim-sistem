@@ -40,7 +40,7 @@ import { DIJITAL_JS } from './dijital-site.js';
 import { KUR_JS } from './kur-site.js';
 import { modaPublic, modaPanel, modaStokBildir, modaAyar, MODA_TANIM } from './moda.js';
 import { MODA_JS } from './moda-site.js';
-import { urunbulYanit, urunbulApi, urunbulHtml, urunbulOnizleme, URUNBUL_OZEL_JS, urunbulVeriHesapla, urunbulAyar, URUNBUL_TANIM } from './urunbul.js';
+import { urunbulYanit, urunbulApi, urunbulHtml, urunbulOnizleme, URUNBUL_OZEL_JS, urunbulVeriHesapla, urunbulCanliHarita, urunbulAyar, URUNBUL_TANIM } from './urunbul.js';
 import { uyg2Public, uyg2Panel, uyg2Durum, bayilikAcik, bayilikIcerik, adetAyar, sssAcik, sssIcerik, soruLd, tanimEkle } from './uygulama-ek.js';
 import { UYG2_JS } from './uygulama-ek-site.js';
 import { magazaApi, magazaAyar, magazaUygula } from './magaza.js';
@@ -384,7 +384,7 @@ async function isle(req, env, ctx) {
     const foto = p.startsWith('/tohumexpress-foto/') || /^\/tv-[a-f0-9]{12}\.js$/.test(p); // ortak veri dosyası adı içeriğe göre değişir: uzun önbellek
     const h = { ...robots(p), 'Cache-Control': foto ? 'public, max-age=2592000, immutable' : p.startsWith('/urunbul/') ? 'public, max-age=600' : panelAcik ? 'no-store' : 'public, max-age=0, must-revalidate', ...(panelAcik ? { 'X-Robots-Tag': 'noindex, nofollow', 'X-Frame-Options': 'DENY' } : {}) };
     if (!f || p === '/tohumexpress-bulunamadi.html') return bulunamadi();
-    if (p === '/urunbul/menu.json' || p === '/urunbul/products.json') { let KC = null; if (p === '/urunbul/products.json') { try { KC = await katalogOku(env); } catch (e) {} } return urunbulYanit(env, p, f[2], h, { urunlerStr: F['/urunbul/products.json'] && F['/urunbul/products.json'][2], canli: KC ? (sl) => urunDisa(sl, BASE, KC) : null }); }
+    if (p === '/urunbul/menu.json' || p === '/urunbul/products.json') { let CM = null; if (p === '/urunbul/products.json' && env.SIPARIS) { try { CM = await urunbulCanliHarita(env, f[2], () => katalogOku(env), (sl, K) => urunDisa(sl, BASE, K)); } catch (e) {} } return urunbulYanit(env, p, f[2], h, { urunlerStr: F['/urunbul/products.json'] && F['/urunbul/products.json'][2], canli: CM ? (sl) => CM[sl] || null : null }); }
     if (f[1]) return new Response(bin(f[2]), { headers: { ...h, 'Content-Type': f[0] } });
     let govde = f[2];
     if (p === '/tohumexpress-blog.html') govde = await blogListe(env, govde);
