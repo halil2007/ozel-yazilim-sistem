@@ -133,13 +133,13 @@ const SIP = {
   musteri: { ad: 'Şükrü Ali Çağlayan', tel: '5051112233', eposta: ' Musteri@Ornek.com ' },
   teslimat: { ad: 'Şükrü Ali Çağlayan', il: 'İstanbul', ilce: 'Çatalca', posta_kodu: '34540' },
   kalemler: [{ anahtar: 'fide-toprak|10 Lt', adet: 2, birim: 399, varyant_id: null, sku: 'HG-FT-10' }, { anahtar: 'domates-tohumu', adet: 1, birim: 245, varyant_id: '11111111-1111-1111-1111-111111111111' }, { anahtar: 'kimliksiz-cok|1 Kg', adet: 1, birim: 100, iptal: 1 }],
-  olcum: { izin: true, ip: '1.2.3.4', ua: 'UA', fbp: 'fb.1.1.2', fbc: null }, oturum: { ilk: 'https://tohumexpress.com/?utm_source=ig&fbclid=IwAR0abc-_x', sure: 600 },
+  olcum: { izin: true, ip: '1.2.3.4', ua: 'UA', fbp: 'fb.1.1.2', fbc: null }, oturum: { ilk: 'https://ornek-magaza.com/?utm_source=ig&fbclid=IwAR0abc-_x', sure: 600 },
 };
 
 test('Conversions API gövdesi: ad/soyad, şehir, ülke, external_id, fbclid → fbc, akış kimlikleri', async () => {
-  const g = await metaGovde(SIP, 'https://tohumexpress.com', { 'fide-toprak|10 Lt': 'HG-FT-10' });
+  const g = await metaGovde(SIP, 'https://ornek-magaza.com', { 'fide-toprak|10 Lt': 'HG-FT-10' });
   const d = g.data[0], u = d.user_data;
-  assert.equal(d.event_name, 'Purchase'); assert.equal(d.event_id, 'sip-10601'); assert.equal(d.event_source_url, 'https://tohumexpress.com/odeme'); assert.equal(d.action_source, 'website');
+  assert.equal(d.event_name, 'Purchase'); assert.equal(d.event_id, 'sip-10601'); assert.equal(d.event_source_url, 'https://ornek-magaza.com/odeme'); assert.equal(d.action_source, 'website');
   assert.deepEqual(u.em, [h('musteri@ornek.com')]); assert.deepEqual(u.ph, [h('905051112233')]);
   assert.deepEqual(u.fn, [h('sukruali')]); assert.deepEqual(u.ln, [h('caglayan')]); assert.deepEqual(u.ct, [h('istanbul')]); assert.deepEqual(u.zp, [h('34540')]);
   assert.deepEqual(u.country, [h('tr')]); assert.deepEqual(u.external_id, [h('musteri@ornek.com')]);
@@ -159,11 +159,11 @@ test('olcumSatis: kayıtlı kaynakla akış kimliği gider; test satışı akı�
   try {
     const env = kvEnv({ meta_pixel: '1234567890', meta_token: 'x'.repeat(50) }); await olcumAyar(env, true);
     olcumKimlikKaynagi(async (e, L) => akisKimlikleri(BASE, K, L));
-    await olcumSatis(env, SIP, 'https://tohumexpress.com');
+    await olcumSatis(env, SIP, 'https://ornek-magaza.com');
     assert.equal(gid.length, 1); assert.match(gid[0][0], /graph\.facebook\.com\/v21\.0\/1234567890\/events/);
     assert.deepEqual(gid[0][1].data[0].custom_data.content_ids, ['HG-FT-10', '11111111-1111-1111-1111-111111111111']);
-    await olcumSatis(env, { no: 'TEST1', tarih: new Date().toISOString(), toplam: 1, kargo: 0, kalemler: [{ anahtar: 'test', ad: 'Test', adet: 1, birim: 1 }], musteri: {}, olcum: { izin: true } }, 'https://tohumexpress.com', 'TEST123');
+    await olcumSatis(env, { no: 'TEST1', tarih: new Date().toISOString(), toplam: 1, kargo: 0, kalemler: [{ anahtar: 'test', ad: 'Test', adet: 1, birim: 1 }], musteri: {}, olcum: { izin: true } }, 'https://ornek-magaza.com', 'TEST123');
     assert.equal(gid[1][1].test_event_code, 'TEST123'); assert.deepEqual(gid[1][1].data[0].custom_data.content_ids, ['test']);
-    await olcumSatis(env, { ...SIP, olcum: { izin: false } }, 'https://tohumexpress.com'); assert.equal(gid.length, 2); // reddeden müşteri: gönderilmez
+    await olcumSatis(env, { ...SIP, olcum: { izin: false } }, 'https://ornek-magaza.com'); assert.equal(gid.length, 2); // reddeden müşteri: gönderilmez
   } finally { globalThis.fetch = fetch0; olcumKimlikKaynagi(null); }
 });

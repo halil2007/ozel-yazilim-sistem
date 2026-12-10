@@ -245,10 +245,11 @@
   .badge.out { background: #6b6b6b; }
   .card .bd { padding: 14px 16px 16px; display: flex; flex-direction: column; flex: 1; }
   .card .br { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--g-l); min-height: 18px; }
-  .card h3 { font-size: 14.5px; font-weight: 600; line-height: 1.35; margin: 4px 0 10px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 39px; }
+  .card h3 { font-size: 14.5px; font-weight: 600; line-height: 1.35; margin: 4px 0 10px; min-height: 39px; }
   .card .pr { margin-top: auto; display: flex; align-items: baseline; gap: 4px; margin-bottom: 12px; }
   .card .pr b { font-size: 18px; color: var(--g-dd); }
   .card .pr s { color: #9a9a9a; font-size: 13px; margin-left: 6px; }
+  .card .pr { flex-wrap: wrap; row-gap: 0; min-width: 0; } .card .pr b, .card .pr small, .card .pr s { white-space: nowrap; } /* uzun adlı/varyantlı kartta fiyat taşmasın: eski fiyat alt satıra iner */
   .card .add { width: 100%; height: 42px; border-radius: 12px; border: 0; background: var(--g); color: #fff; font-weight: 600; font-size: 14px; display: flex; align-items: center; justify-content: center; gap: 6px; }
   .card .add:hover { background: var(--g-d); }
   .card .add svg { width: 18px; height: 18px; }
@@ -550,7 +551,7 @@
   @media (max-width: 1023px) { .hizli { left: 12px; bottom: 84px; gap: 8px; } .hizli a { width: 46px; height: 46px; } .hizli svg { width: 23px; height: 23px; } }
   .ust-nav .mcs { background: #f6f8f5; border-radius: 16px; padding: 16px; display: grid; gap: 10px; align-content: start; } .ust-nav .mt { font-size: 12px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
   .ust-nav .mc { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; align-items: center; color: var(--ink); font-size: 13.5px; font-weight: 600; line-height: 1.3; } .ust-nav .mc img { width: 56px; height: 56px; object-fit: contain; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
-  .ust-nav .mc span { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; } .ust-nav .mc b { display: block; color: var(--g); margin-top: 2px; }
+  .ust-nav .mc span { } .ust-nav .mc b { display: block; color: var(--g); margin-top: 2px; }
   .ust-nav .mtum { display: flex; justify-content: center; align-items: center; min-height: 44px; border-radius: 12px; background: var(--g); color: #fff; font-weight: 700; font-size: 14px; margin-top: 4px; }
   header.top .acts { gap: 6px; } header.top .acts a span { display: none; } header.top .acts a, header.top .ara-ac { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; position: relative; color: var(--ink); background: none; border: 0; cursor: pointer; }
   header.top .acts a:hover, header.top .ara-ac:hover { background: var(--g-s); } header.top .acts svg, header.top .ara-ac svg { width: 24px; height: 24px; } header.top .acts .cnt { position: absolute; top: 2px; right: 0; }
@@ -782,7 +783,7 @@ nav.cats ul { overflow-x: auto; scrollbar-width: none; } nav.cats a { white-spac
 <!-- GA4_BAS --><script data-ga4>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); }
 (function () { var c = null; try { c = localStorage.getItem('te_cerez'); } catch (e) {} var k = c === 'red' ? 'denied' : 'granted'; // kullanıcı kararı: ölçüm varsayılan açık, reddedince durur ve çerezler silinir
   gtag('consent', 'default', { analytics_storage: k, ad_storage: k, ad_user_data: k, ad_personalization: k, functionality_storage: 'granted', security_storage: 'granted', wait_for_update: 500 }); })();
-if (/(^|\.)ornek-magaza\.com$/.test(location.hostname)) { var g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX'; document.head.appendChild(g); }
+if (/(^|\.)tohumexpress\.com$/.test(location.hostname)) { var g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX'; document.head.appendChild(g); }
 gtag('js', new Date()); gtag('config', 'G-XXXXXXXXXX');
 window.teGA = function (ev, p) { try { gtag('event', ev, Object.assign({ currency: 'TRY' }, p)); } catch (e) {} };
 window.teKalem = function (k, n) { var u = (window.URUN || {})[k] || (typeof URUN !== 'undefined' ? URUN[k] : null); if (!u) return null; var p = String(k).split('|'); return { item_id: p[0], item_name: u[0], item_brand: u[1] || undefined, item_variant: p[1] || undefined, price: u[2], quantity: n || 1 }; };</script><!-- GA4_SON -->
@@ -889,7 +890,7 @@ window.teKalem = function (k, n) { var u = (window.URUN || {})[k] || (typeof URU
       </div>
       <label class="opt" style="border-top:1px solid var(--line)"><input type="radio" name="od" value="eft" checked><div><b>Havale / EFT</b><small>Hesap bilgileri aşağıda; sipariş onay e-postasında da yer alır.</small></div></label>
       <div class="eftbox"><div style="border:1px solid var(--line);border-radius:12px;background:#fff;padding:12px 14px;display:grid;gap:8px;color:var(--ink)">
-        <div><small style="display:block;color:var(--muted);font-size:12.5px">Hesap adı</small><b style="font-size:14.5px">[FİRMA UNVANI]</b></div>
+        <div><small style="display:block;color:var(--muted);font-size:12.5px">Hesap adı</small><b style="font-size:14.5px">FİRMA UNVANI</b></div>
         <div style="display:flex;align-items:end;gap:10px;flex-wrap:wrap"><div style="flex:1;min-width:0"><small style="display:block;color:var(--muted);font-size:12.5px">IBAN</small><b style="font-family:ui-monospace,monospace;font-size:15px;letter-spacing:.02em;word-break:break-all" id="ibanT">TR00 0000 0000 0000 0000 0000 00</b></div><button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText('TR000000000000000000000000');this.textContent='Kopyalandı ✓'" style="border:1.5px solid var(--g);color:var(--g);background:#fff;border-radius:10px;padding:7px 12px;font-weight:700;font-size:13px;cursor:pointer">IBAN'ı kopyala</button></div></div>
        <p style="margin:10px 0 0;background:#fff8e6;border:1px solid #f3dfb0;color:#7a5a00;border-radius:10px;padding:10px 12px"><b>Önemli:</b> Havale/EFT yaparken <b>açıklama kısmına sipariş numaranızı yazın.</b> Sipariş numaranız, siparişi oluşturduğunuzda ekranda gösterilir.</p><p style="margin:8px 0 0">Siparişiniz, ödemeniz hesabımıza ulaştığında hazırlanmaya başlar; 48 saat içinde ödenmeyen sipariş iptal edilir.</p></div>
      </div>
@@ -996,7 +997,7 @@ const HS_CSS = `#hs{position:fixed;inset:0;z-index:10000;display:none;align-item
 #hs .k{position:relative;background:#fff;border-radius:22px;width:min(920px,100%);max-height:calc(100vh - 40px);overflow:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);box-shadow:0 30px 80px rgba(0,0,0,.3);animation:hsA .22s ease}
 @keyframes hsA{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
 #hs .g{background:#f6f7f3;display:flex;align-items:center;justify-content:center;padding:26px;position:relative;min-height:340px}#hs .g img{width:100%;max-height:420px;object-fit:contain;transition:opacity .15s}
-#hs .ok{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;cursor:pointer;font-size:20px;color:var(--ink)}#hs .ok.s{left:12px}#hs .ok.d{right:12px}
+#hs .ok{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;cursor:pointer;font-size:20px;color:var(--ink)}#hs .ok.s{left:12px}#hs .ok.d{right:12px}#hs .ok[hidden]{display:none}
 #hs .i{padding:30px 28px 26px;display:flex;flex-direction:column;gap:14px}#hs .x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#f1f3ef;font-size:22px;cursor:pointer;z-index:2;color:var(--ink)}
 #hs .mk{font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--g)}#hs h3{margin:0;font-size:21px;line-height:1.3;color:var(--g-dd);padding-right:40px}
 #hs .fy{display:flex;align-items:baseline;gap:10px}#hs .fy b{font-size:26px;color:var(--ink)}#hs .fy s{color:var(--muted);font-size:15px}#hs .fy .ind{background:#fdecea;color:#b42318;font-weight:700;font-size:12.5px;border-radius:999px;padding:3px 9px}
@@ -1018,7 +1019,8 @@ function hizliSec(s) {
     w.addEventListener('click', (e) => { if (e.target === w || e.target.closest('.x') || e.target.closest('[data-devam]')) hsKapat(); });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && w.classList.contains('on')) hsKapat(); }); }
   const para = (n) => n.toLocaleString('tr-TR', { minimumFractionDigits: 0, maximumFractionDigits: 2 }) + ' TL';
-  const gal = (o.g && o.g.length ? o.g : [u[5]]).map((x) => IMG(x));
+  const galT = (typeof GAL !== 'undefined' && GAL[s]) || Object.values(window.__TV || {}).map((x) => x && !Array.isArray(x) && typeof x === 'object' && Array.isArray(x[s]) && x[s].length && x[s].every((y) => typeof y === 'string' && /\.(webp|jpe?g|png)$/.test(y)) ? x[s] : null).find(Boolean); // ürünün tüm görselleri (ortak veri: GAL)
+  const gal = [...new Set((o.g && o.g.length ? o.g : galT && galT.length ? galT : [u[5]]).map((x) => IMG(x)))];
   let sec = o.v.findIndex((x) => x[3]); if (sec < 0) sec = 0; let adet = 1, gi = 0, gorsel = null;
   w.className = 'on';
   w.innerHTML = `<div class="k"><button class="x" aria-label="Kapat">×</button><div class="g"><img alt=""><button class="ok s" aria-label="Önceki görsel">‹</button><button class="ok d" aria-label="Sonraki görsel">›</button></div>
@@ -1033,6 +1035,7 @@ function hizliSec(s) {
   $('.ad').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; adet = Math.max(1, Math.min(99, adet + +b.dataset.a)); ciz(); };
   const kay = (d) => { gi = (gi + d + gal.length) % gal.length; gorsel = gal[gi]; ciz(); };
   $('.ok.s').onclick = () => kay(-1); $('.ok.d').onclick = () => kay(1);
+  { let x0 = null; const g = $('.g'); g.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true }); g.addEventListener('touchend', (e) => { if (x0 === null || gal.length < 2) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 40) kay(dx < 0 ? 1 : -1); }, { passive: true }); } // telefonda parmakla kaydırma
   if (gal.length < 2) w.querySelectorAll('.ok').forEach((b) => b.hidden = true);
   $('.ekle').onclick = () => { const v = o.v[sec]; hsKapat(); sepeteKoy(s + '|' + v[0], adet, 'bildirim'); };
   ciz(); document.documentElement.style.overflow = 'hidden'; setTimeout(() => $('.ekle').focus(), 50);
@@ -1067,11 +1070,72 @@ const FALT = {"beyaz-lahana-fidesi-6-adet":"Sebze Fideleri","pak-choi-fidesi-6-a
 const TP = { PF: 'hg-premium-fide-topragi', FT: 'hg-fide-topragi', SAS: 'fide-sasirtma-topragi', POT: 'klasmann-potgrond-h-70-litre-ithal-fide-torfu', SST: 'solucan-gubreli-sebze-topragi', BV: 'hg-bol-verimli-sebze-topragi', CIL: 'hg-cilek-topragi', ARO: 'hg-aromatik-bitkiler-icin-saksi-topragi', CK: 'cim-kapama-topragi-leonarditli-formul', TAB: 'hindistan-cevizi-torfu-tablet-cocopeat-12-adet', COC: 'kullanima-hazir-cocopeat-torfu', COC5: 'cocopeat-hindistan-cevizi-torfu-5-kg', PER: 'tarim-perliti', VER: 'hg-vermikulit', LEO: 'leonardit-organik-toprak-duzenleyici', KSG: 'hasturk-kati-solucan-gubresi', SSG: 'hasturk-sivi-solucan-gubresi' };
 const TPS = new Set(Object.values(TP));
 const FIDELI = /domates|biber|patl[ıi]can|lahana|brokoli|karnabahar|marul|kereviz|p[ıi]rasa|enginar|kabak|h[ıi]yar|salatal[ıi]k|karpuz|kavun|bamya|alaba[sş]|kuşkonmaz|kuskonmaz/i;
+// Aromatik fideler (saksı/aromatik toprağı); marul, pazı, hindiba gibi yapraklı sebze fideleri sebze toprağına gider
+const AROMA_FIDE = /nane|maydanoz|dereotu|adacayi|itir|feslegen|reyhan|kekik|biberiye|rezene/;
+const KARISIM = 'kendi-toprak-karisimini-olustur';
+// EK_TUR: ekipman, halk sağlığı (haşere), bitki besini, özel toprak ve katkılar. Yalnız kategori, alt kategori (CANLI.alt) ve ürün adındaki
+// anahtar kelimeye dayalı açık kurallar; eşleşme yoksa öneri yok (kutu gizlenir).
+const TM_ALT = {}; Object.entries((typeof window !== 'undefined' && window.CANLI) || {}).forEach(([s, c]) => { if (Array.isArray(c.alt) && c.alt.length) TM_ALT[s] = c.alt; });
+const tmAltVar = (s, a) => (TM_ALT[s] || []).includes(a);
+const tmAd = (s) => String(URUN[s] ? URUN[s][0] : '').toLocaleLowerCase('tr');
+// Ürün ailesi: aynı ürünün başka boyutu (addaki ilk ölçüye kadar olan kısım; "İnsektisit Plus 500 Ml" = "İnsektisit Plus 1 Lt")
+const tmAile = (s) => { const w = tmAd(s).replace(/ı/g, 'i').split(/\s[|+(]|\s-\s/)[0].replace(/[^a-z0-9çğöşü]+/g, ' ').trim().split(' '); const i = w.findIndex((x) => /^\d/.test(x)); return (i >= 2 ? w.slice(0, i) : w.filter((x) => !/^\d/.test(x) && !/^(lt|l|ml|gr|g|kg|litre|adet|cm|mm|m|x)$/.test(x))).join(' '); };
+const tmAyniAile = (a, b) => { if (a === b) return true; const x = tmAile(a), y = tmAile(b); return x === y || (/ /.test(x) && y.startsWith(x + ' ')) || (/ /.test(y) && x.startsWith(y + ' ')); };
+const tmGizli = (s) => typeof window !== 'undefined' && window.GIZLI_U && window.GIZLI_U[s];
+const tmHepsi = (f) => Object.keys(URUN).filter((x) => !tmGizli(x) && f(x));
+const tmEkTur = (s) => {
+  const k = KAT_C[s], a = tmAd(s);
+  if (k === 'hasere') return tmAltVar(s, 'Fare İlaçları') || /fare/.test(a) ? 'hasere-fare' : 'hasere';
+  if (k === 'ekipman') return tmAltVar(s, 'İlaçlama Pompası Yedek Parçası') || /yedek parça/.test(a) ? 'pompa-parca' : tmAltVar(s, 'İlaçlama Pompaları') || /pompa|püskürtücü|pulverizatör/.test(a) ? 'pompa' : tmAltVar(s, 'Sulama Malzemeleri') || /hortum|sulama/.test(a) ? 'sulama' : 'elaleti';
+  if (/çimlendirme toprağı/.test(a) && !TPS.has(s)) return 'toprak:PF';
+  if (!URUN[s] || TPS.has(s) || FALT[s] || s === KARISIM || /tohum/.test(a) || (k && !/toprak|gubre/.test(k))) return '';
+  if (/biochar|humik|humix|solucan gübresi(?!.*(toprağı|torf|cocopeat))/.test(a)) return 'toprak:KSG';
+  if (/düzenleyici|torf|perlit|vermik|cocopeat|kokopit|coco|pomza|bilye|hidroton|taş/.test(a) && !/toprağı/.test(a)) return 'katki';
+  if (/toprağı|toprak/.test(a)) return 'toprak-ozel';
+  if (/besin/.test(a)) return 'besin';
+  return /gübre|sprey|boncuk|parlatıcı|set/.test(a) || k ? 'bakim' : '';
+};
+// Bitki grupları: besin adı ↔ toprak adı (orkide besini → orkide toprağı …)
+const TM_BITKI = [[/orkide/, /orkide/], [/kaktüs|sukulent|cactus/, /kaktüs|sukulent|aloe|paşa kılıcı/], [/yeşil yapraklı|salon|evergreen/, /salon|monstera|benjamin|sarmaşı|difenbahya|para ağacı|şeflera|fil kulağı|ejder|yuka|kauçuk|areka|pilea|zamia|dua çiçeği|barış çiçeği/], [/çiçekli|petal/, /çiçe|menekşe|sardunya|begonvil|antoryum|yasemin|hibiscus|gül/], [/genel|tüm bitkiler/, /genel|saksı toprağı|bitki toprağı/]];
+const tmSivi = (s) => /konsantre|\d+([.,]\d+)?\s*(lt|litre)\b/.test(tmAd(s)) && !/sprey|kovucu|set|paket/.test(tmAd(s));
+const tmElPompa = () => tmHepsi((x) => KAT_C[x] === 'ekipman' && (tmAltVar(x, 'El Tipi İlaçlama Pompası') || /el tipi|püskürtücü/.test(tmAd(x))) && !/şarjlı|akülü|köpük/.test(tmAd(x))).sort((a, b) => (/\b2 lt\b/.test(tmAd(b)) - /\b2 lt\b/.test(tmAd(a))) || (URUN[b][4] - URUN[a][4]) || URUN[a][2] - URUN[b][2]);
+const tmHasAlt = (s) => (TM_ALT[s] || []).filter((x) => x !== 'Böcek İlaçları');
+const tmAyniHedef = (s) => { const A = tmHasAlt(s); return tmHepsi((x) => KAT_C[x] === 'hasere' && !tmAyniAile(x, s) && !/set|paket/.test(tmAd(x)) && tmHasAlt(x).some((y) => A.includes(y))).map((x) => [x, tmHasAlt(x).filter((y) => A.includes(y)).length + (/jel|gel|yem|toz|blok|pasta|tane/.test(tmAd(x)) ? 0.5 : 0)]).sort((a, b) => b[1] - a[1]).map((x) => x[0]); };
+const tmPompaIlac = () => tmHepsi((x) => KAT_C[x] === 'hasere' && tmSivi(x)).sort((a, b) => (/konsantre/.test(tmAd(b)) - /konsantre/.test(tmAd(a))) || URUN[a][2] - URUN[b][2]);
+const tmParcalar = () => tmHepsi((x) => tmEkTur(x) === 'pompa-parca');
+const tmParcaUyum = (x) => /^(uzman|pomsan|delta)\b/.test(tmAd(x)) && tmEkTur(x) === 'pompa' && !tmAltVar(x, 'El Tipi İlaçlama Pompası') && !/akülü|şarjlı|lityum|püskürtücü|el tipi/.test(tmAd(x));
+const TM_ALET = /tırmı|tirmi|kürek|çapa|fide dikme|ot sökme|soğanı ekme|makas|testere|karıştırma kabı|kenar çiti|ayırıcı|bahçe seti/;
+const tmAletTur = (x) => (tmAd(x).match(TM_ALET) || [tmAile(x)])[0];
+// Listeyi neden etiketiyle birleştirir: [[neden, [ürünler]], …] → sırayla birer birer (çeşit görünsün)
+const tmHarmanla = (G) => { const L = [], N = {}; for (let i = 0; G.some(([, l]) => i < l.length); i++) G.forEach(([n, l]) => { const x = l[i]; if (x && !L.includes(x)) { L.push(x); if (n) N[x] = n; } }); return [L, N]; };
+const tmEkOner = (s, t) => {
+  const a = tmAd(s);
+  if (t === 'hasere' || t === 'hasere-fare') {
+    const P = t === 'hasere' && tmSivi(s) ? tmElPompa().slice(0, 1) : [], H = tmAyniHedef(s);
+    const [L, N] = tmHarmanla([['Uygulamak için', P], ['Aynı zararlıya karşı', H]]);
+    return [P.length ? 'Uygulama için pompa ve tamamlayıcı ürünler' : 'Aynı zararlıya karşı diğer ürünler', P.length ? 'Sıvı ilaç pompayla püskürtülerek uygulanır' : '', L, N];
+  }
+  if (t === 'pompa') { const Pr = tmParcaUyum(s) ? tmParcalar() : [], I = tmPompaIlac(); const [L, N] = tmHarmanla([['Yedek parça', Pr], ['Pompayla uygulanan ilaç', I]]); return [Pr.length ? 'Pompanız için yedek parça ve ilaç' : 'Pompayla uygulanan ilaçlar', '', L, N]; }
+  if (t === 'pompa-parca') { const [L, N] = tmHarmanla([['Diğer yedek parça', tmParcalar().filter((x) => x !== s)], ['Uyumlu pompa', tmHepsi(tmParcaUyum).sort((x, y) => (URUN[y][4] - URUN[x][4]) || URUN[x][2] - URUN[y][2])]]); return ['Uyumlu pompalar ve diğer parçalar', 'Uzman, Pomsan ve Delta pompalarıyla uyumlu', L, N]; }
+  if (t === 'elaleti') { const A = (TM_ALT[s] || []).filter((x) => x !== 'Bahçe El Aletleri'), tt = tmAletTur(s), gor = new Set([tt]); const L = tmHepsi((x) => x !== s && tmEkTur(x) === 'elaleti').map((x) => [x, (TM_ALT[x] || []).some((y) => A.includes(y)) ? 1 : 0]).sort((p, q) => q[1] - p[1]).map((p) => p[0]).filter((x) => { const k = tmAletTur(x); if (gor.has(k)) return false; gor.add(k); return true; }); return ['Diğer bahçe el aletleri', 'Toprak işleme, dikim ve bakım için', L, {}]; }
+  if (t === 'sulama') { const h = /hortum/.test(a); return ['Sulama için birlikte kullanılanlar', h ? 'Hortumun ucuna takılan sulama tabancası' : 'Tabancayla kullanılan bahçe hortumları', tmHepsi((x) => x !== s && tmEkTur(x) === 'sulama' && /hortum/.test(tmAd(x)) !== h), {}]; }
+  if (t === 'besin') { const g = TM_BITKI.find(([b]) => b.test(a)); const L = g ? tmHepsi((x) => tmEkTur(x) === 'toprak-ozel' && !/set/.test(tmAd(x)) && g[1].test(tmAd(x)) && (g === TM_BITKI[3] ? !TM_BITKI[2][1].test(tmAd(x)) : true)) : []; return ['Bu besinin uygun olduğu bitkiler için toprak', '', L, {}]; }
+  if (t === 'toprak-ozel') {
+    if (/set/.test(a)) return ['', '', [], {}];
+    if (/lahana/.test(a)) return ['Bu toprağa dikebileceğiniz fideler', 'Lahanagil fideleri ve gübre', [...fideler(/Sebze/, /lahana|brokoli|karnabahar|kale|alabas|pak-choi|tatsoi|romanesco/), TP.SSG, TP.KSG], {}];
+    const g = TM_BITKI.find(([, tp]) => tp.test(a)); const B = g ? tmHepsi((x) => tmEkTur(x) === 'besin' && g[0].test(tmAd(x))) : [];
+    return ['Bu toprakla kullanılan besin ve gübreler', B.length ? 'Bitkiye özel sıvı besin ve solucan gübresi' : 'Sıvı ve katı solucan gübresi', [...B, TP.SSG, TP.KSG], {}];
+  }
+  if (t === 'katki') { const KT = [['PER', /perlit/], ['VER', /vermik/], ['COC', /cocopeat|kokopit|coco/], ['POT', /torf|sphagnum|potgrond/]], m = KT.find(([, re]) => re.test(a)); return ['Karışıma eklenecekler', 'Kendi fide ve saksı toprağınızı hazırlamak için', m ? KT.filter((x) => x !== m).map(([k]) => TP[k]) : [], {}]; }
+  return ['', '', [], {}];
+};
 const turTespit = (s) => {
+  if (s === KARISIM) return 'karisim';
+  { const e = tmEkTur(s); if (e) return e; }
   if (KAT_C[s] && KAT_C[s] !== 'toprak' && KAT_C[s] !== 'sebze') return { fide: 'fide-sebze', ata: 'sebze-fideli', aroma: 'aroma', cicek: 'cicek', cim: 'cim', meyve: 'cilek', set: 'set', yatak: 'yatak', saksi: 'saksi' }[KAT_C[s]];
   const ad = (URUN[s] || [''])[0], a = FALT[s];
   if (TPS.has(s)) return 'toprak:' + Object.keys(TP).find((k) => TP[k] === s);
-  if (a) return /Çilek/.test(a) ? 'fide-cilek' : /Aromatik|Yeşillik/.test(a) ? 'fide-aroma' : 'fide-sebze';
+  if (a) return /Çilek/.test(a) ? 'fide-cilek' : /Paket/.test(a) ? (/cilek/.test(s) ? 'fide-paket-cilek' : 'fide-paket') : AROMA_FIDE.test(s) ? 'fide-aroma' : 'fide-sebze';
   if (/ayi-sebze/.test(s)) return 'set';
   if (/cim|yonca|ucgul/.test(s)) return 'cim';
   if (/cicek|lavanta|kadife|karagoz|menekse|nergis|papatya|petunya|karanfil|zinya|gazanya|sebboy|gelincik/.test(s)) return 'cicek';
@@ -1080,11 +1144,16 @@ const turTespit = (s) => {
   return FIDELI.test(ad) ? 'sebze-fideli' : 'sebze-dogrudan';
 };
 const tohumlar = (f) => Object.keys(URUN).filter((x) => !TPS.has(x) && !FALT[x] && f(turTespit(x), x)).sort((a, b) => (URUN[b][4] - URUN[a][4]) || (sezon(b) - sezon(a)));
-const fideler = (re) => Object.keys(FALT).filter((x) => URUN[x] && re.test(FALT[x])).sort((a, b) => URUN[b][4] - URUN[a][4]);
+const fideler = (re, sl) => Object.keys(FALT).filter((x) => URUN[x] && re.test(FALT[x]) && (!sl || sl.test(x))).sort((a, b) => URUN[b][4] - URUN[a][4]);
+// Sebze toprağına dikilecek fideler: önce paketler, sonra sebze ve yapraklı sebze fideleri karışık (çeşit görünsün)
+const sebzeFide = (n) => { const P = fideler(/Paket/, /^(?!cilek)/), A = fideler(/Sebze/), B = fideler(/Yeşillik/).filter((x) => !AROMA_FIDE.test(x)), L = [...P.slice(0, 2)]; for (let i = 0; L.length < n && (i < A.length || i < B.length); i++) { if (A[i]) L.push(A[i]); if (B[i] && L.length < n) L.push(B[i]); } return L.slice(0, n); };
+const aromaFide = () => fideler(/Yeşillik/, AROMA_FIDE);
+const yatakOner = (n) => Object.keys(YS_KAT).filter((x) => YS_KAT[x] === 'yatak' && /No:(1|3|4) /.test(URUN[x] ? URUN[x][0] : '')).slice(0, n);
 const TK = (...k) => k.map((x) => TP[x]);
 function TAMAMLA(s) {
   const t = turTespit(s); let r;
   switch (t) {
+    case 'hasere': case 'hasere-fare': case 'pompa': case 'pompa-parca': case 'elaleti': case 'sulama': case 'besin': case 'toprak-ozel': case 'katki': r = tmEkOner(s, t); break;
     case 'sebze-fideli': r = ['Tohumu fide toprağında başlatın', 'Viyolde çimlendirme ve fide yetiştirme için', TK('PF', 'TAB', 'SAS', 'SSG', 'PER')]; break;
     case 'sebze-dogrudan': r = ['Ekeceğiniz toprağı hazırlayın', 'Doğrudan toprağa ekilen sebzeler için', TK('BV', 'SST', 'KSG', 'SSG')]; break;
     case 'aroma': r = ['Aromatik bitkiler için saksı toprağı', 'Saksıda ve balkonda yetiştirme için', TK('ARO', 'PF', 'TAB', 'SSG')]; break;
@@ -1092,26 +1161,29 @@ function TAMAMLA(s) {
     case 'cilek': r = ['Çilek için hazır toprak', 'Saksıda ve yatakta çilek yetiştirme için', [...TK('CIL', 'PF', 'TAB', 'SSG'), ...fideler(/Çilek/).slice(0, 2)]]; break;
     case 'cim': r = ['Ekimden sonra tohumun üstünü örtün', 'Çim ekimi ve bakımı için', TK('CK', 'LEO', 'KSG')]; break;
     case 'set': r = ['Seti fide toprağında başlatın', 'Aylık setteki tohumları çimlendirmek için', TK('PF', 'TAB', 'COC', 'SSG')]; break;
-    case 'fide-sebze': r = ['Fideyi besleyici toprağa dikin', 'Dikim çukuru ve saksı için', TK('BV', 'SST', 'KSG', 'SSG')]; break;
+    case 'fide-sebze': r = ['Fideyi besleyici toprağa dikin', 'Dikim çukuru ve saksı için', [...TK('BV', 'SST', 'KSG', 'SSG'), ...yatakOner(1)]]; break;
+    case 'fide-paket': r = ['Fideleri besleyici toprağa dikin', 'Bahçe yatağı, saksı ve dikim çukuru için', [...TK('BV', 'SST', 'KSG', 'SSG'), ...yatakOner(2)]]; break;
+    case 'fide-paket-cilek': r = ['Çilek ve yeşillik fideleri için toprak', 'Çilekler çilek toprağına, yeşillikler sebze toprağına', [...TK('CIL', 'BV', 'SSG', 'KSG'), ...yatakOner(1)]]; break;
     case 'fide-aroma': r = ['Aromatik fideler için saksı toprağı', 'Saksıya dikim ve bakım için', TK('ARO', 'SSG', 'KSG')]; break;
+    case 'karisim': r = ['Karışımınıza dikebilecekleriniz', 'Fideler ve gübre', [...sebzeFide(4), ...fideler(/Çilek/).slice(0, 1), ...aromaFide().slice(0, 1), TP.SSG, TP.KSG]]; break;
     case 'fide-cilek': r = ['Çilek fidesini çilek toprağına dikin', 'Saksı, yatak ve kule için', TK('CIL', 'SSG', 'KSG')]; break;
     case 'toprak:PF': case 'toprak:FT': case 'toprak:TAB': case 'toprak:COC': case 'toprak:COC5':
       r = ['Bu toprakla çimlendirebileceğiniz tohumlar', 'Fideyle başlatılan sebze, aromatik ve çiçek tohumları', [...tohumlar((x) => x === 'sebze-fideli').slice(0, 4), ...tohumlar((x) => x === 'aroma').slice(0, 2), ...tohumlar((x) => x === 'cicek').slice(0, 2), ...TK('PER', 'VER', 'SSG')]]; break;
     case 'toprak:SAS': r = ['Şaşırtacağınız fideler için tohumlar', 'Viyolden saksıya alınan sebzeler', [...tohumlar((x) => x === 'sebze-fideli').slice(0, 8), ...TK('PF', 'SSG')]]; break;
     case 'toprak:PER': case 'toprak:VER': r = ['Karışıma eklenecekler', 'Kendi fide ve saksı toprağınızı hazırlamak için', [...TK('COC', 'PF', 'LEO', 'KSG'), ...tohumlar((x) => x === 'sebze-fideli').slice(0, 4)]]; break;
     case 'toprak:POT': r = ['Bu torfla ekebileceğiniz tohumlar', 'Çiçek ve sebze fidesi için', [...tohumlar((x) => x === 'sebze-fideli').slice(0, 4), ...tohumlar((x) => x === 'cicek').slice(0, 4), TP.SSG]]; break;
-    case 'toprak:SST': case 'toprak:BV': r = ['Bu toprağa dikebileceğiniz fideler', 'Sebze fideleri ve doğrudan ekilen tohumlar', [...fideler(/Sebze|Paket/).slice(0, 6), ...Object.keys(YS_KAT).filter((x) => YS_KAT[x] === 'yatak' && /No:(1|3|4) /.test(URUN[x] ? URUN[x][0] : '')).slice(0, 2), ...tohumlar((x) => x === 'sebze-dogrudan').slice(0, 3), TP.KSG]]; break;
-    case 'toprak:CIL': r = ['Bu toprağa dikebileceğiniz çilekler', 'Çilek fideleri ve tohumu', [...fideler(/Çilek/), ...tohumlar((x) => x === 'cilek'), TP.SSG]]; break;
-    case 'toprak:ARO': r = ['Bu toprakla yetiştirebileceğiniz aromatikler', 'Aromatik fide ve tohumlar', [...fideler(/Aromatik|Yeşillik/).slice(0, 6), ...tohumlar((x) => x === 'aroma').slice(0, 6), TP.SSG]]; break;
+    case 'toprak:SST': case 'toprak:BV': r = ['Bu toprağa dikebileceğiniz fideler', 'Sebze fideleri ve doğrudan ekilen tohumlar', [...sebzeFide(6), ...yatakOner(2), ...tohumlar((x) => x === 'sebze-dogrudan').slice(0, 3), TP.KSG]]; break;
+    case 'toprak:CIL': r = ['Bu toprağa dikebileceğiniz çilekler', 'Çilek fideleri ve tohumu', [...fideler(/Çilek/), ...fideler(/Paket/, /cilek/), ...tohumlar((x) => x === 'cilek'), TP.SSG]]; break;
+    case 'toprak:ARO': r = ['Bu toprakla yetiştirebileceğiniz aromatikler', 'Aromatik fide ve tohumlar', [...aromaFide().slice(0, 6), ...tohumlar((x) => x === 'aroma').slice(0, 6), TP.SSG]]; break;
     case 'toprak:CK': r = ['Bu toprakla örteceğiniz çim tohumları', 'Çim ve yonca tohumları', [...tohumlar((x) => x === 'cim'), TP.LEO, TP.KSG]]; break;
     case 'toprak:LEO': r = ['Leonarditle birlikte kullanılanlar', 'Çim, bahçe ve saksı toprağı için', [TP.CK, ...tohumlar((x) => x === 'cim').slice(0, 3), TP.BV, TP.KSG]]; break;
-    case 'toprak:KSG': case 'toprak:SSG': r = ['Gübreyle birlikte', 'Sebze toprakları ve dikime hazır fideler', [TP.BV, TP.SST, ...fideler(/Sebze|Paket/).slice(0, 6), t === 'toprak:KSG' ? TP.SSG : TP.KSG]]; break;
-    case 'yatak': r = ['Yatağı doldurmak ve dikmek için', 'Sebze yetiştirme toprağı, gübre ve dikime hazır fideler', [TP.BV, TP.SST, TP.KSG, TP.LEO, ...fideler(/Sebze|Paket/).slice(0, 4)]]; break;
+    case 'toprak:KSG': case 'toprak:SSG': r = ['Gübreyle birlikte', 'Sebze toprakları ve dikime hazır fideler', [TP.BV, TP.SST, ...sebzeFide(6), t === 'toprak:KSG' ? TP.SSG : TP.KSG]]; break;
+    case 'yatak': r = ['Yatağı doldurmak ve dikmek için', 'Sebze yetiştirme toprağı, gübre ve dikime hazır fideler', [TP.BV, TP.SST, TP.KSG, TP.LEO, ...sebzeFide(4)]]; break;
     case 'saksi': r = ['Saksıyı doldurmak için', 'Saksı toprağı, torf ve gübre', [TP.ARO, TP.POT, TP.PF, TP.SSG, ...tohumlar((x) => x === 'cicek').slice(0, 3)]]; break;
-    default: r = ['Birlikte iyi gider', '', TK('PF', 'SSG')];
+    default: r = ['', '', []];
   }
-  const L = [...new Set(r[2])].filter((x) => x !== s && URUN[x]);
-  return { baslik: r[0], alt: r[1], liste: [...L.filter((x) => URUN[x][4]), ...L.filter((x) => !URUN[x][4])] };
+  const L = [...new Set(r[2])].filter((x) => x !== s && URUN[x] && !tmGizli(x));
+  return { baslik: r[0], alt: r[1], liste: [...L.filter((x) => URUN[x][4]), ...L.filter((x) => !URUN[x][4])], neden: r[3] || {} };
 }
 // Sepete doğrudan eklenebilecek anahtar: seçenekli üründe stoktaki ilk seçenek
 const ekleAnahtar = (s) => { const o = VARY[s]; if (!o) return s; const v = o.v.find((x) => x[3]) || o.v[0]; return s + '|' + v[0]; };
@@ -1205,7 +1277,7 @@ function cekmece() {
   const top = ara(), on = sepetOneri(SEPET).filter((s) => URUN[s] && !SEPET.some((x) => x[0] === s)).slice(0, 2);
   d.querySelector('.dh small').textContent = `(${adet()} ürün)`;
   d.querySelector('.dbody').innerHTML = SEPET.length ? kargoHtml(top) + SEPET.map(([s, n]) => satir(s, n)).join('') +
-    `<div class="sug"><h4>Bunu da ekleyin</h4>${on.map((s) => { const p = P(s); return `<div class="it"><img src="${p.img}" alt=""><div><b>${esc(p.ad)}</b><small>${para(p.fiyat)}</small></div><button data-s="${s}" data-d="1">+ Ekle</button></div>`; }).join('')}</div>`
+    (on.length ? `<div class="sug"><h4>Bunu da ekleyin</h4>${on.map((s) => { const p = P(s); return `<div class="it"><img src="${p.img}" alt=""><div><b>${esc(p.ad)}</b><small>${para(p.fiyat)}</small></div><button data-s="${s}" data-d="1">+ Ekle</button></div>`; }).join('')}</div>` : '')
     : '<p class="empty">Sepetiniz boş.</p>';
   d.querySelector('.df .tot b').textContent = para(top);
 }
@@ -1287,10 +1359,10 @@ $('#payBtn').onclick = async () => {
    <div style="width:60px;height:60px;border-radius:50%;background:var(--g-s);color:var(--g);display:grid;place-items:center;font-size:30px;font-weight:700;margin-bottom:14px">✓</div>
    <h1 class="serif" style="font-size:32px;margin:0 0 6px">Siparişiniz alındı</h1>
    <p style="color:var(--muted);margin:0 0 20px;font-size:15.5px">Sipariş numaranız <b style="color:var(--ink)">${no}</b>.</p>
-   ${window.teUcretsiz ? `<div style="border:1.5px solid var(--g);border-radius:18px;padding:18px 20px;background:#fff"><b style="display:block;font-size:17px;margin-bottom:4px">Ücretsiz siparişiniz tamamlandı</b><p style="color:var(--muted);margin:0 0 6px;font-size:14.5px">İndirme bağlantısı e-posta adresinize de gönderildi. Üyeyseniz Hesabım › Dijital ürünlerim bölümünden de ulaşabilirsiniz.</p>${(window.teUcretsiz.dijital || []).map((x) => `<a href="${esc(x.url)}" style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;margin-top:8px;border:1px solid var(--line);border-radius:12px;color:var(--ink);font-weight:700;text-decoration:none"><span style="min-width:0;word-break:break-word">${esc(x.ad)}</span><span style="background:var(--g);color:#fff;border-radius:10px;padding:8px 14px;flex:none">İndir</span></a>`).join('')}<p style="color:var(--muted);margin:12px 0 0;font-size:13.5px">İndirmede sorun yaşarsanız <a href="https://wa.me/905000000000" target="_blank" rel="noopener" style="color:var(--g);font-weight:700">WhatsApp’tan yazın</a>; dosyayı size oradan da gönderebiliriz.</p></div>` : eft ? `<div style="border:1.5px solid var(--g);border-radius:18px;padding:18px 20px;background:#fff">
+   ${window.teUcretsiz ? `<div style="border:1.5px solid var(--g);border-radius:18px;padding:18px 20px;background:#fff"><b style="display:block;font-size:17px;margin-bottom:4px">Ücretsiz siparişiniz tamamlandı</b><p style="color:var(--muted);margin:0 0 6px;font-size:14.5px">İndirme bağlantısı e-posta adresinize de gönderildi. Üyeyseniz Hesabım › Dijital ürünlerim bölümünden de ulaşabilirsiniz.</p>${(window.teUcretsiz.dijital || []).map((x) => `<a href="${esc(x.url)}" style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;margin-top:8px;border:1px solid var(--line);border-radius:12px;color:var(--ink);font-weight:700;text-decoration:none"><span style="min-width:0;word-break:break-word">${esc(x.ad)}</span><span style="background:var(--g);color:#fff;border-radius:10px;padding:8px 14px;flex:none">İndir</span></a>`).join('')}<p style="color:var(--muted);margin:12px 0 0;font-size:13.5px">İndirmede sorun yaşarsanız <a href="https://wa.me/905000000000" target="_blank" rel="noopener" style="color:var(--g);font-weight:700">WhatsApp’tan yazın</a>; rehberi size oradan da gönderebiliriz.</p></div>` : eft ? `<div style="border:1.5px solid var(--g);border-radius:18px;padding:18px 20px;background:#fff">
      <b style="display:block;font-size:17px;margin-bottom:4px">Ödemenizi bekliyoruz</b>
      <p style="color:var(--muted);margin:0 0 6px;font-size:14.5px">Aşağıdaki hesaba havale/EFT yapın. Ödemeniz hesabımıza ulaşınca siparişiniz hazırlanmaya başlar.</p>
-     ${satir('Tutar', g)}${satir('Hesap adı', '[FİRMA UNVANI]')}${satir('IBAN', '<span style="font-family:ui-monospace,monospace">TR00 0000 0000 0000 0000 0000 00</span>', kopya('TR000000000000000000000000', 'IBAN’ı kopyala'))}${satir('Açıklama', no, kopya(no, 'Kopyala'))}
+     ${satir('Tutar', g)}${satir('Hesap adı', 'FİRMA UNVANI')}${satir('IBAN', '<span style="font-family:ui-monospace,monospace">TR00 0000 0000 0000 0000 0000 00</span>', kopya('TR000000000000000000000000', 'IBAN’ı kopyala'))}${satir('Açıklama', no, kopya(no, 'Kopyala'))}
      <div style="margin-top:10px;background:#fff8e6;border:1px solid #f3dfb0;color:#7a5a00;border-radius:12px;padding:12px 14px;font-size:14.5px"><b>Açıklama kısmına mutlaka sipariş numaranızı (${no}) yazın.</b> Numara yazılmazsa ödemeniz siparişinizle eşleşmeyebilir ve siparişiniz gecikebilir. 48 saat içinde ödeme gelmezse sipariş iptal edilir.</div>
     </div>` : `<div style="border:1px solid var(--line);border-radius:18px;padding:16px 20px;background:#fff">${satir(window.teCari ? 'Cari hesabınıza işlenen tutar' : 'Ödenen tutar', g)}<p style="color:var(--muted);margin:8px 0 0;font-size:14px">${window.teCari ? 'Siparişiniz açık hesabınıza (cari) işlendi; ödemenizi vadesinde yapabilirsiniz. ' : ''}Siparişiniz hazırlanmaya başladığında ve kargoya verildiğinde e-postayla haber vereceğiz.</p></div>`}
    ${window.tePuanK ? `<div style="margin-top:14px;border:1px solid #cfe8d6;background:#ecf7ef;border-radius:14px;padding:12px 16px;font-size:14.5px">Bu siparişle <b>${window.tePuanK.toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} TL mağaza puanı</b> kazanacaksınız. Puan, siparişiniz teslim edildiğinde hesabınıza tanımlanır ve bir sonraki siparişinizde kullanılabilir.</div>` : ''}

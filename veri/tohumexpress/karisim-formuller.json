@@ -1,0 +1,26 @@
+{
+ "_aciklama": "Örnek tablo: bitkiye özel karışım oranları. parts: [ölçü, set anahtarı], toplam 10 ölçü. Kendi tablonuzu aynı biçimde hazırlayın.",
+ "bitkiler": [
+  {
+   "ad": "Örnek Bitki",
+   "latin": "",
+   "adlar": [
+    "ornek bitki"
+   ],
+   "parts": [
+    [
+     5.0,
+     "cocopeat"
+    ],
+    [
+     3.0,
+     "kalin-perlit"
+    ],
+    [
+     2.0,
+     "solucan"
+    ]
+   ]
+  }
+ ]
+}

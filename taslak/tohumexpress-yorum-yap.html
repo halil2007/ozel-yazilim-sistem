@@ -41,7 +41,7 @@
 <!-- GA4_BAS --><script data-ga4>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); }
 (function () { var c = null; try { c = localStorage.getItem('te_cerez'); } catch (e) {} var k = c === 'red' ? 'denied' : 'granted'; // kullanıcı kararı: ölçüm varsayılan açık, reddedince durur ve çerezler silinir
   gtag('consent', 'default', { analytics_storage: k, ad_storage: k, ad_user_data: k, ad_personalization: k, functionality_storage: 'granted', security_storage: 'granted', wait_for_update: 500 }); })();
-if (/(^|\.)ornek-magaza\.com$/.test(location.hostname)) { var g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX'; document.head.appendChild(g); }
+if (/(^|\.)tohumexpress\.com$/.test(location.hostname)) { var g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX'; document.head.appendChild(g); }
 gtag('js', new Date()); gtag('config', 'G-XXXXXXXXXX');
 window.teGA = function (ev, p) { try { gtag('event', ev, Object.assign({ currency: 'TRY' }, p)); } catch (e) {} };
 window.teKalem = function (k, n) { var u = (window.URUN || {})[k] || (typeof URUN !== 'undefined' ? URUN[k] : null); if (!u) return null; var p = String(k).split('|'); return { item_id: p[0], item_name: u[0], item_brand: u[1] || undefined, item_variant: p[1] || undefined, price: u[2], quantity: n || 1 }; };</script><!-- GA4_SON -->

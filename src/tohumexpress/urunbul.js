@@ -28,6 +28,7 @@ export const OZELLIKLER = [
   { k: 'iletisim', ad: 'İletişim çubuğu', aciklama: 'Menünün altında telefon ve WhatsApp.', varsayilan: true },
   { k: 'esAnlam', ad: 'Eş anlamlı arama', aciklama: '“hıyar” yazana “salatalık” ürünlerini de göstermek gibi.', varsayilan: true },
   { k: 'buton', ad: 'Sitedeki Ürün Bul düğmesi', aciklama: 'Sayfanın köşesindeki yüzen düğme.', varsayilan: true },
+  { k: 'bilge', ad: 'Bilge Bey (tarım asistanı)', aciklama: 'Müşterinin bitki, toprak ve gübre sorularını cevaplar; yalnız bu sitede satılan ürünleri önerir. Cevaplardaki telefon, Mağaza bilgilerindeki numaradır.', varsayilan: false },
 ];
 export const URUNBUL_TANIM = {
   key: 'urunbul', ad: 'Ürün Bul menüsü',
@@ -75,7 +76,9 @@ const liste = (x, n, f) => (Array.isArray(x) ? x.slice(0, n).map(f).filter(Boole
 // Panelden gelen ayarı doğrula / temizle
 export function ayarTemizle(v, eski) {
   v = v || {}; const A = { aktif: v.aktif !== false, kurulu: (eski && eski.kurulu) || v.kurulu || new Date().toISOString(), surum: ((eski && eski.surum) || 0) + 1, ozellik: {} };
-  for (const o of OZELLIKLER) A.ozellik[o.k] = !(v.ozellik && v.ozellik[o.k] === false);
+  for (const o of OZELLIKLER) A.ozellik[o.k] = o.varsayilan === false
+    ? (v.ozellik && v.ozellik[o.k] !== undefined ? v.ozellik[o.k] === true : !!(eski && eski.ozellik && eski.ozellik[o.k] === true)) // varsayılanı kapalı özellik yalnız açıkça açılırsa açık
+    : !(v.ozellik && v.ozellik[o.k] === false);
   const t = v.tema || {}; A.tema = { paket: TEMALAR[t.paket] || t.paket === 'ozel' ? t.paket : 'dogal', kose: ['varsayilan', 'orta', 'keskin'].includes(t.kose) ? t.kose : 'varsayilan', yogunluk: ['normal', 'ferah', 'siki'].includes(t.yogunluk) ? t.yogunluk : 'normal' };
   if (A.tema.paket === 'ozel') A.tema.renk = { primary: hexMi(t.renk && t.renk.primary) ? t.renk.primary : '#1d6b34', accent: hexMi(t.renk && t.renk.accent) ? t.renk.accent : '#f08a00', bg: hexMi(t.renk && t.renk.bg) ? t.renk.bg : '' };
   for (const k of ['yazi', 'yaziAcik']) if (hexMi(t[k])) A.tema[k] = t[k];
@@ -179,8 +182,14 @@ export function uygula(base, A, veri, tur, urunlerBase) {
   { const M = { ...((C0.teUB && C0.teUB.metin) || {}), ...(A.metinler || {}) }; if (Object.keys(M).length) ek.metin = M; } // temel dosyadaki varsayılan metinler + panel
   if (A.arama && (A.arama.bos || A.arama.bosAlt)) ek.bos = { b: A.arama.bos, p: A.arama.bosAlt };
   if (Object.keys(ek).length) cfg.teUB = ek;
+  // Bilge Bey (varsayılan kapalı; bkz. bilge.js): cevaplar /urunbul/ak üzerinden gelir
+  if (A.aktif !== false && A.ozellik && A.ozellik.bilge === true) cfg.akbilge = { ...BILGE_CFG, ...(C0.akbilge || {}), enabled: true };
+  else delete cfg.akbilge;
   return out;
 }
+
+// Bilge Bey penceresi (adı; diğer ayarlarda bileşenin varsayılanları)
+const BILGE_CFG = { name: 'Bilge Bey' };
 
 // ---------------- Yanıtlar ----------------
 const ONB = new Map(); // anahtar → string
@@ -238,10 +247,11 @@ const ETIKET = /<!-- URUNBUL --><script src="\/urunbul\/kopru\.js"><\/script><sc
 export async function urunbulHtml(env, html) {
   if (!html || html.indexOf('<!-- URUNBUL -->') < 0 || !env || !env.SIPARIS) return html;
   const A = await urunbulAyar(env);
-  // Ek betik her zaman: temel dosyadaki varsayılan metinler de onunla uygulanır
+  // Ek betik her zaman: temel dosyadaki varsayılan metinler (ör. kural önerilerinde "Yanına iyi gider") de onunla uygulanır
   const OZEL = '<!-- URUNBUL --><script src="/urunbul/ozel.js?v=' + ((A && A.surum) || 0) + '" defer></script>';
   if (!A) return html.replace('<!-- URUNBUL -->', OZEL);
   if (A.aktif === false) return html.replace(ETIKET, '');
+  if (A.ozellik && A.ozellik.bilge === true) html = html.replace(/(<script src="\/urunbul\/pm-search\.js"[^>]*?) data-akfab="off" data-ak="off"/, '$1 data-ak="/urunbul/ak"');
   return html.replace('<!-- URUNBUL -->', OZEL);
 }
 

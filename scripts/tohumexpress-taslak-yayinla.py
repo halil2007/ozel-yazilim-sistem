@@ -1,26 +1,37 @@
-# Birinci mağazayı (Tohum Express altyapısı) Cloudflare Worker'a yayınlar. Ayarlar .env dosyasından (bkz. .env.ornek):
-#   CLOUDFLARE_HESAP_ID, TE_WORKER_ADI, TE_KV_ID, TE_ALAN_ADI  (eksikse yayın açık hatayla durur)
-#   https://<worker>.<hesap-alt-alanı>.workers.dev   (her zaman arama motorlarına kapalı)
-#   alan adı bağlandığında: ürün adresleri ikas'takiyle aynı (/ürün-adı), eski kategori/marka/sayfa
+# Tohum Express sayfalarını Cloudflare Worker'a ("tohumexpress") yayınlar:
+#   https://tohumexpress.hesabiniz.workers.dev   (her zaman arama motorlarına kapalı)
+#   ornek-magaza.com bağlandığında: ürün adresleri ikas'takiyle aynı (/ürün-adı), eski kategori/marka/sayfa
 #   adresleri yeni karşılıklarına 301 ile yönlenir; robots.txt ve sitemap.xml üretilir.
 # hasturk-arama Worker'ına dokunmaz. Sayfalar ve fotoğraflar Worker koduna gömülür (statik dosya
 # yüklemesi bu ortamın ağ katmanında çalışmadığı için).
 #
 # Kullanım (depo kökünden):
-#   python3 scripts/tohumexpress-taslak-yayinla.py      (önce: npx wrangler login  ya da CLOUDFLARE_API_TOKEN=...)
+#   CLOUDFLARE_API_TOKEN=... python3 scripts/tohumexpress-taslak-yayinla.py
+#   (Claude Code bulut oturumunda anahtar ağ katmanından gelir; CLOUDFLARE_API_TOKEN=proxy-injected yeterli)
 #   --yerel <klasör> : yayınlamadan worker.mjs üretir (yerel sınama için)
 import hashlib, base64, json, os, re, shutil, subprocess, sys, tempfile
 
+HESAP = 'HESAP_KIMLIGI'
 KOK = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-sys.path.insert(0, os.path.join(KOK, 'scripts'))
-import ayar  # .env okur
-HESAP = ayar.deger('CLOUDFLARE_HESAP_ID')
 TASLAK = os.path.join(KOK, 'taslak')
 VERI = os.path.join(KOK, 'veri', 'tohumexpress')
 TUR = {'.html': 'text/html; charset=utf-8', '.webp': 'image/webp', '.json': 'application/json; charset=utf-8', '.js': 'application/javascript; charset=utf-8', '.png': 'image/png', '.jpg': 'image/jpeg'}
 ALAN = 'https://ornek-magaza.com'
 
 URUN_PARCA = {}  # ürün sayfasından ayrılan, isteğe göre yalnız ilgili ürünü gönderilen veriler
+
+# Ürün Bul'un Tohum Express kopyası: public/pm-search.js değiştirilmez; yalnız TE'ye giden kopyada karışım bileşen
+# listelerine (ad, renk, litre ağırlığı kg/L) sette olan dere kumu ve zeolit eklenir (kullanıcı isteği, Aralık 2026).
+# Desen bulunamazsa dosya olduğu gibi yayınlanır ve uyarı basılır (sihirbaz tarifi o zaman bu ikisini en yakın bileşenle gösterir).
+UB_EK = [('"beyaz-pomza":"beyaz pomza"}', '"beyaz-pomza":"beyaz pomza","dere-kumu":"dere kumu",zeolit:"zeolit"}'),
+         ('"beyaz-pomza":"#e6e3dd"}', '"beyaz-pomza":"#e6e3dd","dere-kumu":"#c9a66b",zeolit:"#b8c4b0"}'),
+         ('"beyaz-pomza":.65}', '"beyaz-pomza":.65,"dere-kumu":1.5,zeolit:.9}')]
+def urunbul_widget(js):
+    for a, b in UB_EK:
+        if js.count(a) == 1: js = js.replace(a, b)
+        else: print('UYARI: Ürün Bul bileşen listesi bulunamadı:', a)
+    # Ayar (menu.json) gelene kadar düğme varsayılan mavi görünüyordu; sitenin yeşili varsayılan olsun
+    return js.replace('||"#0b5d73"', '||"#1d6b34"')
 
 def urun_sayfasi_ayir(h):
     dec = json.JSONDecoder()
@@ -208,6 +219,37 @@ def ekipman_sayfa(h, f):
         h = re.sub(r'(\nconst KATAD_ = [^\n]*\n)', r"\1Object.entries((typeof window !== 'undefined' && window.CANLI) || {}).forEach(([s, c]) => { if (Array.isArray(c.alt) && c.alt.length) ALTK[s] = c.alt[c.alt.length - 1]; });\n", h, count=1)
     return h
 
+# Temiz kategori adresleri (src/tohumexpress/kat-yol.js; kullanıcı isteği, Aralık 2026): /kategori?k=sebze&alt=… → /sebze-tohumlari/…
+# Sayfadaki eski bağlantıları ve kategori sayfasının k/alt okumasını (__kq, window.KATQ) Worker yanıtta çevirir; burada yalnız betikle
+# kurulan adresler: arama kutusu /ara?q=…, ürün sayfası yolu verisi. Yalnız Tohum Express sayfalarında (ilaçlama pompası bu işlevi çağırmaz).
+KAT_KODLAR = ['fide', 'sebze', 'ata', 'aroma', 'cicek', 'cim', 'meyve', 'set', 'toprak', 'gubre', 'yatak', 'saksi', 'ekipman', 'hasere']
+def kat_yol_sayfa(h, f):
+    h = h.replace("location.href='/kategori'+(v?'?q='+encodeURIComponent(v):'?k=sebze')", "location.href=(v?'/ara?q='+encodeURIComponent(v):'/sebze-tohumlari')")
+    h = h.replace("UrunArama.open() : location.href='/kategori'", "UrunArama.open() : location.href='/topraklar'")
+    if f == 'tohumexpress-urun.html':  # sayfa yolu yapılandırılmış verisi (betikte kurulur; bağlantılar Worker'ın tarayıcı betiğiyle çevrilir)
+        e = "item: 'https://ornek-magaza.com/kategori?k=' + (KATK[kat] || 'sebze') }"
+        if e in h: h = h.replace(e, "item: 'https://ornek-magaza.com' + ((window.teKatYol && teKatYol('/kategori?k=' + (KATK[kat] || 'sebze'))) || '/kategori?k=' + (KATK[kat] || 'sebze')) }")
+        else: print('UYARI: ürün sayfası sayfa yolu verisi bulunamadı')
+    if f == 'tohumexpress-kategori.html' and 'new URLSearchParams(location.search)' not in h: print('UYARI: kategori sayfasında URLSearchParams(location.search) bulunamadı (Worker k/alt değerini buradan verir)')
+    return h
+
+def kat_altlar(F):
+    """Sitedeki bağlantılarda geçen alt kategori adları ({k: [ad]}): Worker yeni yoldan alt kategoriyi bunlarla bulur."""
+    from urllib.parse import unquote_plus
+    import html as _h
+    A = {}
+    desen = re.compile(r'(?:tohumexpress-kategori\.html|kategori)\?k=([a-z]+)(?:&amp;|&)alt=([^"\'&<>\s#`\\)]+)')
+    metinler = [v[2] for k, v in F.items() if not v[1] and not k.startswith('/~') and (k.endswith('.html') or k.endswith('.json'))]
+    metinler.append(open(os.path.join(VERI, 'blog', 'yazilar.json'), encoding='utf-8').read())
+    for t in metinler:
+        for k, a in desen.findall(t.replace('\\u0026', '&')):
+            if k not in KAT_KODLAR or '{' in a or '$' in a: continue
+            ad = unquote_plus(_h.unescape(a)).strip()
+            if ad and ad not in A.setdefault(k, []): A[k].append(ad)
+    for _, k, a in EKIPMAN_MENU:
+        if a and a not in A.setdefault(k, []): A[k].append(a)
+    return A
+
 def dosyalar():
     out = {}
     for f in sorted(os.listdir(TASLAK)):
@@ -219,6 +261,7 @@ def dosyalar():
             h = teklif_sayfa(oturum_izle(hesap_cuzdan(capraz_odeme(indirim_odeme(kart_odeme(stok_sinir(saat_kaldir(satici_unvan(tukeniyor(kategoriler_dugme(alt_bilgi_duzelt(marka_yorum(yc_ekle(ikas_cevir(temiz(h))))))), f))), f), f), f), f)), f)
             if not re.search(r'panel|eposta', f): h = hizli_sayfa(kalici_sepet(ekipman_sayfa(h, f)))
             else: h = h.replace("yatak: 'Bahçe yatakları', saksi: 'Saksılar' }", "yatak: 'Bahçe yatakları', saksi: 'Saksılar', ekipman: 'Bahçe ekipmanları', hasere: 'Halk sağlığı ürünleri' }")
+            h = kat_yol_sayfa(h, f)
             if f in ('tohumexpress-sepet.html', 'tohumexpress-odeme.html', 'tohumexpress-hesabim.html'): h = h.replace('</head>', '<style>main.wrap{min-height:72vh}</style></head>', 1)  # içerik betikle dolar; alt bilgi kaymasın
             out['/' + f] = [TUR['.html'], 0, h]
     foto = os.path.join(TASLAK, 'tohumexpress-foto')
@@ -232,10 +275,15 @@ def dosyalar():
     # Ürün Bul (arama penceresi): derlenmiş widget public/pm-search.js aynen; Tohum Express verisi ve köprü taslak/tohumexpress-urunbul/
     ub = os.path.join(TASLAK, 'tohumexpress-urunbul')
     if os.path.isdir(ub):
-        out['/urunbul/pm-search.js'] = [TUR['.js'], 0, open(os.path.join(KOK, 'public', 'pm-search.js'), encoding='utf-8').read()]
+        out['/urunbul/pm-search.js'] = [TUR['.js'], 0, urunbul_widget(open(os.path.join(KOK, 'public', 'pm-search.js'), encoding='utf-8').read())]
         for f in sorted(os.listdir(ub)):
             ext = os.path.splitext(f)[1]
             if ext in ('.json', '.js'): out['/urunbul/' + f] = [TUR[ext], 0, ikas_cevir(open(os.path.join(ub, f), encoding='utf-8').read())]
+        # Bilge Bey maskot görselleri (Ürün Bul'da Bilge Bey açıldığında; kaynak public/akbilge, değiştirilmeden)
+        ak = os.path.join(KOK, 'public', 'akbilge')
+        if os.path.isdir(ak):
+            for f in sorted(os.listdir(ak)):
+                if f.endswith('.webp'): out['/urunbul/akbilge/' + f] = [TUR['.webp'], 1, base64.b64encode(open(os.path.join(ak, f), 'rb').read()).decode()]
     menu_logo(out)
     ortak_veri(out)
     return out
@@ -281,17 +329,26 @@ K = '/kategori'
 B = '/bilgi'
 # ikas'taki eski adresler → yeni adresler (301). Ürün adresleri aynı kaldığı için burada yalnız değişenler var.
 YONLENDIR = {
+    '/marka/hasturk': '/marka/hasturk-gubre',  # tek ürünlü HasTürk markası Hastürk Gübre'ye taşındı (Aralık 2026)
     # ürünler (ikas'taki adresi farklı olanlar)
     '/premium-fide-topragi': '/hg-premium-fide-topragi',
     '/premium-sebze-yetistirme-topragi': '/hg-bol-verimli-sebze-topragi',
     '/dsv-lippa-lisuna-6-mix-cim-tohumu-1-kg': '/dsv-lippa-lisuna-6-mix-cim-tohumu',
     '/dsv-lippa-special4s-cim-tohumu-1-kg': '/dsv-lippa-special-4s-cim-tohumu',
     '/dsv-lippa-tamu-5-mix-cim-tohumu-1-kg': '/dsv-lippa-tamu-5-mix-cim-tohumu',
-    '/altinvadi-5li-sebze-tohumu-seti': K + '?k=set',
-    '/tigem-ata-tohumu-dere-otu': K + '?k=ata',
+    '/altinvadi-5li-sebze-tohumu-seti': '/aylik-tohum-setleri',
+    '/tigem-ata-tohumu-dere-otu': '/ata-tohumlari',
+    # Growland paketli 6 F1 ürün: Arzuman markasıyla eklenip aynı gün düzeltildi (scripts/tohumexpress-growland-marka.py)
+    '/arzuman-kavun-tohumu-ananas-f1-10-adet': '/growland-kavun-tohumu-ananas-f1-10-adet',
+    '/arzuman-karpuz-tohumu-f1-10-adet': '/growland-karpuz-tohumu-f1-10-adet',
+    '/arzuman-sari-karpuz-tohumu-f1-10-adet': '/growland-sari-karpuz-tohumu-f1-10-adet',
+    '/arzuman-kavun-tohumu-kirkagac-f1-10-adet': '/growland-kavun-tohumu-kirkagac-f1-10-adet',
+    '/arzuman-hiyar-tohumu-kornison-f1-10-adet': '/growland-hiyar-tohumu-kornison-f1-10-adet',
+    '/arzuman-biber-tohumu-tatli-demre-f1-10-adet': '/growland-biber-tohumu-tatli-demre-f1-10-adet',
     # kategoriler ve markalar
-    '/tohumlar': K + '?k=sebze', '/sebze-tohumu-1': K + '?k=sebze', '/ata-tohumu': K + '?k=ata', '/tigem': K + '?k=ata',
-    '/cicek-tohumu-1': K + '?k=cicek', '/cim-tohumu-1': K + '?k=cim', '/organik-toprak-dogal-gubreler': K + '?k=toprak',
+    # kategori hedefleri temiz adreslerle (src/tohumexpress/kat-yol.js); /kategori?… biçimine yönlendirme zinciri olmasın
+    '/tohumlar': '/sebze-tohumlari', '/sebze-tohumu-1': '/sebze-tohumlari', '/ata-tohumu': '/ata-tohumlari', '/tigem': '/ata-tohumlari',
+    '/cicek-tohumu-1': '/cicek-tohumlari', '/cim-tohumu-1': '/cim-ve-yonca-tohumlari', '/organik-toprak-dogal-gubreler': '/topraklar',
     '/kati-solucan-gubresi': '/hasturk-kati-solucan-gubresi',
     '/altinvadi': K + '?m=Altınvadi', '/arzuman': K + '?m=Arzuman', '/dsv-lippa': K + '?m=Dsv-Lippa', '/hg-': K + '?m=HG', '/hasturk-gubre': K + '?m=Hastürk Gübre',
     # sayfalar
@@ -432,12 +489,12 @@ def menu_logo(out):
 # Google Merchant: satıcı firmanın ünvanı İletişim sayfasında ve kurum verisinde (legalName) görünür.
 # Alt bilgideki ünvan geçicidir (Merchant incelemesi sürerken); ALT_UNVAN = False yapılınca kalkar.
 ALT_UNVAN = True
-UNVAN = '[FİRMA UNVANI]'
+UNVAN = 'FİRMA UNVANI'
 def satici_unvan(h, f):
     if ALT_UNVAN: h = h.replace('© 2026 Tohum Express. Tüm hakları saklıdır.', '© 2026 Tohum Express · ' + UNVAN + ' Tüm hakları saklıdır.')
     h = h.replace('"@type": "OnlineStore", "name": "Tohum Express",', '"@type": "OnlineStore", "name": "Tohum Express", "legalName": "' + UNVAN + '",')
     if f == 'tohumexpress-iletisim.html':
-        h = h.replace('<!--/SAYFA--></div><div class="kartlar">', '<!--/SAYFA--></div><p style="margin:0 0 18px;color:var(--muted);font-size:14.5px">Tohum Express, <b style="color:var(--ink)">' + UNVAN + '</b> tarafından işletilir. Adres: [FİRMA ADRESİ]</p><div class="kartlar">', 1)
+        h = h.replace('<!--/SAYFA--></div><div class="kartlar">', '<!--/SAYFA--></div><p style="margin:0 0 18px;color:var(--muted);font-size:14.5px">Tohum Express, <b style="color:var(--ink)">' + UNVAN + '</b> tarafından işletilir. Adres: FİRMA ADRES, 00000 İLÇE / İL</p><div class="kartlar">', 1)
     return h
 
 # "Tükeniyor": stoğu 5'in altına düşen ürünlerde kartta etiket, ürün sayfasında "Tükeniyor · son N adet" (veri: CANLI[slug].az / .vaz)
@@ -694,6 +751,50 @@ ODEME_PRO = """
 
 # Çapraz satış teklifi (ödeme sayfası): sepette olmayan bir ürün süreli indirimle önerilir; kabul edilirse sepete eklenir.
 # İndirim sunucuda yeniden hesaplanır (src/tohumexpress/capraz.js). Panel: Ayarlar › Çapraz satış teklifleri.
+# Yeni ödeme sağlayıcıları (PayTR, iyzico, Paratika …): yalnız panelde açıkça seçilip etkinleştirilince devreye girer.
+# /api/odeme/durum yanıtında "saglayici" yoksa (Ziraat Katılım ya da kart kapalı) bu betik HİÇBİR ŞEY yapmaz; KART_JS ve ODEME_PRO aynen çalışır.
+ODEME_YENI_JS = """
+<script src="/api/odeme/istemci.js"></script>
+<script>/* ODEME_YENI */
+(function(){
+  var D=null,hz=false,adE=function(){return String(D&&D.ad||'ödeme kuruluşu').replace(/[<>&"]/g,'')};
+  var KIL='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>';
+  var uygula=function(){if(!D||!hz)return;var cf=document.querySelector('.cardwrap .cfields');if(!cf)return;
+    if(D.kartAlani){/* kart alanları sitede kalır (ODEME_PRO doğrulaması aynen); yalnız güven notu sağlayıcıya göre */
+      if(!cf.querySelector('.kDis'))cf.insertAdjacentHTML('afterbegin','<div class="kGuven kDis">'+KIL+'<span>'+(D.kartSunucuda?'Kart bilgileriniz şifreli bağlantıyla <b>'+adE()+'</b> ödeme altyapısına iletilir, sitemizde saklanmaz.':'Kart bilgileriniz tarayıcınızdan doğrudan <b>'+adE()+'</b> ödeme altyapısına gönderilir, sitemize gelmez.')+' Onay bankanızın 3D Secure ekranında yapılır. Tek çekim.</span></div>');
+      return}
+    cf.querySelectorAll('.f').forEach(function(x){x.style.display='none'});
+    if(!cf.querySelector('.kDis'))cf.insertAdjacentHTML('afterbegin','<div class="kGuven kDis">'+KIL+'<span>Kart bilgilerinizi siparişi onayladıktan sonra <b>'+adE()+'</b> güvenli ödeme sayfasında gireceksiniz. Kart bilgileriniz sitemize gelmez.</span></div>');
+    if(!cf.querySelector('.tkSec')){cf.insertAdjacentHTML('beforeend','<div class="tkSec"><div class="tkB">Taksit Seçenekleri</div><div class="tkR"><span class="tkC"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><b>Tek Çekim</b><span class="tkT"></span></div></div>');
+      var tT=cf.querySelector('.tkT'),gT=document.querySelector('.gTop'),yz=function(){if(tT&&gT)tT.textContent=gT.textContent};if(gT&&window.MutationObserver)new MutationObserver(yz).observe(gT,{childList:true,characterData:true,subtree:true});yz()}
+    window.teKartAl=function(){return {}}};
+  window.addEventListener('teKartHazir',function(){hz=true;setTimeout(uygula,0)});
+  var gonder=function(no,t){return fetch('/api/odeme/baslat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({no:no,t:t||window.__odT||''})}).then(function(r){return r.json().then(function(d){
+    if(!r.ok||!d.tip||!window.teOdemeGit)throw new Error(d.hata||'Ödeme başlatılamadı');var b=document.getElementById('payBtn');if(b)b.textContent='Ödeme sayfası açılıyor…';
+    window.teOdIfrKapat=function(){location.href='/odeme?tekrar='+encodeURIComponent(no)+'&t='+encodeURIComponent(t||window.__odT||'')};window.teOdemeGit(d)})})};
+  /* Kart alanı sitede olan sağlayıcı: kart sunucuya (POST /odeme/3d/siparis) ya da tarayıcıdan doğrudan sağlayıcının formuna gider */
+  var gonderK=function(no,t,kart){if(!kart||!kart.no||!window.teKartliOde)return Promise.reject(new Error('Kart bilgilerini kontrol edin.'));var b=document.getElementById('payBtn');if(b)b.textContent='Bankanıza yönlendiriliyor…';
+    return window.teKartliOde({sunucu:!!D.kartSunucuda,tur:'siparis',adres:'/api/odeme/baslat',govde:{no:no,t:t||window.__odT||''}},kart)};
+  fetch('/api/odeme/durum').then(function(r){return r.json()}).then(function(d){if(!d||!d.kart||!d.saglayici)return;
+    D=d;window.teKartOde=d.kartAlani?gonderK:gonder;if(window.teKartAl)hz=true;uygula();
+    var qs=new URLSearchParams(location.search),q=qs.get('tekrar'),qt=qs.get('t')||'';if(!q)return;
+    var ciz=function(){var m=document.querySelector('main');if(!m)return;var no=String(q).replace(/[^0-9]/g,''),st='height:48px;border:1.5px solid #dfe5dc;border-radius:12px;padding:0 14px;font:inherit;font-size:16px;width:100%;box-sizing:border-box';
+      var kf=d.kartAlani?'<div style="display:grid;gap:10px;margin:0 0 12px"><input id="rAd" placeholder="Kart üzerindeki ad soyad" autocomplete="cc-name" maxlength="50" aria-label="Kart üzerindeki ad soyad" style="'+st+'"><input id="rNo" placeholder="Kart numarası" inputmode="numeric" autocomplete="cc-number" maxlength="23" aria-label="Kart numarası" style="'+st+'"><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><input id="rSkt" placeholder="AA/YY" inputmode="numeric" maxlength="5" autocomplete="cc-exp" aria-label="Son kullanma tarihi" style="'+st+'"><input id="rCvv" placeholder="CVV" inputmode="numeric" maxlength="4" autocomplete="cc-csc" aria-label="Güvenlik kodu" style="'+st+'"></div></div>':'';
+      var ac=d.kartAlani?(d.kartSunucuda?'Kart bilgileriniz şifreli bağlantıyla '+adE()+' ödeme altyapısına iletilir, sitemizde saklanmaz; ardından bankanızın 3D Secure ekranında onaylayın.':'Kart bilgileriniz doğrudan '+adE()+' ödeme altyapısına gönderilir, sitemize gelmez; ardından bankanızın 3D Secure ekranında onaylayın.'):'Kart bilgilerinizi '+adE()+' güvenli ödeme sayfasında girip onaylayacaksınız.';
+      m.innerHTML='<div style="max-width:460px;margin:40px auto;padding:0 16px"><h1 class="serif" style="font-size:24px;margin:0 0 6px">Kartla ödemeyi tamamlayın</h1><p style="margin:0 0 16px;color:#5b6b60">Sipariş no <b>'+no+'</b>. '+ac+' Tek çekim.</p>'+kf+'<p id="rHata" role="alert" style="margin:0 0 10px;color:#b42318;font-weight:600;font-size:14px"></p><button id="rGo" type="button" style="width:100%;height:54px;border:0;border-radius:14px;background:var(--g,#1d6b34);color:#fff;font-weight:800;font-size:17px;cursor:pointer">Ödemeye geç</button></div>';
+      var g=function(i){return document.getElementById(i)},b=g('rGo'),hE=g('rHata');
+      if(d.kartAlani){g('rSkt').oninput=function(e){var x=e.target.value.replace(/\\D/g,'').slice(0,4);e.target.value=x.length>2?x.slice(0,2)+'/'+x.slice(2):x};g('rNo').oninput=function(e){e.target.value=e.target.value.replace(/\\D/g,'').slice(0,19).replace(/(\\d{4})(?=\\d)/g,'$1 ')}}
+      var kartAl=function(){var n=g('rNo').value.replace(/\\D/g,''),sk=g('rSkt').value.replace(/\\D/g,''),cv=g('rCvv').value.replace(/\\D/g,''),ad=g('rAd').value.trim(),t=0,c=false,ay=+sk.slice(0,2),yl=+sk.slice(2),nw=new Date(),yy=nw.getFullYear()%100,h='';
+        for(var i=n.length-1;i>=0;i--){var x=+n[i];if(c){x*=2;if(x>9)x-=9}t+=x;c=!c}
+        if(ad.length<3)h='Kart üzerindeki adı yazın.';else if(n.length<15||n.length>19||t%10)h='Kart numarasını kontrol edin.';else if(sk.length!==4||ay<1||ay>12||yl<yy||(yl===yy&&ay<nw.getMonth()+1))h='Son kullanma tarihini AA/YY biçiminde yazın.';else if(cv.length<3)h='Güvenlik kodunu (CVV) yazın.';
+        hE.textContent=h;return h?null:{ad:ad.slice(0,50),no:n,skt:sk,cvv:cv}};
+      b.onclick=function(){var k=null;if(d.kartAlani){k=kartAl();if(!k)return}b.disabled=true;b.textContent=d.kartAlani?'Bankanıza yönlendiriliyor…':'Ödeme sayfası açılıyor…';
+        (d.kartAlani?gonderK(q,qt,k):gonder(q,qt)).catch(function(e){b.disabled=false;b.textContent='Ödemeye geç';hE.textContent=String(e.message)})}};
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(ciz,0)});else ciz()
+  }).catch(function(){});
+})();
+</script>"""
+
 CAPRAZ_JS = """
 <style>/* CAPRAZ */
 .tkX{border:1px solid var(--line,#e2e6e3);border-radius:14px;background:#fff;padding:14px 16px;margin:12px 0 0}
@@ -702,7 +803,7 @@ CAPRAZ_JS = """
 .tkX .tm{margin:-4px 0 10px;color:#5b6660;font-size:13px;line-height:1.45}
 .tkX .tR{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center}
 .tkX .tI{width:56px;height:56px;border-radius:10px;border:1px solid #eceeec;background:#f7f8f6;object-fit:contain;display:block}.tkX .tI.yok{display:block;background:#f2f4f2 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='%23a3aca6' stroke-width='1.6'%3E%3Crect x='3' y='3' width='18' height='18' rx='3'/%3E%3Ccircle cx='9' cy='9' r='2'/%3E%3Cpath d='m21 15-5-5L5 21'/%3E%3C/svg%3E") center/22px no-repeat}
-.tkX .tA{font-size:13.5px;line-height:1.35;color:#17201a;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tkX .tA{font-size:13.5px;line-height:1.35;color:#17201a;overflow:hidden}
 .tkX .tF{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px;margin-top:3px}.tkX .tF b{font-size:14.5px;color:#17201a}.tkX .tF s{font-size:12.5px;color:#98a29c}.tkX .tF i{font-style:normal;font-size:11.5px;font-weight:700;color:#1d6b34;background:#eaf5ee;border-radius:6px;padding:1px 6px}
 .tkX .tE{height:36px;border:1.5px solid var(--g,#1f6b3a);background:var(--g,#1f6b3a);color:#fff;border-radius:10px;padding:0 14px;font:inherit;font-weight:700;font-size:13.5px;cursor:pointer;white-space:nowrap}.tkX .tE:hover{filter:brightness(1.08)}.tkX .tE.o{background:#fff;color:var(--g,#1f6b3a)}
 .tkX select{margin-top:10px;width:100%;height:38px;border:1px solid var(--line,#e2e6e3);border-radius:9px;padding:0 10px;font:inherit;font-size:13.5px;background:#fff}
@@ -818,7 +919,7 @@ var kur=function(){if(!K||!K.secenekler||!K.secenekler.length||document.getEleme
   if(o.tur==='tarih')return '<div class="kO" data-o="'+o.id+'">'+b+a+'<input type="date" data-k="'+o.id+'" min="'+new Date().toISOString().slice(0,10)+'"></div>';
   if(o.tur==='paragraf')return '<div class="kO" data-o="'+o.id+'">'+b+a+'<textarea data-k="'+o.id+'" maxlength="'+(o.uzunluk||1000)+'"></textarea></div>';
   return '<div class="kO" data-o="'+o.id+'">'+b+a+'<input type="text" data-k="'+o.id+'" maxlength="'+(o.uzunluk||200)+'"></div>'}).join('')+'<div class="kT" id="teKisT" hidden></div><div class="kH" id="teKisH"></div></div>';
- y.insertAdjacentHTML('afterend',h);var w=document.getElementById('teKis');
+ y.insertAdjacentHTML('afterend',h);var w=document.getElementById('teKis');if(sl==='kendi-toprak-karisimini-olustur')w.insertAdjacentHTML('beforebegin','<div class="options-main"></div>');/* Ürün Bul: Bilge Bey karışım kartı buraya (widget ikas yapısını arar) */
  w.addEventListener('change',function(e){var k=e.target.dataset.k;if(!k)return;S[k]=e.target.type==='checkbox'?e.target.checked:e.target.value;ciz()});w.addEventListener('input',function(e){var k=e.target.dataset.k;if(k&&e.target.type!=='checkbox'&&e.target.tagName!=='SELECT')S[k]=e.target.value});
  w.addEventListener('click',function(e){var b=e.target.closest('.kR button');if(!b)return;var r=b.parentNode,k=r.dataset.k,o=K.secenekler.filter(function(x){return x.id===k})[0];if(r.dataset.t==='renk'){r.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b&&!x.classList.contains('on'))});var on=r.querySelector('.on');S[k]=on?on.dataset.v:''}else{if(!b.classList.contains('on')&&o.max&&r.querySelectorAll('.on').length>=o.max){document.getElementById('teKisH').textContent='“'+o.baslik+'” için en çok '+o.max+' seçim yapabilirsiniz.';return}b.classList.toggle('on');S[k]=[].map.call(r.querySelectorAll('.on'),function(x){return x.dataset.v})}document.getElementById('teKisH').textContent='';ciz()});ciz()};
 window.teKisAnahtar=function(s){if(!K||!document.getElementById('teKis')||String(s).split('|')[0]!==sl)return s;var h=document.getElementById('teKisH');h.textContent='';var sat=[];
@@ -873,7 +974,7 @@ def kart_odeme(h, f):
     h = h.replace(a, "  if (!eft && window.teKartOde) { $('#payBtn').textContent = 'Bankaya yönlendiriliyor…'; try { await window.teKartOde(no, '', window.__kart || null); window.__kart = null; } catch (err) { $('#payBtn').disabled = false; alert(err.message + ' Siparişiniz ' + no + ' numarasıyla kaydedildi; Siparişlerim sayfasından tekrar ödeme yapabilir ya da bizi arayabilirsiniz.'); } return; }\n" + a, 1)
     h = h.replace("  $('#payTx').textContent = (($('input[name=od]:checked') || {}).value === 'eft') ? 'Siparişi oluştur · ' + para(g) : para(g) + ' öde';",
                   "  { const od = ($('input[name=od]:checked') || {}).value; $('#payTx').textContent = !od ? 'Ödeme yöntemini seçin' : od === 'eft' ? 'Siparişi oluştur · ' + para(g) : para(g) + ' öde'; }", 1)
-    return h.replace('</body>', KART_JS + ODEME_PRO + '</body>', 1)
+    return h.replace('</body>', KART_JS + ODEME_PRO + ODEME_YENI_JS + '</body>', 1)
 
 def marka_yorum(h):
     return h.replace('</body>', MARKA_YORUM + '</body>', 1) if 'QM = (QS.get(' in h else h
@@ -883,50 +984,126 @@ def _matbaa():  # Tema havuzu: Matbaa ve Promosyon şablon seti (/~matbaa/…)
     sp = _iu.spec_from_file_location('matbaa_sablon', os.path.join(KOK, 'scripts', 'matbaa-sablon.py')); m = _iu.module_from_spec(sp); sp.loader.exec_module(m)
     return m.dosyalar()
 
-def worker_kodu():
+def _petshop():  # Tema havuzu: Pet Shop şablon seti (/~petshop/…)
+    import importlib.util as _iu
+    sp = _iu.spec_from_file_location('petshop_sablon', os.path.join(KOK, 'scripts', 'petshop-sablon.py')); m = _iu.module_from_spec(sp); sp.loader.exec_module(m)
+    return m.dosyalar()
+
+def _giyim():  # Tema havuzu: Giyim şablon seti (/~giyim/…)
+    import importlib.util as _iu
+    sp = _iu.spec_from_file_location('giyim_sablon', os.path.join(KOK, 'scripts', 'giyim-sablon.py')); m = _iu.module_from_spec(sp); sp.loader.exec_module(m)
+    return m.dosyalar()
+
+def _platform():  # Tema havuzu: İş Makinesi Kiralama şablon seti (/~platform/…; talep toplama, sepet/ödeme yok)
+    import importlib.util as _iu
+    sp = _iu.spec_from_file_location('platform_sablon', os.path.join(KOK, 'scripts', 'platform-sablon.py')); m = _iu.module_from_spec(sp); sp.loader.exec_module(m)
+    return m.dosyalar()
+
+def _market():  # Tema havuzu: Market şablon seti (/~market/…)
+    import importlib.util as _iu
+    sp = _iu.spec_from_file_location('market_sablon', os.path.join(KOK, 'scripts', 'market-sablon.py')); m = _iu.module_from_spec(sp); sp.loader.exec_module(m)
+    return m.dosyalar()
+
+# Tema demolarının (matbaa, petshop, giyim, market, platform) ikili görselleri Worker paketine gömülmez: yayın sırasında sitenin KV'sine
+# 'tema-gorsel:<sha>' anahtarıyla yazılır (Cloudflare REST bulk API); paket 10 MB gzip sınırına sayılmaz. F'de yerine
+# [tür, 2, '<sha>'] işareti kalır: F[yol] varlık denetimleri aynı çalışır, worker içeriği env.SIPARIS'ten verir.
+# (Workers Static Assets denendi; yükleme oturumu bu ortamın vekil sunucusundan geçemiyor.)
+def tema_dosyalari():
+    T = {}
+    for fn in (_matbaa, _petshop, _giyim, _market, _platform): T.update(fn())
+    return T
+def tema_gorsel_ayir(F, T, taban, kv):
+    if kv is None: return 0, 0
+    n = b = 0
+    for k, v in T.items():
+        if k in taban or F.get(k) is not v or v[1] != 1 or not str(v[0]).startswith('image/'): continue
+        veri = base64.b64decode(v[2]); sha = hashlib.sha256(veri).hexdigest()[:24]
+        kv['tema-gorsel:' + sha] = v[2]; F[k] = [v[0], 2, sha]; n += 1; b += len(veri)
+    print('tema görselleri KV için ayrıldı:', n, 'dosya,', b // 1024, 'KB')
+    return n, b
+# Hız (9 Aralık 2026): paket 28 MB'a çıkmıştı; her yeni Worker örneği bunu okuyup ayrıştırırken istekler 1–2 sn bekliyordu
+# (menü görselleri, Ürün Bul). Sık kullanılmayan büyük dosyalar pakete gömülmez, KV'ye yazılır:
+#  - sitenin kendi görselleri → [tür, 2, sha] ('tema-gorsel:<sha>'; worker KV'den verir, kenar önbelleğinde tutar)
+#  - tema demolarının metin dosyaları (tema başına bir paket) ve yönetim paneli → [tür, 3, '<paket anahtarı>']; worker ilk
+#    gerektiğinde paketi bir kez okur ve F'yi yerinde doldurur (bkz. worker.js > paketYukle).
+def paket_disi_ayir(F, T, taban, kv):
+    if kv is None: return
+    n = b = 0
+    for k, v in list(F.items()):
+        if k in taban and v[1] == 1 and str(v[0]).startswith('image/'):
+            veri = base64.b64decode(v[2]); sha = hashlib.sha256(veri).hexdigest()[:24]
+            kv['tema-gorsel:' + sha] = v[2]; F[k] = [v[0], 2, sha]; n += 1; b += len(veri)
+    gruplar = {}
+    for k, v in F.items():
+        if v[1] != 0: continue
+        if k not in taban and k.startswith('/~'): gruplar.setdefault('tema-' + k.split('/')[1][1:], {})[k] = v[2]
+        elif k == '/tohumexpress-panel.html': gruplar.setdefault('panel', {})[k] = v[2]
+    for ad, d in gruplar.items():
+        govde = json.dumps(d, ensure_ascii=False, sort_keys=True).encode('utf-8')
+        anahtar = 'site-paket:' + ad + ':' + hashlib.sha256(govde).hexdigest()[:24]
+        kv[anahtar] = base64.b64encode(govde).decode()
+        for k in d: F[k] = [F[k][0], 3, anahtar]
+        b += len(govde)
+    print('paket dışı (KV):', n, 'görsel,', len(gruplar), 'metin paketi,', b // 1024, 'KB')
+def kv_yukle(kv_id, kv):
+    """Tema görsellerini sitenin KV'sine tek bulk istekle yazar (base64). Başarısızsa yayın yapılmaz."""
+    import urllib.request
+    if not kv: return
+    govde = json.dumps([{'key': k, 'value': v, 'base64': True} for k, v in kv.items()]).encode()
+    r = urllib.request.Request('https://api.cloudflare.com/client/v4/accounts/%s/storage/kv/namespaces/%s/bulk' % (HESAP, kv_id), data=govde, method='PUT',
+                               headers={'Content-Type': 'application/json', 'Authorization': 'Bearer ' + os.environ.get('CLOUDFLARE_API_TOKEN', 'proxy-injected')})
+    j = json.loads(urllib.request.urlopen(r, timeout=120).read())
+    if not j.get('success'): sys.exit('Hata: tema görselleri KV\'ye yazılamadı, yayın yapılmadı: %s' % j.get('errors'))
+    print('tema görselleri KV\'ye yazıldı:', len(kv), 'anahtar')
+
+def worker_kodu(kv=None):
     U = urunler()
-    F = dosyalar()
-    F.update(_matbaa())
+    F = dosyalar(); taban = set(F)
+    T = tema_dosyalari(); F.update(T)
+    tema_gorsel_ayir(F, T, taban, kv)
+    KA = kat_altlar(F)  # paket dışı ayrılmadan önce (panel dahil tüm sayfalardaki bağlantılar)
+    paket_disi_ayir(F, T, taban, kv)
     bas = '\n'.join([
         '// --- yayın betiğinin eklediği veriler ---',
         'const F = ' + json.dumps(F, ensure_ascii=False) + ';',
         'const URUNLER = new Set(' + json.dumps(U) + ');',
         'const YONLENDIR = ' + json.dumps(YONLENDIR, ensure_ascii=False) + ';',
+        'const KAT_ALTLAR = ' + json.dumps(KA, ensure_ascii=False, separators=(',', ':')) + ';',
         'const GIZLI = new Set(' + json.dumps(GIZLI) + ');',
         'const BASE = ' + json.dumps(temel(), ensure_ascii=False, separators=(',', ':')) + ';',
         'const URUN_PARCA = ' + json.dumps(yorum_ekle(URUN_PARCA), ensure_ascii=False, separators=(',', ':')) + ';',
         'const KAT_METIN = ' + json.dumps(json.load(open(os.path.join(KOK, 'veri/tohumexpress/kategori-metin.json'), encoding='utf-8')), ensure_ascii=False, separators=(',', ':')) + ';',
         'const KAT_SEO = ' + json.dumps(kat_seo(), ensure_ascii=False, separators=(',', ':')) + ';',
         'const BLOG_STATIK = ' + json.dumps([{k: y.get(k) for k in ('slug', 'baslik', 'meta', 'ozet', 'kategori', 'icerik', 'sss')} for y in json.load(open(os.path.join(VERI, 'blog', 'yazilar.json'), encoding='utf-8'))], ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';',
+        # Toprağını Hazırla: bitkiye özel karışım tablosu (src/tohumexpress/karisim.js > /urunbul/tarif; dosya yoksa boş)
+        'const KARISIM_FORMUL = ' + (json.dumps(json.load(open(os.path.join(KOK, 'veri/tohumexpress/karisim-formuller.json'), encoding='utf-8')), ensure_ascii=False, separators=(',', ':')) if os.path.exists(os.path.join(KOK, 'veri/tohumexpress/karisim-formuller.json')) else 'null') + ';',
+        'const MARKA_SEO = ' + (json.dumps(json.load(open(os.path.join(KOK, 'veri/tohumexpress/marka-seo.json'), encoding='utf-8')), ensure_ascii=False, separators=(',', ':')) if os.path.exists(os.path.join(KOK, 'veri/tohumexpress/marka-seo.json')) else '{}') + ';',
         'const ALT_METIN = ' + (json.dumps(json.load(open(os.path.join(KOK, 'veri/tohumexpress/alt-kategori-metin.json'), encoding='utf-8')), ensure_ascii=False, separators=(',', ':')) if os.path.exists(os.path.join(KOK, 'veri/tohumexpress/alt-kategori-metin.json')) else '{}') + ';',
         ''])
     w = open(os.path.join(SRC, 'worker.js'), encoding='utf-8').read()
     w = w.replace("from './katalog-api.js'", "from '" + os.path.join(SRC, 'katalog-api.js') + "'").replace("from './siparis-api.js'", "from '" + os.path.join(SRC, 'siparis-api.js') + "'").replace("from './yetki-api.js'", "from '" + os.path.join(SRC, 'yetki-api.js') + "'").replace("from './oturum.js'", "from '" + os.path.join(SRC, 'oturum.js') + "'").replace("from './kargonomi-api.js'", "from '" + os.path.join(SRC, 'kargonomi-api.js') + "'").replace("from './canli.js'", "from '" + os.path.join(SRC, 'canli.js') + "'").replace("from './google.js'", "from '" + os.path.join(SRC, 'google.js') + "'").replace("from './eposta.js'", "from '" + os.path.join(SRC, 'eposta.js') + "'").replace("from './temizlik.js'", "from '" + os.path.join(SRC, 'temizlik.js') + "'").replace("from './blog-api.js'", "from '" + os.path.join(SRC, 'blog-api.js') + "'").replace("from './uye-api.js'", "from '" + os.path.join(SRC, 'uye-api.js') + "'").replace("from './indexnow.js'", "from '" + os.path.join(SRC, 'indexnow.js') + "'").replace("from './hatirlatma.js'", "from '" + os.path.join(SRC, 'hatirlatma.js') + "'").replace("from './gorsel.js'", "from '" + os.path.join(SRC, 'gorsel.js') + "'")
-    w = re.sub(r"from '\./([\w-]+\.js)'", lambda m: "from '" + os.path.join(SRC, m.group(1)) + "'", w)  # kalan tüm yerel modüller (ör. sms.js)
+    w = re.sub(r"from '\./([\w/-]+\.js)'", lambda m: "from '" + os.path.join(SRC, m.group(1)) + "'", w)  # kalan tüm yerel modüller (ör. sms.js)
     i = w.index('const KAPALI')
     return w[:i] + bas + w[i:]
 
-YER_TUTUCU = 'ornek-magaza.com'  # kod ve şablonlardaki alan adı yer tutucusu; yayında TE_ALAN_ADI ile değişir
-
-def alan_uygula(kod):
-    alan = ayar.deger('TE_ALAN_ADI')
-    return kod.replace(YER_TUTUCU, alan) if alan else kod
-
 def main():
+    if len(sys.argv) > 1 and sys.argv[1].startswith('-') and not (len(sys.argv) > 2 and sys.argv[1] == '--yerel'):
+        sys.exit('Hata: bilinmeyen ya da eksik seçenek (--yerel <klasör>). Yayın yapılmadı.')
     if len(sys.argv) > 2 and sys.argv[1] == '--yerel':
-        open(os.path.join(sys.argv[2], 'worker.mjs'), 'w', encoding='utf-8').write(alan_uygula(worker_kodu())); print('worker.mjs yazıldı'); return
-    hesap, ad, kv, alan = ayar.zorunlu('CLOUDFLARE_HESAP_ID', 'TE_WORKER_ADI', 'TE_KV_ID', 'TE_ALAN_ADI')
-    d = tempfile.mkdtemp(prefix='magaza-')
-    open(os.path.join(d, 'worker.js'), 'w', encoding='utf-8').write(alan_uygula(worker_kodu()))
-    cfg = {'name': ad, 'main': 'worker.js', 'compatibility_date': '2025-09-01', 'workers_dev': True, 'preview_urls': False,
-           'kv_namespaces': [{'binding': 'SIPARIS', 'id': kv}],
-           'durable_objects': {'bindings': [{'name': 'CANLI', 'class_name': 'Canli'}, {'name': 'GORSEL', 'class_name': 'Gorsel'}]}, 'triggers': {'crons': ['5 6 * * *', '12 * * * *']},
-           'migrations': [{'tag': 'v1', 'new_sqlite_classes': ['Canli']}, {'tag': 'v2', 'new_sqlite_classes': ['Gorsel']}]}
-    if ayar.deger('TE_ALAN_BAGLA').lower() in ('1', 'evet', 'true'):  # alan adı bu Cloudflare hesabındaysa Worker'a özel alan olarak bağla
-        cfg['routes'] = [{'pattern': alan, 'custom_domain': True}, {'pattern': 'www.' + alan, 'custom_domain': True}]
-    json.dump(cfg, open(os.path.join(d, 'wrangler.json'), 'w'))
+        kv = {}; open(os.path.join(sys.argv[2], 'worker.mjs'), 'w', encoding='utf-8').write(worker_kodu(kv))
+        json.dump([{'key': k, 'value': v, 'base64': True} for k, v in kv.items()], open(os.path.join(sys.argv[2], 'tema-kv.json'), 'w')); print('worker.mjs ve tema-kv.json yazıldı'); return
+    d = tempfile.mkdtemp(prefix='tohumexpress-')
+    kv = {}; open(os.path.join(d, 'worker.js'), 'w', encoding='utf-8').write(worker_kodu(kv))
+    kv_yukle('KV_KIMLIGI', kv)  # önce görseller: yeni worker yayına çıktığında KV'de hazır olsun
+    json.dump({'name': 'tohumexpress', 'main': 'worker.js', 'compatibility_date': '2025-09-01', 'workers_dev': False, 'preview_urls': False,
+               'kv_namespaces': [{'binding': 'SIPARIS', 'id': 'KV_KIMLIGI'}],
+               'services': [{'binding': 'BILGE', 'service': 'hasturk-arama'}],  # Bilge Bey: soru bu bağla iletilir (bkz. src/tohumexpress/bilge.js)
+               'durable_objects': {'bindings': [{'name': 'CANLI', 'class_name': 'Canli'}, {'name': 'GORSEL', 'class_name': 'Gorsel'}]}, 'triggers': {'crons': ['5 6 * * *', '12 * * * *']},
+               'migrations': [{'tag': 'v1', 'new_sqlite_classes': ['Canli']}, {'tag': 'v2', 'new_sqlite_classes': ['Gorsel']}]},
+              open(os.path.join(d, 'wrangler.json'), 'w'))
     print('yayınlanıyor...')
-    env = {**os.environ, 'CLOUDFLARE_ACCOUNT_ID': hesap}
+    env = {**os.environ, 'CLOUDFLARE_ACCOUNT_ID': HESAP}
+    env.setdefault('CLOUDFLARE_API_TOKEN', 'proxy-injected')
     r = subprocess.run(['npx', '-y', 'wrangler@4', 'deploy'], cwd=d, env=env)
     shutil.rmtree(d, ignore_errors=True)
     sys.exit(r.returncode)

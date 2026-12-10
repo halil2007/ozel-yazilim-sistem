@@ -38,6 +38,12 @@ yerinde yer tutucular durur. Bu bilgiler kurulumdan sonra yönetim panelinden gi
 - Ayarlar: mağaza bilgileri, kargo, ödeme, e-posta (SMTP), SMS (NetGSM), mesaj şablonları, ölçüm ve reklam
   (GA4, Meta, TikTok), eklentiler, SEO, temalar, kullanıcılar ve izinler, API anahtarları ve webhook'lar
 - Tema: ana sayfa kodsuz düzenleme ve **tema havuzu**. Havuzdaki temalar her sitede görünür ve tek tıkla etkinleşir.
+  Hazır temalar: Tohum Express (tarım), İlaçlama Pompası, Matbaa ve Promosyon, Pet Shop, Market, Giyim ve İş Makinesi
+  Kiralama (talep toplama). Tema dosyaları `veri/<tema>/` altındadır; renkler panelden türetilebilir.
+- Ödeme altyapısı: Ziraat Katılım sanal POS'un yanında seçilebilir sağlayıcılar (iyzico, PayTR, Sipay, Paratika,
+  Moka United, QNBpay, Paynkolay, Esnekpos, Lidio, Tami, Tosla) `src/tohumexpress/odeme/` altında.
+- E-posta takibi: müşteriye giden e-postalarda gönderildi, açıldı ve tıklandı bilgisi (sipariş ve terk edilmiş sepet
+  detayında).
   "Matbaa ve Promosyon" teması seçilince Baskı uygulaması da otomatik açılır.
 
 **Uygulamalar (panelden açılır)**

@@ -1,10 +1,10 @@
 // Mağaza bilgileri ve kargo eşiği/ücreti (Ayarlar › Mağaza bilgileri, Ayarlar › Kargo): KV "ayar:magaza".
 // Sayfalar yayın betiğiyle varsayılan değerlerle üretilir; değer değişince sunucu HTML'i gönderirken metinleri ve hesap sabitlerini günceller.
 // Sipariş, ödeme, kupon hesapları da buradaki değerleri kullanır (AKTIF canlı bağlantı).
-export const VARSAYILAN = { esik: 975, kargo: 110, tel: '0500 000 00 00', wa: '0500 000 00 00', eposta: 'info@ornek-magaza.com', adres: '[FİRMA ADRESİ]', calisma: 'Hafta içi 09:00–18:00', instagram: '', facebook: '', youtube: '', tiktok: '' };
+export const VARSAYILAN = { esik: 975, kargo: 110, tel: '0500 000 00 00', wa: '0500 000 00 00', eposta: 'info@ornek-magaza.com', adres: 'FİRMA ADRES, 00000 İLÇE / İL', calisma: 'Hafta içi 09:00–18:00', instagram: '', facebook: '', youtube: '', tiktok: '' };
 export let AKTIF = { ...VARSAYILAN };
 let BEL = null, BT = 0;
-export const magazaAdi = (host) => /ilaclamapompasi/.test(String(host || '')) ? 'İlaçlama Pompası' : 'Tohum Express';
+export const magazaAdi = (host) => /ilaclamapompasi|ornek-magaza2/.test(String(host || '')) ? 'İlaçlama Pompası' : 'Tohum Express';
 export async function magazaAyar(env, taze) {
   if (!taze && BEL && Date.now() - BT < 30e3) return BEL;
   let k = {}; try { k = (env && env.SIPARIS && (await env.SIPARIS.get('ayar:magaza', 'json'))) || {}; } catch (e) {}
@@ -25,7 +25,7 @@ export function magazaUygula(h, m) {
   if (m.tel && m.tel !== V.tel) { const r = telRakam(m.tel); h = h.replace(new RegExp(rx(V.tel), 'g'), () => gv(m.tel)).replace(/tel:\+?9?0?5000000000/g, 'tel:+90' + r).replace(/05000000000/g, '0' + r); }
   if (m.wa && m.wa !== V.wa) { const r = telRakam(m.wa); h = h.replace(/wa\.me\/905000000000/g, 'wa.me/90' + r).replace(/905000000000/g, '90' + r); }
   if (m.eposta && m.eposta !== V.eposta) h = h.replace(new RegExp(rx(V.eposta), 'g'), () => gv(m.eposta));
-  if (m.adres && m.adres !== V.adres) h = h.replace(new RegExp(rx(V.adres), 'g'), () => gv(m.adres)).replace(/\[FİRMA ADRESİ\]/g, () => gv(m.adres)).replace(/\[FİRMA ADRESİ\]/g, () => gv(m.adres));
+  if (m.adres && m.adres !== V.adres) h = h.replace(new RegExp(rx(V.adres), 'g'), () => gv(m.adres)).replace(/FİRMA ADRES 00000 İLÇE \/ İL/g, () => gv(m.adres)).replace(/FİRMA ADRES, İLÇE \/ İL/g, () => gv(m.adres));
   if (m.calisma && m.calisma !== V.calisma) h = h.replace(new RegExp(rx(V.calisma), 'g'), () => gv(m.calisma));
   return h;
 }

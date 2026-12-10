@@ -1,5 +1,5 @@
 /*! Mağaza arama widget'ı — ikas için. Tek satırla eklenir (async: sitenin büyük paketlerini beklemeden çalışır):
- *  <script src="https://ORNEK-ARAMA-WORKER.workers.dev/pm-search.js" async fetchpriority="high"><\/script>
+ *  <script src="https://arama-worker.hesabiniz.workers.dev/pm-search.js" async fetchpriority="high"><\/script>
  *  Kaynak: widget/pm-search.js — derleme: node scripts/build-widget.mjs
  *  İsteğe bağlı data-* ayarları:
  *   data-selector  hangi arama kutuları yakalansın (CSS seçici)

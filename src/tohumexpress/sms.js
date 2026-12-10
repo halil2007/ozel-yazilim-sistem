@@ -99,7 +99,7 @@ const SITE = 'ornek-magaza.com', MAGAZA = 'Tohum Express';
 const tl = (n) => (+n || 0).toLocaleString('tr-TR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 export const SMS_SABLON = {
   olustu: (o) => o.odeme === 'eft' && o.durum === 'odeme_bekleniyor'
-    ? `Değerli müşterimiz, ${o.no} numaralı siparişiniz alındı. Tutar: ${tl(o.toplam)} TL. Havale/EFT bilgileri: [FİRMA UNVANI] IBAN: TR00 0000 0000 0000 0000 0000 00. Açıklamaya sipariş numaranızı (${o.no}) yazın. ${MAGAZA}`
+    ? `Değerli müşterimiz, ${o.no} numaralı siparişiniz alındı. Tutar: ${tl(o.toplam)} TL. Havale/EFT bilgileri: FİRMA UNVANI IBAN: TR00 0000 0000 0000 0000 0000 00. Açıklamaya sipariş numaranızı (${o.no}) yazın. ${MAGAZA}`
     : `Değerli müşterimiz, ${o.no} numaralı siparişiniz alındı. Tutar: ${tl(o.toplam)} TL. Siparişinizi ${SITE}/hesabim adresinden takip edebilirsiniz. ${MAGAZA}`,
   hazir: (o) => `Değerli müşterimiz, ${o.no} numaralı siparişiniz hazırlanıyor, kısa süre içinde kargoya verilecek. ${MAGAZA}`,
   kargo: (o) => `Değerli müşterimiz, ${o.no} numaralı siparişiniz ${o.kargo ? o.kargo + ' ile ' : ''}kargoya verildi.${o.takip ? ' Takip no: ' + o.takip + '.' : ''}${o.url ? ' ' + o.url : ''} ${MAGAZA}`,

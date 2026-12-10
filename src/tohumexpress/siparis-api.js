@@ -10,9 +10,10 @@ import { olcumIz, olcumSatis } from './olcum.js';
 import { onsiparisBul, onsiparisSatis } from './onsiparis.js';
 import { kisiselSetler, kisiselHesapla } from './kisisel.js';
 import { hediyeKarti, hediyeDus, hediyeIade } from './siparis-ek.js';
-import { epostaOlay, sipEpostalari, sipEpostaHtml, EPOSTA_AD, SABLON } from './eposta.js';
+import { epostaOlay, sipEpostalari, sipEpostaHtml, epostaIzOku, EPOSTA_AD, SABLON } from './eposta.js';
 import { smsSiparisSec, smsSiparisGonder } from './sms.js';
 import { posAyar, kartAcik, odemeAnahtari } from './pos.js';
+import { kartHerhangiAcik } from './odeme/akis.js'; // Ziraat kapalıyken panelde seçili yeni sağlayıcı
 import { sepetSiparis, kartBekleyen } from './sepet-terk.js';
 import { teklifIndirimi, teklifSatis } from './capraz.js';
 import { kampanyaHesapla, kampanyaKuponu, kampanyaKullan } from './kampanya.js';
@@ -55,7 +56,7 @@ export async function siparisKaydet(req, env, BASE, j, ctx) {
     const b = birimFiyat(x[0], BASE, K), n = Math.max(1, Math.min(999, parseInt(x[1], 10) || 1));
     const bz = await baskiZorunlu(env, String(x[0]).split('~')[0].split('|')[0]); // baskı şablonlu ürün yalnız yapılandırıcı seçimleriyle (fiyat sunucuda) satılır
     if (bz && !String(x[0]).includes('~')) return j({ hata: 'Baskı ürününün seçimleri bulunamadı; ürünü sepete yeniden ekleyin: ' + metin(x[2] || x[0], 80) }, 409);
-    if (!String(x[0]).includes('~')) { const sl0 = String(x[0]).split('|')[0], set0 = (K[sl0] || {}).kisisel && SETLER.find((y) => y.id === K[sl0].kisisel); if (set0 && set0.enAz) return j({ hata: 'Bu ürün seçimlerle sipariş edilir; ürün sayfasından seçimlerinizi yapıp sepete yeniden ekleyin: ' + metin(x[2] || x[0], 80) }, 409); } // en az seçim zorunlu kişiselleştirme
+    if (!String(x[0]).includes('~')) { const sl0 = String(x[0]).split('|')[0], set0 = (K[sl0] || {}).kisisel && SETLER.find((y) => y.id === K[sl0].kisisel); if (set0 && set0.enAz) return j({ hata: 'Bu ürün seçimlerle sipariş edilir; ürün sayfasından seçimlerinizi yapıp sepete yeniden ekleyin: ' + metin(x[2] || x[0], 80) }, 409); } // ör. kendi toprak karışımı bileşensiz satılmaz
     let kis = null; if (String(x[0]).includes('~')) { const sl = String(x[0]).split('~')[0].split('|')[0], set = SETLER.find((y) => y.id === (K[sl] || {}).kisisel), k0 = KS[x[0]]; if (!k0) return j({ hata: 'Kişiselleştirilmiş ürünün seçimleri bulunamadı; ürünü sepete yeniden ekleyin.' }, 409); kis = set && !bz && !(k0.secim && k0.secim.baski) ? kisiselHesapla(set, k0.secim) : await baskiHesapla(env, x[0], k0.secim, b); if (kis.hata) return j({ hata: kis.hata }, 422); } // set yoksa: Uygulamalar › Baskı ve Promosyon Stüdyosu
     if (!b || !b.aktif) return j({ hata: 'ürün satışta değil: ' + metin(x[2] || x[0], 80) }, 409);
     { const sl = String(x[0]).split('~')[0].split('|')[0], ku = K[sl] || {}; // Ürün › sepet başına en az / en çok adet (ürünün tüm seçenekleri birlikte)
@@ -96,7 +97,7 @@ export async function siparisKaydet(req, env, BASE, j, ctx) {
   const hdU = OD.hediye ? +OD.hediye.ucret || 0 : 0; // hediye paketi ücreti
   const hTut = hk ? yuvarla(Math.max(0, Math.min(+hk.bakiye || 0, ara + hdU - indirim - puanK))) : 0, tamHediye = hk && yuvarla(ara + kargo + hdU - indirim - puanK - hTut) <= 0;
   const bedava = !tamHediye && ara <= 0 && yuvarla(ara + kargo + hdU - indirim - puanK - hTut) <= 0; // ücretsiz ürün (ör. 0 TL dijital rehber): ödeme adımı yok, sipariş hemen onaylanır
-  const f = v.fatura || {}, simdi = new Date().toISOString(), kartla = !tamHediye && !bedava && v.odeme === 'kart' && kartAcik(await posAyar(env));
+  const f = v.fatura || {}, simdi = new Date().toISOString(), kartla = !tamHediye && !bedava && v.odeme === 'kart' && (kartAcik(await posAyar(env)) || (await kartHerhangiAcik(env)));
   let cariB = null; if (!tamHediye && !bedava && v.odeme === 'cari') { const cr = await cariKontrol(env, await uyeOturum(req, env), yuvarla(ara + kargo + hdU - indirim - puanK - hTut)); if (cr.hata) return j({ hata: cr.hata }, 422); cariB = cr.b; } // Bayi: açık hesap (cari)
   const kayit = {
     no: n, tarih: simdi, guncelleme: simdi, durum: tamHediye || cariB || bedava ? 'yeni' : 'odeme_bekleniyor', odeme: tamHediye ? 'hediye_karti' : cariB ? 'cari' : bedava ? 'ucretsiz' : kartla ? 'kart' : 'eft', hediye_karti: hk ? { kod: hk.kod, tutar: hTut } : undefined, // kartta banka onayıyla 'yeni' olur (pos.js)
@@ -157,7 +158,7 @@ const adresDisa = (a) => ({ name: a.ad || null, phone: a.tel || null, city: a.il
 export const siparisDisa = (o) => ({
   order_no: o.no, created_at: o.tarih, updated_at: o.guncelleme || o.tarih, status: o.durum,
   payment_method: { kart: 'card', kapida: 'cash_on_delivery', nakit: 'cash', hediye_karti: 'gift_card', cari: 'open_account', ucretsiz: 'free' }[o.odeme] || 'bank_transfer', gift_card: o.hediye_karti ? { code: o.hediye_karti.kod, amount: o.hediye_karti.tutar } : null, payment_status: o.odeme_durum || null, coupon_code: o.kupon || (o.kampanyalar || []).map((x) => x.kod).find(Boolean) || null, offer: o.teklif ? { id: o.teklif.id, line: o.teklif.urun, percent: o.teklif.oran, amount: o.teklif.indirim } : null, campaigns: (o.kampanyalar || []).map((x) => ({ id: x.id, title: x.baslik, amount: x.tutar, free_shipping: !!x.kargo, code: x.kod || null })), store_credit_used: o.puan_kullanilan || 0,
-  card_payment: o.odeme_bilgi ? { provider: o.odeme_bilgi.saglayici, transaction_id: o.odeme_bilgi.islem, auth_code: o.odeme_bilgi.onay, card: o.odeme_bilgi.kart, paid_at: o.odeme_bilgi.tarih, refunds: (o.pos_iade || []).map((x) => ({ type: x.tip === 'iptal' ? 'void' : 'refund', amount: x.tutar, at: x.t })) } : null, channel: o.kanal || 'web', source: o.kaynak || null, delivery: o.teslim || 'kargo', currency: o.para || 'TRY',
+  card_payment: o.odeme_bilgi ? { provider: o.odeme_bilgi.saglayici, transaction_id: o.odeme_bilgi.islem, auth_code: o.odeme_bilgi.onay, card: o.odeme_bilgi.kart, paid_at: o.odeme_bilgi.tarih, refunds: (o.pos_iade || []).map((x) => ({ type: x.tip === 'iptal' ? 'void' : 'refund', amount: x.tutar, at: x.t, ...(x.talep ? { pending: true } : {}) })), ...(o.pos_iade_belirsiz ? { refund_uncertain: { type: o.pos_iade_belirsiz.tip === 'iptal' ? 'void' : 'refund', amount: o.pos_iade_belirsiz.tutar, at: o.pos_iade_belirsiz.t } } : {}) } : null, ...(o.pos_uyari && o.pos_uyari.length ? { payment_warnings: o.pos_uyari.map((u) => ({ type: u.tur, transaction_id: u.islem, provider: u.saglayici, message: u.mesaj, at: u.t })) } : {}), channel: o.kanal || 'web', source: o.kaynak || null, delivery: o.teslim || 'kargo', currency: o.para || 'TRY',
   subtotal: o.ara_toplam, shipping_fee: o.kargo, discount: o.indirim || 0, total: o.toplam,
   customer: { name: o.musteri.ad, phone: o.musteri.tel, email: o.musteri.eposta || null },
   shipping_address: adresDisa(o.teslimat || {}),
@@ -238,13 +239,19 @@ export async function siparisApi(req, env, p, BASE, j, ctx, kim) {
   }
   const me = p.match(/^\/orders\/(\d+)\/emails(?:\/([a-z0-9]{1,16}))?$/);
   if (me && req.method === 'GET') { if (me[2]) { let h = await sipEpostaHtml(env, me[1], me[2]); if (!h && /^s[a-z]+$/.test(me[2])) { const o2 = await env.SIPARIS.get('siparis:' + me[1], 'json'), tur = { smusterisiparis: 'musteri_siparis', smusterikargo: 'musteri_kargo', smusteriteslim: 'musteri_teslim', smusteriiptal: 'musteri_iptal' }[me[2]]; if (o2 && tur) h = SABLON[tur](o2).html; } return h ? new Response('<base target="_blank">' + h, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'Content-Security-Policy': "default-src 'none'; img-src https: data:; style-src 'unsafe-inline'; base-uri 'none'" } }) : j({ hata: 'bulunamadı' }, 404); }
-    const L = (await sipEpostalari(env, me[1])).map((x) => ({ ...x, ad: EPOSTA_AD[x.tur] || x.tur })), o2 = await env.SIPARIS.get('siparis:' + me[1], 'json'), var_ = new Set(L.map((x) => x.tur));
+    const L = await Promise.all((await sipEpostalari(env, me[1])).map(async (x) => ({ ...x, ad: EPOSTA_AD[x.tur] || x.tur, ...(x.iz ? { izd: await epostaIzOku(env, x.iz).catch(() => null) } : {}) }))), o2 = await env.SIPARIS.get('siparis:' + me[1], 'json'), var_ = new Set(L.map((x) => x.tur));
     if (o2 && o2.musteri && o2.musteri.eposta && !(o2.odeme === 'kart' && !o2.odeme_bilgi)) { // e-posta kaydı başlamadan önceki siparişler: gönderilen e-postalar şablondan yeniden oluşturulur
       const zaman = (re) => ((o2.gecmis || []).find((g) => re.test(g.m)) || {}).t;
       const E = [['musteri_siparis', o2.tarih, true], ['musteri_kargo', zaman(/^Kargo:/), !!(o2.kargo_bilgi && o2.kargo_bilgi.tracking_number)], ['musteri_teslim', zaman(/teslim_edildi/), o2.durum === 'teslim_edildi'], ['musteri_iptal', zaman(/Durum: iptal/), o2.durum === 'iptal']];
       for (const [tur, t, var2] of E) if (var2 && t && !var_.has(tur) && Date.parse(t) < Date.parse('2026-12-01T00:00:00Z')) { try { L.push({ id: 's' + tur.replace(/_/g, ''), t, tur, konu: SABLON[tur](o2).konu, kime: o2.musteri.eposta, ok: true, yeniden: true, ad: EPOSTA_AD[tur] }); } catch (e) {} }
     }
     return j({ data: L }); }
+  const mh = p.match(/^\/orders\/(\d+)\/account$/); // panel: müşterinin hesabı var mı, sipariş anında mı vardı, sonra nereden açtı
+  if (mh && req.method === 'GET') { if (!(kim && kim.panel)) return j({ hata: 'yetki' }, 403);
+    const o2 = await env.SIPARIS.get('siparis:' + mh[1], 'json'); if (!o2) return j({ hata: 'sipariş bulunamadı' }, 404);
+    const e = String((o2.musteri && o2.musteri.eposta) || '').trim().toLocaleLowerCase('tr').slice(0, 160), u = e ? await env.SIPARIS.get('uye:' + e, 'json') : null;
+    if (!u) return j({ data: { durum: 'misafir' } });
+    return j({ data: { durum: Date.parse(u.olusturma) <= Date.parse(o2.tarih) ? 'uye' : 'sonra', olusturma: u.olusturma || null, kaynak: u.kaynak || 'kayit', bu_siparis: String(u.kaynak_siparis || '') === String(o2.no), dogrulandi: u.dogrulandi !== false } }); }
   const m = p.match(/^\/orders\/(\d+)$/); if (!m) return null;
   const k = 'siparis:' + m[1], o = await env.SIPARIS.get(k, 'json');
   if (!o) return j({ hata: 'sipariş bulunamadı' }, 404);
@@ -346,12 +353,19 @@ export async function siparisOtoIptal(env, BASE, k, o, mesaj) {
   o.durum = 'iptal'; o.guncelleme = new Date().toISOString(); o.gecmis = [...(o.gecmis || []), { t: o.guncelleme, m: mesaj, k: 'Sistem (otomasyon)' }];
   await env.SIPARIS.put(k, JSON.stringify(o)); if (geri.length) { await depoSiparisGeriAl(env, BASE, o, geri); await stokDus(env, geri, BASE, +1); } await dijitalIptal(env, BASE, o); await indirimGeriAl(env, o); if (o.kampanyalar && !o.kampanya_geri) { o.kampanya_geri = true; await kampanyaKullan(env, o, -1); await env.SIPARIS.put('siparis:' + o.no, JSON.stringify(o)); }
 }
-export async function odenmeyenKartIptal(env, BASE) {
+// yeniOnce (isteğe bağlı, odeme/akis.js odemeIptalOncesi): YALNIZ yeni ödeme sağlayıcısı denemesi (pos_deneme[].s) olan siparişte iptalden
+// önce sağlayıcıya sorar; ödenmişse ya da sonuç belirsizse iptal edilmez. Ziraat siparişlerinde (s yok) davranış birebir aynıdır.
+export async function odenmeyenKartIptal(env, BASE, yeniOnce) {
   try {
     const ad = []; let c; do { const r = await env.SIPARIS.list({ prefix: 'siparis:', cursor: c }); ad.push(...r.keys.map((x) => x.name)); c = r.list_complete ? null : r.cursor; } while (c);
     for (const k of ad.slice(-400)) {
-      const o = await env.SIPARIS.get(k, 'json');
+      let o = await env.SIPARIS.get(k, 'json');
       if (!o || o.odeme !== 'kart' || o.durum !== 'odeme_bekleniyor' || o.odeme_durum === 'kontrol' || Date.now() - Date.parse(o.tarih) < 2 * 3600e3) continue;
+      if (yeniOnce && (o.pos_deneme || []).some((d) => d && d.s)) {
+        let y = null; try { y = await yeniOnce(env, k, o); } catch (e) { y = null; }
+        if (!y || !y.iptal) continue;
+        o = y.o; if (!o || o.odeme !== 'kart' || o.durum !== 'odeme_bekleniyor' || o.odeme_durum === 'kontrol' || o.odeme_bilgi) continue;
+      }
       await siparisOtoIptal(env, BASE, k, o, 'Kart ödemesi 2 saat içinde tamamlanmadığı için otomatik iptal');
     }
   } catch (e) {}
